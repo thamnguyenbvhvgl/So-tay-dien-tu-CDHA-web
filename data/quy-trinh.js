@@ -8780,27 +8780,6 @@ window.SOTAY_QUYTRINH = [
     nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 235 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
-    id: "mri-so-tra-cuu-nhanh",
-    phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
-    ten: "Bảng tra cứu nhanh MRI sọ não theo lâm sàng",
-    tuKhoa: ["tra cuu nhanh", "bang protocol", "chi dinh lam sang", "chuoi xung bo sung", "quick reference"],
-    noiDung: [
-      { tieuDe: "Bảng tra cứu nhanh theo định hướng lâm sàng", bang: {
-        cols: ["Chỉ định lâm sàng", "Chuỗi xung bổ sung / đặc biệt", "Chỉ định tiêm Gadolinium"],
-        rows: [
-          ["U não / di căn", "T1 3D FS, FLAIR+C, MRS (TE 35/144), DTI", "Bắt buộc: T1 3D FS+C, FLAIR+C"],
-          ["Đột quỵ cấp", "DWI/ADC (ưu tiên), GRE/SWI, MRA TOF-3D", "Chỉ khi làm MRA-CE"],
-          ["Tuyến yên / vùng yên", "T1/T2 Cor-Sag mỏng 2mm, Dynamic T1 Coronal 5-phase", "Bắt buộc: Dynamic T1 + T1 FS+C"],
-          ["Động kinh / hải mã", "Axial IR, Axial FLAIR 3mm, Coronal FLAIR 3mm vuông góc hồi hải mã", "Khi nghi u/dị dạng, hoặc khởi phát > 65 tuổi"],
-          ["Cavernoma / vi xuất huyết", "T2*GRE (TE>25ms) hoặc SWI", "Thường không ngấm thuốc"],
-          ["Viêm màng não / áp xe", "DWI/ADC (áp xe), FLAIR+C, T1 FS+C", "Bắt buộc: T1 FS+C và FLAIR+C"],
-          ["Xơ cứng rải rác", "Sagittal FLAIR mỏng đường giữa, 3D DIR, T1 FS+C", "Đánh giá mảng xơ cứng đang hoạt động"]
-        ]
-      }}
-    ],
-    nguon: "Westbrook — Handbook of MRI Technique · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
-  },
-  {
     id: "mri-so-nao-thuong-quy",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI sọ não thường quy",
@@ -8848,8 +8827,7 @@ window.SOTAY_QUYTRINH = [
         ]
       }},
       { tieuDe: "Lưu ý — QUY TẮC VÀNG", items: [
-        "'Khuếch tán (DWI/ADC) cho tất cả bệnh nhân': luôn chạy DWI/ADC sớm trong quy trình để tránh bỏ sót nhồi máu não tối cấp.",
-        "Tra protocol theo từng chỉ định lâm sàng tại mục 'Bảng tra cứu nhanh MRI sọ não theo lâm sàng'."
+        "'Khuếch tán (DWI/ADC) cho tất cả bệnh nhân': luôn chạy DWI/ADC sớm trong quy trình để tránh bỏ sót nhồi máu não tối cấp."
       ]}
     ],
     hinhAnh: [
