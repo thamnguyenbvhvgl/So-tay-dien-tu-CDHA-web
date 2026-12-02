@@ -7,7 +7,7 @@
 <script src="assets/gate.js"></script>
 <script src="assets/log.js"></script>
 <title>Chọn Protocol Chụp – Sổ tay điện tử CĐHA</title>
-<link rel="stylesheet" href="assets/style.css?v=20261203">
+<link rel="stylesheet" href="assets/style.css?v=20261204">
 <style>
   /* ---- layout 3 cột cho màn hình chọn protocol ---- */
   .pb-wrap { max-width: 1480px; margin: 0 auto; padding: 0 14px 30px; }
@@ -45,8 +45,12 @@
   .rtile.active { background: var(--surface-2); background: color-mix(in srgb, var(--rc,#888) 16%, var(--surface)); border-color: var(--rc,#888); color: var(--text); }
   /* 3 nhóm XQ chuyên đề (chấn thương, trẻ em, đặc biệt): hàng riêng, viền đỏ */
   .rbreak { flex-basis: 100%; height: 0; }
-  .rtile.hl { border: 2px solid #d81f26; }
-  .rtile.hl:hover, .rtile.hl.active { border-color: #d81f26; }
+  /* cùng kiểu mục khẩn cấp "MRI đột quỵ": viền đỏ nhạt, vạch đỏ bên trái, chữ đỏ đậm */
+  .rtile.hl { border-radius: 10px; border: 1px solid rgba(220,38,38,.55); border-left: 4px solid #dc2626; color: #b91c1c; font-weight: 700; }
+  .rtile.hl .num { color: inherit; }
+  .rtile.hl:hover { border-color: #dc2626; }
+  .rtile.hl.active { background: rgba(220,38,38,.08); border-color: #dc2626; color: #b91c1c; }
+  :root[data-theme="dark"] .rtile.hl, :root[data-theme="dark"] .rtile.hl.active { color: #fca5a5; }
 
   /* cột 2: danh mục kỹ thuật */
   .subnote { font-size: 12.5px; color: var(--brand-ink); background: var(--surface-2);
