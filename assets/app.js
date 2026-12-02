@@ -267,7 +267,7 @@
       it.hinhAnh.forEach(function (im) {
         var sl = (im.src || "").toLowerCase(), cl = (im.caption || "").toLowerCase();
         var isPhim = /-phim\d*\.(png|jpe?g|webp|gif)$/.test(sl) ||
-                     (/\bphim\b|film/.test(cl) && !/chiều thế|hướng tia/.test(cl));
+                     (!/-ct\d*\.(png|jpe?g|webp|gif)$/.test(sl) && /\bphim\b|film/.test(cl) && !/chiều thế|hướng tia/.test(cl));  // file "-ct" luôn là ảnh chiều thế
         (isPhim ? gPH : gCT).push(im);
       });
       h += '<div class="sec"><h3>' + imgTitle + '</h3>';

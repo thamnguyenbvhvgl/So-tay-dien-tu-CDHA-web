@@ -4147,193 +4147,2594 @@ window.SOTAY_QUYTRINH = [
 
   /* ------------------------------------- X-QUANG CÓ CẢN QUANG ------------ */
   {
-    id: "xq-thuc-quan-da-day",
+    id: "xq-thuc-quan",
     phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
-    ten: "Chụp X-quang thực quản – dạ dày (cản quang)",
-    tuKhoa: ["thuc quan da day", "baryt", "barium meal", "da day ta trang", "doi quang kep"],
+    ten: "Chụp X-quang thực quản cản quang (Esophagogram)",
+    tuKhoa: ["chup thuc quan", "thuc quan can quang", "esophagogram", "esophagram", "barium swallow", "nuot baryt", "baryt", "trao nguoc thuc quan", "di vat thuc quan", "thuc quan da day"],
     thongSo: [
-      { ten: "Thiết bị", giaTri: "Máy X-quang tăng sáng truyền hình, có bộ ép" },
-      { ten: "Thuốc đối quang", giaTri: "Baryt (Micropaque) đường uống; + hơi (đối quang kép)" },
-      { ten: "Chuẩn bị", giaTri: "Nhịn đói buổi sáng" }
+      { ten: "Thuốc cản quang", giaTri: "Baryt loãng 1:1 và đặc 3–4:1; i-ốt tan trong nước nếu nghi thủng" },
+      { ten: "Chuẩn bị BN", giaTri: "Chỉ chụp thực quản: không cần nhịn; nếu kèm dạ dày: nhịn như chụp dạ dày" },
+      { ten: "Tư thế thường quy", giaTri: "RAO 35–40° · Nghiêng · AP (PA); đặc biệt: LAO 35–40°" },
+      { ten: "kV", giaTri: "100–125 kV (Baryt); 90–100 kV đối quang kép; 80–90 kV thuốc i-ốt" },
+      { ten: "Khoảng cách / lưới", giaTri: "SID ≥ 102 cm (nằm) hoặc 183 cm (đứng); có lưới; IR 35 × 43 cm dọc" },
+      { ten: "Thiết bị", giaTri: "Hệ thống soi – chụp số R/F (bóng soi dưới bàn + bóng chụp overhead); bộ ép, bệ đỡ chân" }
     ],
     noiDung: [
-      { tieuDe: "Đại cương", items: [
-        "Khảo sát hình thái – chức năng thực quản, dạ dày, tá tràng bằng thuốc đối quang đường uống.",
-        "Phần lớn chụp đối quang kép: tráng lớp Baryt mỏng rồi bơm hơi để bộc lộ tổn thương bề mặt."
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Khảo sát hình thái – chức năng hầu và thực quản bằng thuốc cản quang đường uống.",
+        "Co thắt tâm vị (achalasia), dị dạng giải phẫu, rối loạn nuốt (sau đột quỵ), nuốt khó (dysphagia).",
+        "U thực quản (hẹp, thay đổi niêm mạc), thực quản Barrett, giãn tĩnh mạch thực quản (hình “con giun”).",
+        "Dị vật thực quản, trào ngược dạ dày – thực quản (GERD), túi thừa Zenker.",
+        "Soi chiếu số (có ghi cine loop) là lựa chọn tốt nhất cho achalasia và rối loạn nuốt."
       ]},
-      { tieuDe: "Chuẩn bị người bệnh", items: [
-        "Khám buổi sáng, nhịn đói, không uống nước, không hút thuốc.",
-        "Không dùng thuốc có chất cản quang trong 3 ngày trước.",
-        "Thuốc tăng/giảm nhu động (nếu cần) tiêm 15–20 phút trước chụp."
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Không có chống chỉ định lớn, trừ tiền sử dị ứng với Baryt hoặc thuốc i-ốt tan trong nước — phải hỏi trước.",
+        "Nghi thủng tạng rỗng hoặc sắp phẫu thuật: KHÔNG dùng Baryt, thay bằng i-ốt tan trong nước.",
+        "Không dùng i-ốt tan trong nước khi BN dị ứng i-ốt hoặc mất nước nặng (thuốc làm mất nước thêm).",
+        "Nữ tuổi sinh đẻ: hỏi kinh nguyệt/khả năng có thai trước khi soi chiếu."
       ]},
-      { tieuDe: "Các bước chính", items: [
-        "Chụp niêm mạc: nằm ngửa chếch nhẹ trước trái, nuốt ~60 ml Baryt; xoay người để thuốc bám niêm mạc; chụp mặt trước và mặt sau.",
-        "Chụp đầy thuốc: đứng uống 150–200 ml; chụp đoạn nối thực quản – tâm vị – túi phình (chếch trước phải); dạ dày đầy chụp thẳng/chếch/nghiêng; nằm ngửa; nằm sấp chếch trước phải để tách khung tá tràng.",
-        "Đối quang kép: tiêm thuốc giảm nhu động, uống hơi/thuốc sủi, chụp mặt trước (nằm sấp) và mặt sau (nằm ngửa)."
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Chỉ chụp thực quản: không cần nhịn (thực quản thường rỗng).",
+        "Nếu chụp kèm dạ dày – tá tràng hoặc cần xem thực quản đoạn thấp: chuẩn bị như chụp dạ dày (nhịn ăn uống, không hút thuốc).",
+        "Tháo quần áo và vật kim loại từ miệng đến thắt lưng, mặc áo choàng bệnh viện.",
+        "Khai thác bệnh sử, giải thích kỹ quy trình cho BN."
       ]},
-      { tieuDe: "⚠️ Chống chỉ định", items: [
-        "KHÔNG dùng Baryt khi nghi thủng tạng rỗng hoặc tắc ruột — thay bằng thuốc i-ốt tan trong nước."
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Phòng sạch, đủ dụng cụ; bàn dựng đứng — lắp và kiểm tra chắc chắn bệ đỡ chân.",
+        "Chuẩn bị cả Baryt loãng (1 phần Baryt : 1 phần nước, ~60% w/v, như sữa lắc loãng) và Baryt đặc (3–4 phần : 1 phần nước, như cháo).",
+        "Khuấy/lắc kỹ ngay trước khi dùng (hỗn dịch, không phải dung dịch — để lâu sẽ lắng); pha lạnh dễ uống hơn.",
+        "Tìm dị vật không cản quang: bông gòn tẩm Baryt loãng, viên Baryt/nang gelatin chứa Baryt, kẹo marshmallow; sau đó cho uống thêm Baryt loãng.",
+        "Thuốc i-ốt tan trong nước (vd MD-Gastroview, 37% i-ốt): vị đắng, báo trước cho BN; có thể pha loãng với nước.",
+        "Tạp dề chì, găng chì, bộ ép cho bác sĩ; tạp dề chì cho mọi người trong phòng."
+      ]},
+      { tieuDe: "Quy trình soi chiếu (tổng quát)", items: [
+        "Giới thiệu BN với bác sĩ; soi tổng quát ngực (tim, phổi, cơ hoành) và bụng.",
+        "Bắt đầu tư thế đứng: BN cầm cốc Baryt loãng ở tay trái, sát vai trái; uống theo hướng dẫn của bác sĩ.",
+        "Quan sát động tác nuốt với Baryt loãng ở nhiều tư thế, sau đó Baryt đặc để thấy rõ niêm mạc và tổn thương.",
+        "Tiếp theo tư thế nằm ngang và Trendelenburg với Baryt loãng/đặc (vd RAO với cốc Baryt loãng).",
+        "Hầu và thực quản cổ: chụp điểm (spot) khi soi; thực quản ngực đến dạ dày: soi + chụp sau soi (overhead) nếu bác sĩ yêu cầu.",
+        "Tìm trào ngược: nghiệm pháp Valsalva (hít sâu, nín thở, rặn), Valsalva cải biên, Mueller (thở ra rồi hít vào khi đóng thanh môn).",
+        "Nghiệm pháp nuốt nước: nằm ngửa chếch nhẹ LPO cho Baryt đọng ở phình vị, BN uống ngụm nước bằng ống hút — dương tính khi Baryt trào lên thực quản.",
+        "Kỹ thuật ép: đặt bóng ép dưới BN nằm sấp, bơm tạo áp lực vùng dạ dày; nghiệm pháp cúi chạm ngón chân (thoát vị hoành, trào ngược).",
+        "Soi số: hầu hết chỉ dùng ảnh ghi khi soi; ảnh overhead sau soi chỉ chụp khi bác sĩ yêu cầu."
+      ]},
+      { tieuDe: "Tư thế 1 — RAO 35–40° (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm (ưu tiên, thực quản đầy thuốc hơn) hoặc đứng; từ sấp xoay 35–40°, ngực trước phải sát bàn; tay phải xuôi, tay trái gập cầm cốc Baryt, ống hút ở miệng; gập gối trái.",
+        "Vùng chụp / định tâm: đường giữa ngực (ở tư thế chếch) trùng đường giữa IR; mép trên IR cao hơn vai ~5 cm; khu trú 2 bên rộng ~12–15 cm.",
+        "Tia trung tâm: vuông góc IR, vào T5–T6 (dưới hõm ức 5–7,5 cm); SID 102 cm (đứng 183 cm); IR 35 × 43 cm dọc, có lưới; 100–125 kV.",
+        "Hô hấp / thuốc: Baryt đặc — 2–3 thìa, chụp ngay sau lần nuốt cuối; Baryt loãng — uống liên tục bằng ống hút, chụp sau 3–4 ngụm, không cần nín thở (thời gian phát tia ngắn nhất). Nếu không: nín thở thì thở ra.",
+        "Phim đạt: thực quản đầy/tráng thuốc toàn bộ, nằm giữa cột sống và tim (RAO tách rõ hơn LAO); nếu thực quản chồng cột sống → xoay thêm.",
+        "Phim đạt: chi trên không che thực quản; bờ thực quản rõ, không nhòe động."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm (ưu tiên) hoặc đứng; nghiêng thật, vai và hông thẳng hàng; hai tay đưa lên đầu, khuỷu gập chồng nhau.",
+        "Vùng chụp / định tâm: mặt phẳng giữa nách (midcoronal) trùng đường giữa IR; mép trên IR cao hơn vai ~5 cm; khu trú 2 bên rộng ~12–15 cm.",
+        "Tia trung tâm: vuông góc IR, vào T5–T6 (dưới hõm ức 5–7,5 cm); SID 102 cm (đứng 183 cm); IR 35 × 43 cm dọc, có lưới; 100–125 kV.",
+        "Hô hấp / thuốc: cho uống Baryt như tư thế RAO; nín thở thì thở ra.",
+        "Biến thể “bơi” (swimmer’s): vai phía trên kéo xuống và ra sau, tay vòng sau lưng; vai/tay phía dưới đưa lên trước cầm cốc — thấy rõ thực quản đoạn trên.",
+        "Phim đạt: toàn bộ thực quản đầy thuốc, giữa cột sống ngực và tim; xương sườn sau chồng khít (nghiêng thật); tay không che thực quản; không nhòe động."
+      ]},
+      { tieuDe: "Tư thế 3 — AP (PA) (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm ngửa (ưu tiên) hoặc đứng; vai và hông không xoay; tay phải đưa lên cầm cốc Baryt. Có thể chụp PA với cách đặt tương tự.",
+        "Vùng chụp / định tâm: mặt phẳng giữa dọc (MSP) trùng đường giữa IR; mép trên IR cao hơn đỉnh vai ~5 cm; khu trú 2 bên rộng ~12–15 cm.",
+        "Tia trung tâm: vuông góc IR, vào MSP dưới góc ức 2,5 cm (T5–T6) hay ~7,5 cm dưới hõm ức; SID 102 cm (đứng 183 cm); IR 35 × 43 cm dọc, có lưới; 100–125 kV.",
+        "Hô hấp / thuốc: Baryt đặc 2–3 thìa, chụp ngay sau lần nuốt cuối; Baryt loãng chụp sau 3–4 ngụm liên tục; nếu không: nín thở thì thở ra.",
+        "Phim đạt: toàn bộ thực quản đầy Baryt, thấy qua bóng cột sống ngực; khớp ức – đòn đối xứng (không xoay); không nhòe động. (Ít giá trị chẩn đoán hơn RAO/nghiêng.)"
+      ]},
+      { tieuDe: "Tư thế 4 — LAO 35–40° (đặc biệt)", items: [
+        "Tư thế bệnh nhân: nằm (ưu tiên) hoặc đứng; từ PA xoay 35–40°, ngực trước trái sát bàn; tay trái xuôi theo thân, tay phải gập đặt cạnh đầu; gập gối phải.",
+        "Vùng chụp / định tâm: mép trên IR cao hơn vai ~5 cm; khu trú 2 bên rộng ~12–15 cm.",
+        "Tia trung tâm: vuông góc IR, vào T5–T6 (dưới hõm ức 5–7,5 cm); SID 102 cm (đứng 183 cm); IR 35 × 43 cm dọc, có lưới; 100–125 kV.",
+        "Hô hấp / thuốc: Baryt đặc 2–3 thìa chụp ngay sau lần nuốt cuối; Baryt loãng chụp sau 3–4 ngụm, không nín thở; nếu không: nín thở thì thở ra.",
+        "Phim đạt: thực quản đầy thuốc, nằm giữa vùng rốn phổi và cột sống ngực, thấy rõ qua bóng tim; tay không che thực quản; không nhòe động."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Tạp dề chì ≥ 0,5 mm Pb bắt buộc khi soi; nên thêm kính chì và yếm giáp.",
+        "Kiểm tra màn chì treo trước bộ phận soi/chụp điểm; đẩy Bucky hết về cuối bàn để tấm chắn khe Bucky (~5 cm) che kín.",
+        "Tay đưa vào chùm tia phải đeo găng chì và chùm tia đã qua cơ thể BN; ưu tiên dùng bộ ép.",
+        "Ba nguyên tắc: thời gian (soi ngắt quãng, dùng giữ hình cuối), che chắn, khoảng cách (gấp đôi khoảng cách → liều giảm 4 lần); KTV đứng lùi xa bàn khi không cần hỗ trợ.",
+        "Che chắn mọi mô nhạy cảm ngoài vùng khảo sát; khu trú chặt, đặt dấu L/R trong trường chiếu."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Nghi thủng thực quản/tạng rỗng hoặc sắp mổ: tuyệt đối không dùng Baryt (Baryt vào khoang phúc mạc gây viêm phúc mạc, nhồi máu ruột; không được hấp thu) — dùng i-ốt tan trong nước.",
+        "Túi thừa Zenker có thể gây nuốt khó, hít sặc và ợ trả thức ăn; BN sau đột quỵ thường rối loạn nuốt — quan sát kỹ khi cho uống thuốc.",
+        "Theo dõi dấu hiệu dị ứng (hiếm gặp với Baryt hoặc chất phụ gia)."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Thuốc i-ốt tan trong nước qua ống tiêu hóa nhanh hơn Baryt — lưu ý khi có chỉ định chụp muộn.",
+        "Sau khám: uống nhiều nước/ăn nhiều chất xơ (hoặc nhuận tràng nếu không chống chỉ định) đến khi phân hết màu trắng của Baryt.",
+        "Ảnh số: khu trú chính xác, định tâm đúng, kiểm tra chỉ số phơi sáng (EI); không tăng mAs vô ích."
       ]}
     ],
-    nguon: "QUY TRÌNH XQ KHOA CĐHA BVHVGL.docx"
+    hinhAnh: [
+      { src: "images/xq/xq-thuc-quan-1-ct.jpg", caption: "Tư thế 1 — RAO 35–40°" },
+      { src: "images/xq/xq-thuc-quan-1-phim.jpg", caption: "Tư thế 1 — RAO 35–40°" },
+      { src: "images/xq/xq-thuc-quan-2-ct.jpg", caption: "Tư thế 2 — Nghiêng" },
+      { src: "images/xq/xq-thuc-quan-2-phim.jpg", caption: "Tư thế 2 — Nghiêng" },
+      { src: "images/xq/xq-thuc-quan-3-ct.jpg", caption: "Tư thế 3 — AP (PA)" },
+      { src: "images/xq/xq-thuc-quan-3-phim.jpg", caption: "Tư thế 3 — AP (PA)" },
+      { src: "images/xq/xq-thuc-quan-4-ct.jpg", caption: "Tư thế 4 — LAO 35–40°" },
+      { src: "images/xq/xq-thuc-quan-4-phim.jpg", caption: "Tư thế 4 — LAO 35–40°" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 12"
   },
-
+  {
+    id: "xq-da-day-ta-trang",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
+    ten: "Chụp X-quang dạ dày – tá tràng cản quang (Upper GI)",
+    tuKhoa: ["da day ta trang", "chup da day", "upper gi", "ugi", "barium meal", "baryt", "doi quang kep", "thuc quan da day", "loet da day", "thoat vi hoanh"],
+    thongSo: [
+      { ten: "Thuốc cản quang", giaTri: "Baryt loãng đường uống; đối quang kép: Baryt đặc + hơi/tinh thể tạo CO2; i-ốt tan trong nước nếu nghi thủng" },
+      { ten: "Chuẩn bị BN", giaTri: "Nhịn ăn uống ≥ 8 giờ (từ nửa đêm), không hút thuốc, không nhai kẹo" },
+      { ten: "Tư thế thường quy", giaTri: "RAO · PA · Nghiêng phải · LPO · AP (đều nằm)" },
+      { ten: "kV", giaTri: "100–125 kV (Baryt); 90–100 kV đối quang kép; 80–90 kV thuốc i-ốt" },
+      { ten: "Khoảng cách / lưới", giaTri: "SID ≥ 102 cm; có lưới; IR 24 × 30 hoặc 30 × 35 cm dọc (35 × 43 cm nếu lấy cả ruột non)" },
+      { ten: "Thiết bị", giaTri: "Hệ thống soi – chụp số R/F (bóng soi dưới bàn + bóng chụp overhead); bộ ép, bệ đỡ chân, tựa vai" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Khảo sát hình thái – chức năng thực quản đoạn xa, dạ dày, tá tràng.",
+        "Loét dạ dày – tá tràng (ổ đọng Baryt dạng chấm, quầng sáng “halo”); đối quang kép được khuyến cáo.",
+        "Ung thư dạ dày (khuyết thuốc bờ không đều) — đối quang kép là tiêu chuẩn vàng; viêm dạ dày (mất nếp niêm mạc, niêm mạc lấm tấm).",
+        "Thoát vị hoành (kể cả thoát vị trượt, vòng Schatzki); túi thừa (70–90% ở mặt sau phình vị — có thể chỉ thấy trên phim nghiêng).",
+        "Dị vật bã thức ăn/tóc (bezoar), nôn/nôn ra máu; hẹp phì đại môn vị ở trẻ nhỏ (siêu âm là lựa chọn ưu tiên, cơ > 4 mm)."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Tiền sử/nghi thủng, rách, vỡ tạng rỗng: không dùng Baryt — thay bằng i-ốt tan trong nước đường uống.",
+        "Không dùng i-ốt tan trong nước khi dị ứng i-ốt hoặc mất nước nặng.",
+        "Phụ nữ có thai: chỉ thực hiện khi thật cần thiết (tia chính và soi chiếu qua tử cung); hỏi kinh nguyệt mọi BN nữ.",
+        "Người cao tuổi: nguy cơ mất nước (nhịn + uống thuốc cản quang) — xếp lịch sáng sớm, theo dõi sát, hỗ trợ khi đổi tư thế."
+      ]},
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Mục tiêu: dạ dày hoàn toàn rỗng. Khám buổi sáng, nhịn ăn uống từ nửa đêm (tối thiểu 8 giờ).",
+        "Không hút thuốc, không nhai kẹo cao su khi nhịn (tăng tiết dịch, Baryt bám niêm mạc kém).",
+        "Báo trước thời gian khám có thể kéo dài (nhất là khi chụp tiếp ruột non).",
+        "Trẻ em (mức gợi ý): < 1 tuổi nhịn 4 giờ; > 1 tuổi nhịn 6 giờ."
+      ]},
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Bố trí phòng như chụp thực quản; bàn dựng đứng (BN nặng: bắt đầu nằm ngang), lắp bệ đỡ chân; bảng điều khiển đặt chế độ soi.",
+        "Baryt loãng là thuốc thường dùng; đối quang kép: Baryt tỷ trọng cao + hơi (chọc lỗ nhỏ ống hút) hoặc thuốc sủi tạo CO2.",
+        "Khuấy kỹ ngay trước khi dùng; i-ốt tan trong nước (vd MD-Gastroview) chỉ dùng khi có chỉ định.",
+        "Lượng Baryt trẻ em (tham khảo): sơ sinh–1 tuổi 60–120 ml; 1–3 tuổi 120–180 ml; 3–10 tuổi 180–360 ml; > 10 tuổi 360–480 ml.",
+        "Tạp dề chì, găng chì, bộ ép cho bác sĩ; tạp dề chì cho mọi người; khai thác bệnh sử, tiền sử mổ dạ dày – ruột, dị ứng."
+      ]},
+      { tieuDe: "Quy trình soi chiếu (tổng quát)", items: [
+        "Thường bắt đầu tư thế đứng; BN cầm cốc Baryt ở tay trái sát vai trái; lấy cốc khỏi BN khi nghiêng bàn.",
+        "Trình tự soi do bác sĩ quyết định: phối hợp nhiều tư thế BN, di chuyển bàn và nghiệm pháp đặc biệt cho đến khi xong phần soi.",
+        "Đối quang kép: tinh thể sủi (calci/magie citrat) tạo bóng khí CO2 ở dạ dày, đẩy Baryt áp sát niêm mạc — thấy rõ nếp niêm mạc, polyp, túi thừa, ổ loét.",
+        "RAO: Baryt dồn về môn vị/phần xa dạ dày, hơi dồn lên phình vị.",
+        "KTV: theo dõi tay/ngón tay BN khi di chuyển bàn (kẹp tay), cho gối kê đầu, che phủ BN.",
+        "Ảnh overhead sau soi (nếu bác sĩ yêu cầu) phải chụp NGAY, trước khi Baryt xuống hỗng tràng.",
+        "Định tâm theo thể trạng: người to béo (hypersthenic) dạ dày cao, nằm ngang (T9–T12); trung bình (sthenic) T10–L2; gầy cao (asthenic) thấp, dọc (T11–L5). L2 nằm trên bờ dưới sườn 2,5–5 cm."
+      ]},
+      { tieuDe: "Tư thế 1 — RAO nằm 40–70° (thường quy)", items: [
+        "Tư thế bệnh nhân: từ nằm sấp xoay 40–70°, bụng trước phải sát bàn (to béo xoay nhiều, gầy xoay ít); tay phải xuôi, tay trái gập cạnh đầu; gập gối trái; gối kê đầu.",
+        "Vùng chụp / định tâm: trung bình — hành tá tràng ngang L1 (trên bờ dưới sườn 2,5–5 cm), giữa cột sống và bờ bụng phía trên, chếch 45–55°; gầy — dưới L1 ~5 cm, chếch 40°; to béo — trên L1 ~5 cm, gần đường giữa, chếch 70°.",
+        "Tia trung tâm: vuông góc IR; SID 102 cm; IR 24 × 30 hoặc 30 × 35 cm dọc, có lưới; 100–125 kV (đối quang kép 90–100 kV); khu trú 4 cạnh.",
+        "Hô hấp / thuốc: nín thở thì thở ra.",
+        "Phim đạt: thấy toàn bộ dạ dày và khung tá tràng (C-loop); hành tá tràng nằm nghiêng (in profile) — tư thế tốt nhất xem polyp, loét môn vị, hành tá tràng.",
+        "Phim đạt: thân dạ dày và khung tá tràng ở giữa phim; thấy rõ nếp niêm mạc; không nhòe động."
+      ]},
+      { tieuDe: "Tư thế 2 — PA nằm sấp (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm sấp, hai tay đưa lên cạnh đầu, gối kê đầu; MSP trùng tia trung tâm và đường giữa bàn, không xoay.",
+        "Vùng chụp / định tâm: trung bình — môn vị/hành tá tràng ngang L1 (trên bờ dưới sườn 2,5–5 cm), lệch trái cột sống ~2,5 cm; gầy — dưới L1 ~5 cm; to béo — trên L1 ~5 cm, gần đường giữa.",
+        "Tia trung tâm: vuông góc IR; SID 102 cm; IR 24 × 30 hoặc 30 × 35 cm dọc (35 × 43 cm nếu lấy cả ruột non), có lưới; 100–125 kV (đối quang kép 90–100 kV).",
+        "Hô hấp / thuốc: nín thở thì thở ra. Biến thể PA chếch: tia chếch lên đầu 35–45° cho BN to béo (tách môn vị – hành tá tràng); trẻ nhũ nhi 20–25°.",
+        "Phim đạt: thấy toàn bộ dạ dày, tá tràng; thân và môn vị đầy Baryt; thấy nếp niêm mạc; không nhòe động. (Polyp, túi thừa, bezoar, viêm dạ dày.)"
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng phải nằm (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm nghiêng phải, hai tay lên cạnh đầu, gập gối, gối kê đầu; vai và hông nghiêng thật.",
+        "Vùng chụp / định tâm: trung bình — hành tá tràng ngang L1 (bờ dưới sườn), trước mặt phẳng giữa nách 2,5–4 cm; to béo — trên L1 ~5 cm; gầy — dưới L1 ~5 cm; mép dưới IR ~ngang mào chậu.",
+        "Tia trung tâm: vuông góc IR; SID 102 cm; IR 24 × 30 hoặc 30 × 35 cm dọc; 100–125 kV (đối quang kép 90–100 kV).",
+        "Hô hấp / thuốc: nín thở thì thở ra. Ở tư thế này dạ dày thường cao hơn ~1 đốt sống so với PA/chếch.",
+        "Phim đạt: thấy toàn bộ dạ dày, tá tràng và khoang sau dạ dày; BN to béo thấy rõ môn vị và khung tá tràng.",
+        "Phim đạt: không xoay — lỗ liên hợp mở; thân đốt sống thấy để làm mốc; không nhòe động."
+      ]},
+      { tieuDe: "Tư thế 4 — LPO nằm 30–60° (thường quy)", items: [
+        "Tư thế bệnh nhân: từ nằm ngửa xoay 30–60°, lưng trái sát bàn (to béo xoay nhiều, gầy xoay ít); gập gối phải; tay trái duỗi xa thân, tay phải vắt ngang ngực nắm mép bàn (không để kẹp tay khi di chuyển Bucky).",
+        "Vùng chụp / định tâm: trung bình — ngang L1 (giữa mỏm mũi ức và bờ dưới sườn), giữa đường giữa và bờ trái bụng, chếch 45°; to béo — trên L1 ~5 cm, chếch 60°; gầy — dưới L1 ~5 cm, gần đường giữa, chếch 30°.",
+        "Tia trung tâm: vuông góc IR; SID 102 cm; IR 24 × 30 hoặc 30 × 35 cm dọc, có lưới; 100–125 kV (đối quang kép 90–100 kV). Định tâm cao hơn PA/RAO 1 đốt sống.",
+        "Hô hấp / thuốc: nín thở thì thở ra.",
+        "Phim đạt: thấy toàn bộ dạ dày, tá tràng; hành tá tràng không bị môn vị che; phình vị đầy Baryt; đối quang kép — thân, môn vị (đôi khi hành tá tràng) chứa hơi.",
+        "Phim đạt: thấy nếp niêm mạc; không nhòe động. (Viêm dạ dày, loét trên đối quang kép.)"
+      ]},
+      { tieuDe: "Tư thế 5 — AP nằm ngửa (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, hai tay xuôi, gối kê đầu; MSP trùng đường giữa bàn, không xoay.",
+        "Vùng chụp / định tâm: trung bình — ngang L1 (giữa mỏm mũi ức và bờ dưới sườn), giữa đường giữa và bờ trái bụng; to béo — trên L1 ~5 cm; gầy — dưới ~5 cm, gần đường giữa; IR 30 × 35 cm thì mép dưới ~ngang mào chậu.",
+        "Tia trung tâm: vuông góc IR; SID 102 cm; IR 30 × 35 hoặc 35 × 43 cm dọc, có lưới; 100–125 kV (đối quang kép 90–100 kV).",
+        "Hô hấp / thuốc: nín thở thì thở ra. Biến thể Trendelenburg (đầu thấp): một phần để làm đầy phình vị ở BN gầy; toàn phần để bộc lộ thoát vị hoành — phải lắp tựa vai.",
+        "Phim đạt: thấy toàn bộ dạ dày, tá tràng, kèm cơ hoành và đáy phổi (tìm thoát vị hoành); phình vị đầy Baryt, gần giữa IR; thấy nếp niêm mạc; không nhòe động."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Tạp dề chì ≥ 0,5 mm Pb bắt buộc khi soi; nên thêm kính chì, yếm giáp; găng chì khi đưa tay vào chùm tia, ưu tiên bộ ép.",
+        "Kiểm tra màn chì treo; đẩy Bucky hết về cuối bàn để tấm chắn khe Bucky che kín.",
+        "Thời gian – che chắn – khoảng cách: soi ngắt quãng, giữ hình cuối; gấp đôi khoảng cách → liều giảm 4 lần.",
+        "Trẻ em: người giữ/cho bé ăn mặc tạp dề và găng chì, không đứng ở đầu/cuối bàn; dùng soi xung có lưới điều khiển (pulsed) để giảm liều.",
+        "Che chắn mô nhạy cảm ngoài vùng khảo sát; khu trú 4 cạnh, đặt dấu L/R trong trường chiếu; người già/gầy cần giảm thông số phát tia."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Nghi thủng dạ dày – tá tràng (loét thủng: hơi tự do dưới cơ hoành trên phim bụng đứng) hoặc sắp mổ: KHÔNG dùng Baryt — dùng i-ốt tan trong nước.",
+        "Thuốc i-ốt tan trong nước làm mất nước thêm: tránh ở BN mất nước nặng, thận trọng ở người già và trẻ nhỏ.",
+        "Khi nghiêng bàn/Trendelenburg: lấy cốc khỏi tay BN, lắp tựa vai và bệ đỡ chân, canh ngón tay BN."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Thuốc i-ốt qua dạ dày – ruột nhanh hơn Baryt — chú ý khi có chỉ định chụp muộn.",
+        "Sau khám: uống nhiều nước/ăn nhiều chất xơ hoặc nhuận tràng (nếu không chống chỉ định) cho đến khi phân hết màu trắng (Baryt đọng lại dễ đóng cục).",
+        "Tiền sử mổ dạ dày – ruột làm thay đổi vị trí: xem màn soi để định tâm phim sau soi.",
+        "Ảnh số: khu trú sát cơ quan (gần cột sống dễ sai thang xám), định tâm đúng, kiểm tra chỉ số EI; không tăng mAs vô ích."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-da-day-1-ct.jpg", caption: "Tư thế 1 — RAO nằm 40–70°" },
+      { src: "images/xq/xq-da-day-1-phim.jpg", caption: "Tư thế 1 — RAO nằm 40–70°" },
+      { src: "images/xq/xq-da-day-2-ct.jpg", caption: "Tư thế 2 — PA nằm sấp" },
+      { src: "images/xq/xq-da-day-2-phim.jpg", caption: "Tư thế 2 — PA nằm sấp" },
+      { src: "images/xq/xq-da-day-3-ct.jpg", caption: "Tư thế 3 — Nghiêng phải nằm" },
+      { src: "images/xq/xq-da-day-3-phim.jpg", caption: "Tư thế 3 — Nghiêng phải nằm" },
+      { src: "images/xq/xq-da-day-4-ct.jpg", caption: "Tư thế 4 — LPO nằm 30–60°" },
+      { src: "images/xq/xq-da-day-4-phim.jpg", caption: "Tư thế 4 — LPO nằm 30–60°" },
+      { src: "images/xq/xq-da-day-5-ct.jpg", caption: "Tư thế 5 — AP nằm ngửa" },
+      { src: "images/xq/xq-da-day-5-phim.jpg", caption: "Tư thế 5 — AP nằm ngửa" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 12"
+  },
   {
     id: "xq-ruot-non",
     phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
-    ten: "Chụp X-quang ruột non (tiểu tràng)",
-    tuKhoa: ["ruot non", "tieu trang", "small bowel", "baryt", "enteroclysis"],
+    ten: "Chụp X-quang ruột non cản quang (Small Bowel Series)",
+    tuKhoa: ["ruot non", "tieu trang", "chup ruot non", "small bowel series", "small bowel follow-through", "baryt", "enteroclysis", "hoi manh trang"],
     thongSo: [
-      { ten: "Thiết bị", giaTri: "Máy tăng sáng truyền hình" },
-      { ten: "Thuốc đối quang", giaTri: "Baryt pha ~30% đường uống (hoặc qua ống thông tá tràng)" },
-      { ten: "Chuẩn bị", giaTri: "Ăn ít bã 2 ngày, nhuận tràng, thụt tháo sạch" }
+      { ten: "Thuốc cản quang", giaTri: "Baryt sulfat pha loãng đường uống (1 cốc ≈ 240 ml; chỉ ruột non: 2 cốc ≈ 480 ml); i-ốt tan trong nước nếu nghi thủng / sắp mổ" },
+      { ten: "Chuẩn bị BN", giaTri: "Nhịn ăn uống ≥ 8 giờ, ăn ít bã 48 giờ, không hút thuốc / nhai kẹo; đi tiểu trước chụp" },
+      { ten: "Tư thế thường quy", giaTri: "PA nằm sấp theo thời gian (15–30 phút đầu, mỗi 30 phút đến 2 giờ, sau đó mỗi giờ) + soi khu trú hồi manh tràng" },
+      { ten: "kV", giaTri: "100–125 kV (phim 30 phút đầu); 85–95 kV có thể dùng cho phim từ 1 giờ trở đi" },
+      { ten: "Khoảng cách / lưới", giaTri: "SID tối thiểu 102 cm; có lưới; IR 35 × 43 cm dọc" },
+      { ten: "Thiết bị", giaTri: "Máy X-quang tăng sáng truyền hình (soi chiếu) + nón ép (compression cone); ống thông tá–hỗng tràng nếu làm enteroclysis" }
     ],
     noiDung: [
-      { tieuDe: "Đại cương & chỉ định", items: [
-        "Tạo đối quang toàn bộ tiểu tràng (tá tràng → manh tràng), độ căng quai ruột vừa phải, không chồng lấp.",
-        "Chỉ định: kém hấp thu, xuất huyết, tắc không rõ nguyên nhân, bệnh Crohn, đau bụng mơ hồ…"
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Khảo sát hình thái và chức năng (thời gian lưu thông) của tá tràng, hỗng tràng, hồi tràng; do khảo sát chức năng nên phải tính giờ.",
+        "Viêm ruột (enteritis), bệnh Crohn (regional enteritis): hình \"đá lát\" (cobblestone), \"dấu dây\" (string sign).",
+        "Nhiễm Giardia (giardiasis), hội chứng kém hấp thu / sprue, bệnh celiac, bệnh Whipple: quai ruột giãn, nếp niêm mạc dày.",
+        "Tắc ruột (ileus — liệt hoặc cơ học), u ruột non (lành / ác; lymphoma hình \"chồng đồng xu\", adenocarcinoma hình \"nhẫn khăn ăn\").",
+        "Túi thừa Meckel hiếm thấy trên phim baryt — ưu tiên xạ hình (y học hạt nhân)."
       ]},
-      { tieuDe: "Chuẩn bị người bệnh", items: [
-        "Ăn không tồn đọng 2 ngày; nhuận tràng 2 ngày; ngừng thuốc ảnh hưởng nhu động/cản quang 12 giờ.",
-        "Thụt tháo đại tràng 1,5–2 lít nước ấm (tránh trào ngược dịch/phân vào hồi – hỗng tràng)."
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Nghi thủng tạng rỗng hoặc BN sắp phẫu thuật: KHÔNG dùng baryt — thay bằng thuốc i-ốt tan trong nước.",
+        "Nghi tắc đại tràng: chống chỉ định uống baryt; cần loại trừ trước bằng phim bụng cấp cứu và chụp đại tràng.",
+        "Trẻ nhỏ / BN mất nước: thận trọng với i-ốt tan trong nước (ưu trương) vì kéo nước vào lòng ruột, làm mất nước nặng thêm.",
+        "Phụ nữ tuổi sinh đẻ: hỏi kinh nguyệt; chùm tia qua chậu – tử cung nên tránh chụp khi có thai, nếu không chắc báo bác sĩ (có thể thử thai)."
       ]},
-      { tieuDe: "Các bước (đường uống)", items: [
-        "Chụp bụng không chuẩn bị trước để loại trừ chống chỉ định.",
-        "Uống ~300 ml Baryt 30%, theo dõi dưới tăng sáng.",
-        "Chụp sau 20–30 phút (nằm ngửa, toàn bụng); uống thêm cốc 300 ml mỗi 30 phút đến khi thuốc ngấm hồi – manh tràng (có thể tới 1h30–2h).",
-        "Chụp khu trú vùng hồi manh tràng để kết thúc. (Qua ống thông tá tràng: bơm 80–100 ml/phút, tổng ~1 lít, đối quang kép bằng hơi/methylcellulose.)"
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Giống chuẩn bị chụp dạ dày – tá tràng: dạ dày phải rỗng; nhịn ăn uống ít nhất 8 giờ trước chụp.",
+        "Lý tưởng: chế độ ăn ít bã 48 giờ trước; không hút thuốc, không nhai kẹo trong thời gian nhịn.",
+        "Cho BN đi tiểu trước chụp để bàng quang căng không đẩy lệch hồi tràng.",
+        "Giải thích cho BN: baryt thường tới đại tràng sau 2–3 giờ nhưng thời gian rất khác nhau giữa các BN."
       ]},
-      { tieuDe: "⚠️ Chống chỉ định", items: [
-        "Nghi thủng ruột, nhồi máu mạc treo, xoắn ruột — không dùng Baryt."
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Baryt sulfat pha loãng (thin mixture) cho đa số trường hợp; pha đúng hướng dẫn nhà sản xuất.",
+        "Nhu động chậm: có thể cho uống nước đá hoặc chất kích thích, hoặc pha thêm i-ốt tan trong nước vào baryt để tăng tốc lưu thông.",
+        "Chuẩn bị máy soi chiếu, nón ép, IR 35 × 43 cm cho phim \"overhead\" và dấu thời gian (time marker), dấu P/T.",
+        "Enteroclysis: ống thông chuyên dụng, baryt đậm đặc, methylcellulose hoặc khí; Intubation: ống thông một nòng (chẩn đoán) hoặc ống Miller-Abbott hai nòng (điều trị giảm áp)."
+      ]},
+      { tieuDe: "Quy trình soi chiếu (tổng quát)", items: [
+        "Có 4 phương pháp: (1) dạ dày – ruột non kết hợp, (2) chỉ ruột non, (3) enteroclysis (đối quang kép), (4) đặt ống thông (đối quang đơn); (1)–(2) thường dùng nhất.",
+        "Luôn chụp bụng không chuẩn bị (scout) trước khi cho thuốc cản quang.",
+        "Kết hợp với dạ dày: sau khi chụp dạ dày xong, uống thêm 1 cốc baryt; ghi giờ uống cốc đầu (~240 ml) làm mốc tính giờ (một số nơi tính từ cốc 2).",
+        "Chỉ ruột non: uống 2 cốc (~480 ml), ghi giờ; phim đầu sau 15 hoặc 30 phút, định tâm cao lấy cả dạ dày.",
+        "Lịch chụp: mỗi 15–30 phút trong 2 giờ đầu; quá 2 giờ thì chụp mỗi giờ đến khi baryt qua van hồi manh tràng vào đại tràng lên.",
+        "Mỗi phim xử lý xong phải đưa bác sĩ xem ngay; bác sĩ có thể soi thêm hoặc yêu cầu phim bổ sung.",
+        "Kết thúc: soi và chụp khu trú hồi tràng cuối – van hồi manh tràng với nón ép để tách các quai ruột.",
+        "Enteroclysis: đặt ống thông tới góc tá–hỗng tràng (dây chằng Treitz), bơm baryt đậm đặc ~100 ml/phút rồi bơm methylcellulose hoặc khí tạo đối quang kép.",
+        "Sau enteroclysis rút ống thông, dặn uống nhiều nước; có thể dùng nhuận tràng để thải baryt."
+      ]},
+      { tieuDe: "Tư thế 1 — PA nằm sấp theo thời gian (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm sấp, gối đầu (nằm ngửa AP nếu không sấp được); tay đưa lên cạnh đầu, chân duỗi, kê dưới cổ chân; mặt phẳng dọc giữa (MSP) trùng đường giữa bàn, không xoay.",
+        "Tư thế bệnh nhân: nằm sấp giúp ép bụng tách các quai ruột; BN gầy (asthenic) có thể cho đầu thấp (Trendelenburg) để tách quai hồi tràng.",
+        "Vùng chụp / định tâm: phim 15–30 phút đầu định tâm cao ~5 cm trên mào chậu (khoảng 3/4 IR nằm trên mào chậu) để lấy cả dạ dày.",
+        "Vùng chụp / định tâm: các phim sau (mỗi 30 phút, mỗi giờ) định tâm tia và giữa IR ngang mào chậu; khu trú 4 cạnh.",
+        "Tia trung tâm: vuông góc IR; SID tối thiểu 102 cm; IR 35 × 43 cm dọc, có lưới; 100–125 kV (phim từ 1 giờ có thể 85–95 kV).",
+        "Hô hấp / thời điểm: nín thở, bấm khi thở ra; ghi dấu thời gian trên mỗi phim.",
+        "Phim đạt: thấy toàn bộ ruột non trên mỗi phim, phim đầu có cả dạ dày; cánh chậu và cột sống thắt lưng cân đối (không xoay).",
+        "Phim đạt: kỹ thuật đủ thấy ruột đầy thuốc mà không cháy đoạn chỉ có ít baryt; bờ sắc nét (không cử động).",
+        "Phim đạt: thông tin BN, dấu thời gian, dấu P/T rõ, không đè lên giải phẫu cần xem."
+      ]},
+      { tieuDe: "Tư thế 2 — Chụp khu trú hồi manh tràng (soi chiếu, thường kèm)", items: [
+        "Tư thế bệnh nhân: theo chỉ định bác sĩ soi chiếu, thường nằm ngửa dưới nón ép.",
+        "Vùng chụp / định tâm: hồi tràng cuối – van hồi manh tràng – manh tràng; hạ nón ép để tách quai hồi tràng.",
+        "Tia trung tâm: theo màn tăng sáng; IR nhỏ hơn hoặc chụp số hóa (spot).",
+        "Hô hấp / thời điểm: khi baryt đã tới hồi tràng cuối / manh tràng; nín thở khi chụp.",
+        "Phim đạt: van hồi manh tràng, hồi tràng cuối và manh tràng tách rõ, không chồng quai."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Che chắn mọi mô nhạy cảm phóng xạ ngoài vùng khảo sát; khu trú chùm tia 4 cạnh.",
+        "Hạn chế thời gian soi; người trong phòng mặc áo chì, bác sĩ soi có găng chì.",
+        "Ảnh số: không tăng mAs vô cớ; kiểm tra chỉ số phơi sáng (exposure index) sau mỗi phim.",
+        "Trẻ em: baryt qua ruột non nhanh hơn — chụp mỗi 20–30 phút, thường tới van hồi manh tràng trong ~1 giờ; xếp lịch sáng sớm."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Thời gian lưu thông thay đổi nhiều giữa các BN (thường 2–3 giờ tới đại tràng); khám kết thúc khi baryt tới manh tràng / đại tràng lên.",
+        "Bác sĩ có thể yêu cầu phim muộn theo dõi baryt qua đại tràng (thường tới trực tràng trong 24 giờ).",
+        "Sau khám: uống nhiều nước, ăn nhiều chất xơ để tránh táo bón do baryt (đặc biệt người cao tuổi)."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Nghi thủng ruột hoặc sắp mổ: tuyệt đối không cho baryt — dùng i-ốt tan trong nước.",
+        "Nghi tắc đại tràng: không cho uống baryt trước khi loại trừ tắc.",
+        "Enteroclysis có nguy cơ thủng ruột khi đặt ống thông và gây khó chịu nhiều hơn."
       ]}
     ],
-    nguon: "QUY TRÌNH XQ KHOA CĐHA BVHVGL.docx"
+    hinhAnh: [
+      { src: "images/xq/xq-ruot-non-1-ct.jpg", caption: "Tư thế 1 — PA nằm sấp theo thời gian" },
+      { src: "images/xq/xq-ruot-non-1-phim.jpg", caption: "Tư thế 1 — PA nằm sấp theo thời gian — 30 phút" },
+      { src: "images/xq/xq-ruot-non-1-phim2.jpg", caption: "Tư thế 1 — PA nằm sấp theo thời gian — 1 giờ" },
+      { src: "images/xq/xq-ruot-non-2-phim.jpg", caption: "Tư thế 2 — Chụp khu trú hồi manh tràng (soi chiếu, thường kèm)" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13"
   },
-
   {
     id: "xq-dai-trang",
     phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
-    ten: "Chụp X-quang đại tràng (barium enema)",
-    tuKhoa: ["dai trang", "barium enema", "thut baryt", "khung dai trang"],
+    ten: "Chụp X-quang đại tràng cản quang (Barium Enema)",
+    tuKhoa: ["dai trang", "khung dai trang", "thut baryt", "barium enema", "lower gi", "doi quang kep", "double contrast", "butterfly"],
     thongSo: [
-      { ten: "Thiết bị", giaTri: "Máy tăng sáng truyền hình" },
-      { ten: "Thuốc đối quang", giaTri: "Baryt pha loãng 30–40% bơm qua hậu môn" },
-      { ten: "Chuẩn bị", giaTri: "Ăn ít bã 2 ngày, nhuận tràng, thụt tháo sạch" }
+      { ten: "Thuốc cản quang", giaTri: "Baryt: đối quang đơn 15–25% w/v; đối quang kép 75–95% w/v + khí (không khí / CO₂); i-ốt tan trong nước nếu nghi thủng / sắp mổ" },
+      { ten: "Chuẩn bị BN", giaTri: "Làm sạch toàn bộ đại tràng bằng thuốc nhuận tràng (thường nhóm muối) theo phiếu hướng dẫn; bắt buộc sạch hoàn toàn, nhất là đối quang kép" },
+      { ten: "Tư thế thường quy", giaTri: "PA/AP · RAO · LAO · LPO/RPO · nghiêng trực tràng · nằm nghiêng P & T tia ngang (đối quang kép) · PA sau thải thuốc; đặc biệt: AP/LPO chếch đầu, PA/RAO chếch chân (butterfly)" },
+      { ten: "kV", giaTri: "Đối quang đơn 100–125 kV; đối quang kép 90–100 kV; i-ốt tan trong nước 80–90 kV" },
+      { ten: "Khoảng cách / lưới", giaTri: "SID tối thiểu 102 cm; có lưới; IR 35 × 43 cm (nghiêng trực tràng 24 × 30 cm; butterfly 30 × 35 cm)" },
+      { ten: "Thiết bị / ống thông", giaTri: "Túi thụt kín dùng 1 lần, ống nối + khóa; đầu thụt nhựa, đầu bóng giữ (retention) hoặc đầu bơm khí; cọc treo ≤ 60 cm trên mặt bàn" }
     ],
     noiDung: [
-      { tieuDe: "Đại cương", items: [
-        "Cản quang khung đại tràng bằng dịch treo Baryt bơm qua hậu môn; điều kiện tiên quyết là thụt tháo ruột sạch hoàn toàn."
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Khảo sát hình thái và chức năng toàn bộ đại tràng (tên khác: BE, lower GI series).",
+        "Viêm đại tràng, viêm loét đại tràng (hình \"đá lát\", đại tràng \"ống khói\" mất ngấn) — đối quang kép được ưu tiên.",
+        "Túi thừa (diverticulosis / diverticulitis), polyp, u đại tràng (tổn thương \"lõi táo\" / \"nhẫn khăn ăn\") — nên chụp đối quang kép.",
+        "Lồng ruột (intussusception): đơn quang hoặc bơm khí — có thể có vai trò điều trị (tháo lồng).",
+        "Xoắn đại tràng (volvulus): đối quang đơn; dấu \"mỏ chim\" (beak sign) tại chỗ xoắn.",
+        "Tắc ruột (ileus, xoắn, lồng ruột) là chỉ định chung của các tư thế chụp."
       ]},
-      { tieuDe: "Chuẩn bị người bệnh", items: [
-        "Ăn không tồn đọng (ít xơ bã, không thức ăn lên men) 2 ngày; nhuận tràng 2 ngày.",
-        "Thụt tháo 1,5–2 lít nước ấm (đặt cao 40 cm, giữ 10 phút), làm 2 lần trước chụp."
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Nghi thủng tạng rỗng hoặc nghi tắc đại tràng: không dùng baryt — dùng i-ốt tan trong nước (kém cản quang hơn).",
+        "Viêm ruột thừa cấp: thường không chụp vì nguy cơ thủng; ưu tiên siêu âm ép hoặc CT.",
+        "Mới soi đại tràng / soi đại tràng sigma có sinh thiết: thành ruột yếu, dễ thủng — phải báo bác sĩ trước khi làm.",
+        "Chống chỉ định thuốc tẩy mạnh: chảy máu nhiều, tiêu chảy nặng, tắc ruột, viêm (vd viêm ruột thừa).",
+        "Hỏi dị ứng thuốc cản quang và dị ứng latex (dùng đầu thụt, ống, găng không latex).",
+        "BN đái tháo đường: không dùng glucagon trước / trong thủ thuật trừ khi bác sĩ chỉ định."
       ]},
-      { tieuDe: "Các bước chính", items: [
-        "Chụp bụng không chuẩn bị trước.",
-        "Bốc Baryt ấm đặt cao > 40 cm, luồn canuyn hậu môn, bơm từ từ dưới theo dõi tăng sáng.",
-        "Chụp 3 thì: (1) đầy thuốc — đánh giá trương lực; (2) sau đi ngoài — xem niêm mạc; (3) bơm hơi đối quang kép — xem niêm mạc & thành.",
-        "Tư thế theo đoạn: trực tràng (chếch sau trái, nghiêng), sigma (chếch sau trái), góc lách (chếch sau phải), góc gan…"
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Đại tràng phải sạch hoàn toàn — phân tồn đọng che khuất giải phẫu hoặc gây chẩn đoán sai, phải hẹn chụp lại (nhất là đối quang kép).",
+        "Thuốc nhuận tràng: nhóm muối (magnesi citrat / sulfat) thường dùng; nhóm kích thích (dầu thầu dầu) nay ít dùng.",
+        "Mặc áo choàng cotton mở – buộc phía sau (không loại chui đầu); BN ngoại trú cởi hết quần áo, giày tất, phát dép dùng 1 lần.",
+        "Hỏi tiền sử, giải thích kỹ từng bước; giữ kín đáo cho BN suốt quá trình.",
+        "Phụ nữ tuổi sinh đẻ: hỏi kinh nguyệt; tránh chụp khi có thai trừ khi thật cần thiết."
       ]},
-      { tieuDe: "⚠️ Chống chỉ định", items: [
-        "Nghi thủng — dùng thuốc i-ốt tan trong nước thay cho Baryt."
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Phòng soi sạch; bàn nằm ngang, trải tấm lót chống thấm; đặt hẹn giờ soi (thường tối đa 5 phút); chuẩn bị IR cho phim \"overhead\".",
+        "Khay Bucky đẩy về cuối chân bàn (bóng dưới bàn) để mở tấm chắn khe Bucky, giảm liều cho người soi; chuẩn bị áo chì, găng chì.",
+        "Sẵn khăn giấy, khăn, ga thay, bô, áo thay, thùng rác, chất bôi trơn tan trong nước.",
+        "Pha thuốc đúng hướng dẫn; dùng nước nhiệt độ phòng (~29–32 °C); TUYỆT ĐỐI không dùng nước nóng (bỏng niêm mạc). Nước lạnh có thể gây co thắt.",
+        "Đối quang kép: baryt đặc tỉ lệ gần 1:1 (như kem đặc). Lắc đều túi thụt trước khi đặt đầu thụt để baryt không lắng.",
+        "Chống co thắt: có thể pha lidocain vào thuốc; luôn có sẵn glucagon tiêm tĩnh mạch nếu co thắt.",
+        "Đặt đầu thụt — B1: giải thích, trả lời thắc mắc của BN.",
+        "Đặt đầu thụt — B2: BN tư thế Sims: nằm nghiêng trái, nghiêng ra trước, chân phải gấp gối – háng đặt trước chân trái.",
+        "Đặt đầu thụt — B3: lắc túi lần nữa, xả baryt qua ống và đầu thụt để đuổi hết khí.",
+        "Đặt đầu thụt — B4: mang găng, bôi trơn kỹ đầu thụt bằng chất bôi trơn tan trong nước.",
+        "Đặt đầu thụt — B5: vén mông phải; khi BN thở ra, đưa đầu thụt hướng về rốn khoảng 2,5–4 cm.",
+        "Đặt đầu thụt — B6: sau đó hướng lên trên, hơi ra trước theo đường cong trực tràng; tổng chiều sâu không quá 3–4 cm; KHÔNG ép đẩy.",
+        "Đặt đầu thụt — B7: dán băng cố định ống; không bơm bóng giữ trừ khi bác sĩ yêu cầu (chỉ 1–2 nhát khí để giữ, bơm đầy dưới soi chiếu).",
+        "Đặt đầu thụt — B8: túi thụt / cọc treo không cao quá 60 cm trên mặt bàn; khóa ống đóng, chưa cho baryt chảy vào."
+      ]},
+      { tieuDe: "Quy trình soi chiếu (tổng quát)", items: [
+        "Chụp phim bụng không chuẩn bị (scout) trước khi đưa thuốc cản quang — áp dụng cho mọi khám có thuốc cản quang.",
+        "KTV điều khiển dòng thuốc theo lệnh bác sĩ: mở kẹp thì nói \"mở baryt\", kẹp lại thì nói \"khóa baryt\"; giữ ống không gập / tuột khi BN đổi tư thế.",
+        "Bác sĩ soi tổng quát bụng – ngực, bơm baryt ngược dòng từ trực tràng đến manh tràng, chụp khu trú từng đoạn; cuối cùng cho ít baryt trào qua van hồi manh tràng.",
+        "Đối quang đơn: chỉ dùng baryt loãng (hoặc i-ốt tan trong nước nếu sắp mổ).",
+        "Đối quang kép 2 thì: baryt đặc vào nửa trái tới góc lách → bơm khí đẩy sang phải, hạ túi xả bớt baryt → bơm nhiều khí làm căng, chỉ còn lớp baryt phủ niêm mạc.",
+        "Đối quang kép 1 thì: bơm baryt đặc ở tư thế hơi đầu thấp, kẹp ống, đặt bàn ngang rồi bơm khí và xoay BN các tư thế chếch, nghiêng — giảm thời gian và liều.",
+        "Đối quang kép phát hiện polyp, túi thừa tốt hơn đơn quang; luôn bơm khí dưới soi chiếu, không để khối khí đi trước khối baryt.",
+        "Phim \"overhead\" sau soi chụp nhanh khi ruột còn đầy; đầu thụt thường có thể rút trước (trừ đầu bóng giữ — để đến khi BN sẵn sàng thải).",
+        "Thải thuốc: đưa BN đi vệ sinh, cho bô, hoặc hạ túi xuống sàn cho baryt chảy ngược về; đầu bóng: kẹp, tháo ống, xả bóng khi BN đã ngồi bô.",
+        "Sau thải thuốc chụp phim PA; nếu còn nhiều baryt cho thêm thời gian và chụp lại.",
+        "Ảnh số: phim overhead có thể không cần nếu đã có ảnh soi số; khi chụp vẫn phải khu trú, định tâm đúng, kiểm tra chỉ số phơi sáng."
+      ]},
+      { tieuDe: "Tư thế 1 — PA hoặc AP (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm sấp (PA, ưu tiên vì ép bụng cho đậm độ đều) hoặc ngửa (AP), gối đầu; MSP trùng đường giữa bàn, không xoay.",
+        "Vùng chụp / định tâm: tia và giữa IR ngang mào chậu; lấy bóng trực tràng ở bờ dưới phim; khu trú 4 cạnh.",
+        "Vùng chụp / định tâm: góc lách có thể bị cắt — một số quy trình chụp thêm phim định tâm cao; BN to béo dùng 2 IR 35 × 43 cm đặt ngang.",
+        "Tia trung tâm: vuông góc IR; SID ≥ 102 cm; IR 35 × 43 cm dọc, có lưới; 100–125 kV (đơn), 90–100 kV (kép), 80–90 kV (i-ốt).",
+        "Hô hấp / thời điểm: nín thở khi thở ra; ngay sau soi, ruột còn đầy thuốc.",
+        "Phim đạt: thấy toàn bộ đại tràng kể cả góc lách; đối quang kép: đại tràng ngang chủ yếu đầy baryt trên PA, đầy khí trên AP.",
+        "Phim đạt: cánh chậu và cột sống thắt lưng cân đối; không cháy niêm mạc đoạn chứa khí; bờ sắc nét."
+      ]},
+      { tieuDe: "Tư thế 2 — Chếch trước phải RAO (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm sấp nghiêng xoay 35–45° (bên phải sát bàn); tay trái lên gối, tay phải ra sau, gối trái hơi gấp.",
+        "Vùng chụp / định tâm: tia cách MSP ~2,5 cm về bên trái, ngang mào chậu; BN lớn có thể hạ 2,5–5 cm dưới mào chậu để lấy bóng trực tràng.",
+        "Vùng chụp / định tâm: cần góc gan thì chụp thêm phim định tâm 2,5–5 cm trên mào chậu.",
+        "Tia trung tâm: vuông góc IR; SID ≥ 102 cm; IR 35 × 43 cm dọc, có lưới; kV như PA.",
+        "Hô hấp / thời điểm: nín thở khi thở ra.",
+        "Phim đạt: góc gan, đại tràng lên và sigma \"mở\", ít chồng; có bóng trực tràng ở bờ dưới.",
+        "Phim đạt: cột sống song song bờ phim; cánh chậu phải ngắn lại, trái dài ra."
+      ]},
+      { tieuDe: "Tư thế 3 — Chếch trước trái LAO (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm sấp nghiêng xoay 35–45° (bên trái sát bàn); tay phải lên gối, tay trái ra sau, gối phải hơi gấp.",
+        "Vùng chụp / định tâm: tia cách MSP ~2,5 cm về bên phải, 2,5–5 cm trên mào chậu để lấy góc lách.",
+        "Vùng chụp / định tâm: định tâm cao thường cắt phần thấp — chụp thêm phim hạ 5–7,5 cm để lấy vùng trực tràng.",
+        "Tia trung tâm: vuông góc IR; SID ≥ 102 cm; IR 35 × 43 cm dọc, có lưới; kV như PA.",
+        "Hô hấp / thời điểm: nín thở khi thở ra.",
+        "Phim đạt: góc lách \"mở\", ít chồng; đại tràng xuống thấy rõ.",
+        "Phim đạt: cột sống song song bờ phim; cánh chậu phải dài ra, trái ngắn lại."
+      ]},
+      { tieuDe: "Tư thế 4 — Chếch sau LPO và RPO (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm ngửa nghiêng xoay 35–45° sang trái (LPO) và phải (RPO); khuỷu bên cao để trước đầu, tay kia xuôi; gối bên cao hơi gấp.",
+        "Vùng chụp / định tâm: tia ngang mào chậu, cách MSP ~2,5 cm về phía bên cao; RPO cần góc lách thì thêm phim cao hơn 5–7,5 cm.",
+        "Tia trung tâm: vuông góc IR; SID ≥ 102 cm; IR 35 × 43 cm dọc, có lưới; kV như PA.",
+        "Hô hấp / thời điểm: bấm khi thở ra.",
+        "Phim đạt: LPO — góc gan, đại tràng lên và trực tràng – sigma \"mở\"; RPO — góc lách và đại tràng xuống \"mở\".",
+        "Phim đạt: có bóng trực tràng (thường cần thêm phim thấp); không nghiêng, cột sống song song bờ phim; cánh chậu bên sát bàn dài ra."
+      ]},
+      { tieuDe: "Tư thế 5 — Nghiêng trực tràng / nằm sấp tia ngang (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm nghiêng (thường nghiêng trái), gối đầu; gối gấp chồng nhau, tay đưa trước đầu; vai – háng chồng khít. Đối quang kép: nằm sấp, tia ngang (ventral decubitus).",
+        "Vùng chụp / định tâm: ngang gai chậu trước trên (ASIS), trên mặt phẳng giữa trán (giữa ASIS và mặt sau xương cùng); mặt phẳng nách giữa trùng giữa bàn.",
+        "Tia trung tâm: vuông góc IR (nằm ngang khi ventral decubitus); SID ≥ 102 cm; IR 24 × 30 cm dọc, có lưới; 100–125 kV; dùng phin bù / phin nêm cho tư thế tia ngang.",
+        "Hô hấp / thời điểm: nín thở khi thở ra.",
+        "Phim đạt: vùng trực tràng – sigma đầy thuốc; hai chỏm xương đùi chồng nhau (không xoay).",
+        "Phim đạt: đủ xuyên thấu qua khung chậu – háng; thấy polyp, hẹp, rò trực tràng – bàng quang / tử cung."
+      ]},
+      { tieuDe: "Tư thế 6 — Nằm nghiêng phải tia ngang, AP/PA (thường quy — đối quang kép)", items: [
+        "Tư thế bệnh nhân: nằm nghiêng phải trên đệm thấu xạ, gối đầu, tay đưa lên, gối gấp; lưới rời sau lưng (AP) hoặc BN quay mặt về lưới / bàn đứng (PA); khóa bánh xe cáng.",
+        "Vùng chụp / định tâm: mào chậu ở giữa IR; tia ngang mào chậu và MSP; BN to béo dùng 2 IR 35 × 43 cm đặt ngang.",
+        "Tia trung tâm: nằm ngang, vuông góc IR; SID ≥ 102 cm; IR 35 × 43 cm dọc theo BN, Bucky / lưới; 90–100 kV; phin bù đặt phía bụng nằm trên.",
+        "Hô hấp / thời điểm: nín thở khi thở ra; làm càng nhanh càng tốt.",
+        "Phim đạt: toàn bộ đại tràng, nửa trái (góc lách, đại tràng xuống) chứa khí ở phía trên; khung chậu và lồng ngực cân đối.",
+        "Phim đạt: thấy rõ niêm mạc đoạn chứa khí, không cháy; nếu thường xuyên cháy, cân nhắc dùng phin bù."
+      ]},
+      { tieuDe: "Tư thế 7 — Nằm nghiêng trái tia ngang, AP/PA (thường quy — đối quang kép)", items: [
+        "Tư thế bệnh nhân: nằm nghiêng trái trên đệm thấu xạ, gối đầu, tay đưa lên, gối gấp; vai – háng chồng khít; khóa bánh xe cáng.",
+        "Vùng chụp / định tâm: mào chậu ở giữa IR; tia ngang mào chậu và MSP; BN to béo dùng 2 IR đặt ngang.",
+        "Tia trung tâm: nằm ngang, vuông góc IR; SID ≥ 102 cm; IR 35 × 43 cm, Bucky / lưới; 90–100 kV; phin bù phía bụng nằm trên.",
+        "Hô hấp / thời điểm: nín thở khi thở ra; mẹo: chụp xong bên này cho BN lăn sang bên kia và xoay cáng ngược đầu, đỡ phải cho BN ngồi dậy.",
+        "Phim đạt: toàn bộ đại tràng, nửa phải (góc gan, đại tràng lên, manh tràng) chứa khí; khung chậu, lồng ngực cân đối.",
+        "Phim đạt: niêm mạc đoạn chứa khí rõ, không quá xuyên thấu."
+      ]},
+      { tieuDe: "Tư thế 8 — PA (AP) sau thải thuốc (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm sấp (PA) là chính, nằm ngửa (AP) nếu cần; gối đầu; MSP trùng giữa bàn, không xoay.",
+        "Vùng chụp / định tâm: tia và giữa IR ngang mào chậu; lấy bóng trực tràng ở bờ dưới.",
+        "Tia trung tâm: vuông góc IR; SID ≥ 102 cm; IR 35 × 43 cm dọc, có lưới; 90–100 kV (kV thấp hơn để không quá xuyên thấu); đặt dấu \"sau thải thuốc\".",
+        "Hô hấp / thời điểm: sau khi BN thải đủ; nếu chưa sạch, chụp lại sau khi thải thêm (có thể cho uống cà phê / trà kích thích).",
+        "Phim đạt: toàn bộ đại tràng chỉ còn ít thuốc tồn dư, thấy rõ nếp niêm mạc (phát hiện polyp nhỏ); không xoay; dấu P/T và dấu sau thải thuốc rõ."
+      ]},
+      { tieuDe: "Tư thế 9 — AP chếch đầu / LPO chếch đầu \"butterfly\" (đặc biệt)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, chân duỗi, tay xuôi hoặc bắt chéo ngực (AP); hoặc xoay 30–40° sang LPO, tay phải lên, gối phải hơi gấp.",
+        "Vùng chụp / định tâm: AP — dưới ASIS 5 cm, trên MSP; LPO — dưới 5 cm và vào trong 5 cm so với ASIS phải.",
+        "Tia trung tâm: chếch đầu 30–40°; SID ≥ 102 cm; IR 30 × 35 cm dọc (hoặc trường 35 × 43 cm), có lưới; kV như PA.",
+        "Hô hấp / thời điểm: nín thở khi thở ra; làm nhanh.",
+        "Phim đạt: đoạn trực tràng – sigma kéo dài, ít chồng quai hơn AP thẳng; bờ sắc nét."
+      ]},
+      { tieuDe: "Tư thế 10 — PA chếch chân / RAO chếch chân \"butterfly\" (đặc biệt)", items: [
+        "Tư thế bệnh nhân: nằm sấp, MSP giữa bàn, không xoay (PA); hoặc xoay 35–45° sang RAO, tay trái lên, tay phải xuôi, gối trái hơi gấp.",
+        "Vùng chụp / định tâm: PA — tia ra ngang ASIS, trên MSP; RAO — tia ra ngang ASIS, cách gai sống thắt lưng 5 cm về bên trái.",
+        "Tia trung tâm: chếch chân 30–40°; SID ≥ 102 cm; IR 30 × 35 cm dọc, có lưới; kV như PA.",
+        "Hô hấp / thời điểm: nín thở khi thở ra; làm nhanh.",
+        "Phim đạt: trực tràng – sigma kéo dài, ít chồng; đối quang kép cho thấy vùng này tốt nhất, không cháy đoạn chứa khí."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Che chắn mô nhạy cảm ngoài vùng khảo sát; khu trú 4 cạnh.",
+        "Khay Bucky đẩy về cuối bàn khi soi (bóng dưới bàn) để giảm liều sinh dục cho người soi; mọi người trong phòng mặc áo chì.",
+        "Đối quang kép 1 thì giúp giảm thời gian và liều; ảnh số: không tăng mAs vô cớ, kiểm tra chỉ số phơi sáng."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Chụp các phim overhead nhanh nhất có thể vì BN khó giữ thuốc; đối quang kép dễ cháy đoạn chứa khí — dùng phin bù cho tư thế nằm nghiêng / nằm sấp tia ngang.",
+        "Co thắt đại tràng thường gặp (lo lắng, căng quá mức) — báo bác sĩ; trấn an BN thở bằng miệng, sẽ khóa thuốc khi đau quặn.",
+        "Người cao tuổi: kiên nhẫn, đề phòng ngã khỏi bàn, nên dùng đầu thụt bóng giữ; trẻ nhũ nhi dùng ống mềm silicone 10F.",
+        "Hậu môn nhân tạo (colostomy): dùng đầu tưới thuôn hoặc ống bóng nhỏ qua lỗ mở; lỗ mở dễ thủng — thường do bác sĩ đặt.",
+        "Sau khám: uống nhiều nước, ăn nhiều chất xơ để tránh táo bón / tắc do baryt."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Không bao giờ ép đẩy đầu thụt vào trực tràng — nguy cơ thủng trực tràng; khó đặt thì nhờ bác sĩ đặt dưới soi chiếu.",
+        "Bóng giữ chỉ bơm đầy dưới soi chiếu theo lệnh bác sĩ — nguy cơ vỡ ruột.",
+        "Túi thụt không cao quá 60 cm trên mặt bàn khi bắt đầu; kiểm tra nhiệt độ nước pha thuốc (quá nóng hay quá lạnh đều gây hại).",
+        "Nghi thủng, nghi tắc đại tràng, viêm ruột thừa cấp, mới sinh thiết qua nội soi: không dùng baryt / báo bác sĩ trước.",
+        "Luôn đưa BN tới nhà vệ sinh sau khám — BN có thể ngất trong hoặc sau khi thải thuốc."
       ]}
     ],
-    nguon: "QUY TRÌNH XQ KHOA CĐHA BVHVGL.docx"
+    hinhAnh: [
+      { src: "images/xq/xq-dai-trang-1-ct.jpg", caption: "Tư thế 1 — PA hoặc AP" },
+      { src: "images/xq/xq-dai-trang-1-phim.jpg", caption: "Tư thế 1 — PA hoặc AP" },
+      { src: "images/xq/xq-dai-trang-2-ct.jpg", caption: "Tư thế 2 — Chếch trước phải RAO" },
+      { src: "images/xq/xq-dai-trang-2-phim.jpg", caption: "Tư thế 2 — Chếch trước phải RAO" },
+      { src: "images/xq/xq-dai-trang-3-ct.jpg", caption: "Tư thế 3 — Chếch trước trái LAO" },
+      { src: "images/xq/xq-dai-trang-3-phim.jpg", caption: "Tư thế 3 — Chếch trước trái LAO" },
+      { src: "images/xq/xq-dai-trang-4-ct.jpg", caption: "Tư thế 4 — Chếch sau LPO và RPO" },
+      { src: "images/xq/xq-dai-trang-4-phim.jpg", caption: "Tư thế 4 — Chếch sau LPO và RPO — LPO" },
+      { src: "images/xq/xq-dai-trang-4-phim2.jpg", caption: "Tư thế 4 — Chếch sau LPO và RPO — RPO" },
+      { src: "images/xq/xq-dai-trang-5-ct.jpg", caption: "Tư thế 5 — Nghiêng trực tràng / nằm sấp tia ngang" },
+      { src: "images/xq/xq-dai-trang-5-phim.jpg", caption: "Tư thế 5 — Nghiêng trực tràng / nằm sấp tia ngang" },
+      { src: "images/xq/xq-dai-trang-6-ct.jpg", caption: "Tư thế 6 — Nằm nghiêng phải tia ngang, AP/PA" },
+      { src: "images/xq/xq-dai-trang-6-phim.jpg", caption: "Tư thế 6 — Nằm nghiêng phải tia ngang, AP/PA" },
+      { src: "images/xq/xq-dai-trang-7-ct.jpg", caption: "Tư thế 7 — Nằm nghiêng trái tia ngang, AP/PA" },
+      { src: "images/xq/xq-dai-trang-7-phim.jpg", caption: "Tư thế 7 — Nằm nghiêng trái tia ngang, AP/PA" },
+      { src: "images/xq/xq-dai-trang-8-ct.jpg", caption: "Tư thế 8 — PA (AP) sau thải thuốc" },
+      { src: "images/xq/xq-dai-trang-8-phim.jpg", caption: "Tư thế 8 — PA (AP) sau thải thuốc" },
+      { src: "images/xq/xq-dai-trang-9-ct.jpg", caption: "Tư thế 9 — AP chếch đầu / LPO chếch đầu butterfly" },
+      { src: "images/xq/xq-dai-trang-9-phim.jpg", caption: "Tư thế 9 — AP chếch đầu / LPO chếch đầu butterfly" },
+      { src: "images/xq/xq-dai-trang-10-ct.jpg", caption: "Tư thế 10 — PA chếch chân / RAO chếch chân butterfly" },
+      { src: "images/xq/xq-dai-trang-10-phim.jpg", caption: "Tư thế 10 — PA chếch chân / RAO chếch chân butterfly" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13"
   },
-
+  {
+    id: "xq-chup-tong-phan",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
+    ten: "Chụp tống phân (Defecography / Evacuative proctography)",
+    tuKhoa: ["chup tong phan", "tong phan", "defecography", "defecogram", "evacuative proctography", "truc trang hau mon", "sa truc trang", "rectocele", "goc hau mon truc trang"],
+    thongSo: [
+      { ten: "Thuốc cản quang", giaTri: "Baryt rất đặc, tối thiểu 100% w/v (Anatrast ống dùng sẵn hoặc baryt trộn bột khoai tây); có thể bơm baryt lỏng đặc trước để xem sigma – trực tràng" },
+      { ten: "Thiết bị", giaTri: "Bô chuyên dụng (commode) gắn bệ đỡ chân của bàn dựng đứng, kẹp cố định; dụng cụ bơm cơ học (applicator) + bơm tiêm, ống trực tràng" },
+      { ten: "Tư thế thường quy", giaTri: "Nghiêng: phim định vị · ngồi bô thì nghỉ và thì rặn · ghi hình trong lúc tống phân · nằm nghiêng sau thải thuốc" },
+      { ten: "Mốc giải phẫu", giaTri: "Góc hậu môn – trực tràng (anorectal angle) phải thấy trên mọi phim; đặt viên chì nhỏ (BB) đánh dấu lỗ hậu môn" },
+      { ten: "Chuẩn bị BN", giaTri: "Cởi hết quần áo, mặc áo choàng bệnh viện; giải thích kỹ, giữ kín đáo" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Khảo sát chức năng hậu môn – trực tràng ở thì nghỉ và thì tống phân (đại tiện); là kỹ thuật chuyên sâu, chỉ làm ở một số cơ sở, hay gặp ở trẻ em hoặc người trẻ.",
+        "Sa lồi trực tràng (rectocele): túi bịt do yếu thành trước hoặc sau trực tràng, có thể còn giữ phân sau khi thải.",
+        "Lồng trực tràng (rectal intussusception) và sa trực tràng (rectal prolapse)."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Sách không nêu chống chỉ định riêng cho kỹ thuật này.",
+        "Phụ nữ tuổi sinh đẻ: hỏi kinh nguyệt; khám có khung chậu trong chùm tia chính không nên làm khi có thai trừ khi thật cần thiết.",
+        "Người cao tuổi: kỹ thuật gây căng thẳng — kiên nhẫn, giải thích đầy đủ, giữ kín đáo."
+      ]},
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Cho BN cởi toàn bộ quần áo, thay áo choàng bệnh viện.",
+        "Giải thích toàn bộ quy trình (ngồi bô, rặn, thải thuốc trước máy); bảo đảm sự kín đáo cho BN trong suốt quá trình."
+      ]},
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Dựng bàn chụp thẳng đứng; lắp bô chuyên dụng (khung có ghế ngồi, thùng hoặc túi nhựa chứa chất thải, có bánh xe) lên bệ đỡ chân và kẹp cố định.",
+        "Bô nâng – hạ cùng mặt bàn để dùng được Bucky và máy soi; ghế thường có đệm; phin lọc dưới ghế bù chênh lệch mô, giữ đậm độ và độ tương phản.",
+        "Thuốc phải rất đặc: dịch treo baryt thường thải ra quá nhanh, không kịp phát hiện bất thường.",
+        "Có thể tự pha baryt với bột khoai tây (hoặc phụ gia thương mại) đến độ sệt như khoai tây nghiền, hoặc dùng Anatrast pha sẵn trong ống dùng một lần.",
+        "Một số nơi bơm trước baryt lỏng đặc (Polibar Plus, E-Z-HD) qua bơm tiêm để đánh giá sigma và trực tràng, sau đó mới dùng Anatrast.",
+        "Dụng cụ bơm cơ học giống súng bơm keo: lắp ống Anatrast, mở đầu ống, nối ống mềm có đầu thụt; baryt lỏng đi qua ống nhựa trong luồn trong ống trực tràng.",
+        "Chuẩn bị thiết bị ghi hình: máy soi / bộ ghi số hoặc soi kỹ thuật số."
+      ]},
+      { tieuDe: "Quy trình thực hiện", items: [
+        "B1: Dựng bàn thẳng đứng, gắn bô bằng kẹp.",
+        "B2: Pha thuốc cản quang theo quy định.",
+        "B3: Cài đặt thiết bị ghi hình (soi / ghi số).",
+        "B4: BN thay áo choàng.",
+        "B5: Chụp phim định vị bằng bóng X-quang thường — phải lấy được vùng góc hậu môn – trực tràng.",
+        "B6: BN nằm nghiêng trên cáng, bơm thuốc vào trực tràng bằng dụng cụ bơm; có thể đặt viên chì nhỏ ở lỗ hậu môn.",
+        "B7: Nhanh chóng cho BN ngồi bô, chụp nghiêng ở thì nghỉ và thì rặn.",
+        "B8: Ghi hình bằng soi / bộ ghi số trong lúc BN tống phân.",
+        "B9: Phụ chụp phim nằm nghiêng sau thải thuốc.",
+        "Góc hậu môn – trực tràng thay đổi giữa thì nghỉ và thì tống phân; bác sĩ đo góc này ở các thì để phát hiện bất thường."
+      ]},
+      { tieuDe: "Tư thế 1 — Phim định vị nghiêng (thường quy)", items: [
+        "Tư thế bệnh nhân: nghiêng (sách không mô tả chi tiết).",
+        "Vùng chụp / định tâm: phải bao gồm vùng góc hậu môn – trực tràng.",
+        "Tia trung tâm: dùng bóng X-quang thường; sách không nêu SID, cỡ IR, kV.",
+        "Hô hấp / thời điểm: trước khi bơm thuốc cản quang.",
+        "Phim đạt: thấy rõ vùng góc hậu môn – trực tràng."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng ngồi bô: thì nghỉ và thì rặn (thường quy)", items: [
+        "Tư thế bệnh nhân: ngồi nghiêng trên bô chuyên dụng gắn bàn dựng đứng; tư thế nghiêng trực tràng được đa số bác sĩ ưu tiên.",
+        "Vùng chụp / định tâm: trực tràng – ống hậu môn, lấy góc hậu môn – trực tràng; viên chì đánh dấu lỗ hậu môn.",
+        "Tia trung tâm: chụp thường quy và/hoặc soi nghiêng; nâng – hạ bô theo mặt bàn để định tâm; sách không nêu kV, SID.",
+        "Hô hấp / thời điểm: chụp ở thì nghỉ (rest) và thì rặn (strain), ngay sau khi bơm thuốc.",
+        "Phim đạt: thấy góc hậu môn – trực tràng ở từng thì."
+      ]},
+      { tieuDe: "Tư thế 3 — Ghi hình trong lúc tống phân (thường quy)", items: [
+        "Tư thế bệnh nhân: ngồi nghiêng trên bô.",
+        "Vùng chụp / định tâm: hậu môn – trực tràng.",
+        "Tia trung tâm: soi nghiêng / bộ ghi số hoặc soi kỹ thuật số ghi liên tục.",
+        "Hô hấp / thời điểm: trong suốt thì tống phân (evacuation).",
+        "Phim đạt: ghi lại động học thải thuốc và góc hậu môn – trực tràng khi rặn / thải."
+      ]},
+      { tieuDe: "Tư thế 4 — Nằm nghiêng sau thải thuốc (thường quy)", items: [
+        "Tư thế bệnh nhân: nằm nghiêng.",
+        "Vùng chụp / định tâm: trực tràng – hậu môn.",
+        "Tia trung tâm: phim X-quang thường; sách không nêu thông số.",
+        "Hô hấp / thời điểm: phim cuối cùng, sau khi BN thải thuốc.",
+        "Phim đạt: đánh giá thuốc còn đọng lại (vd trong túi sa lồi trực tràng)."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Che chắn mô nhạy cảm ngoài vùng khảo sát; khu trú chùm tia.",
+        "Ảnh số: khu trú đúng, không tăng mAs vô cớ, kiểm tra chỉ số phơi sáng sau mỗi phim."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Bô phải được kẹp chắc vào bệ đỡ chân khi nâng – hạ bàn để BN ngồi vững.",
+        "Thao tác nhanh từ lúc bơm thuốc đến khi BN ngồi bô; luôn tôn trọng sự kín đáo của BN."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-tong-phan-bo.jpg", caption: "Bô chuyên dụng chụp tống phân" },
+      { src: "images/xq/xq-tong-phan-dung-cu.jpg", caption: "Dụng cụ bơm thuốc vào trực tràng" },
+      { src: "images/xq/xq-tong-phan-2-ct.jpg", caption: "Tư thế 2 — BN ngồi nghiêng trên bô" },
+      { src: "images/xq/xq-tong-phan-2-phim.jpg", caption: "Phim nghiêng khi rặn / tống phân" },
+      { src: "images/xq/xq-tong-phan-4-phim.jpg", caption: "Phim nghiêng sau thải thuốc" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13"
+  },
+  {
+    id: "xq-dai-trang-hau-mon-nhan-tao",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
+    ten: "Chụp đại tràng qua hậu môn nhân tạo (Colostomy barium enema)",
+    tuKhoa: ["hau mon nhan tao", "chup dai trang qua hau mon nhan tao", "colostomy", "colostomy barium enema", "stoma", "lo mo thong", "thut baryt"],
+    thongSo: [
+      { ten: "Thuốc cản quang", giaTri: "Baryt sulfat (lựa chọn hàng đầu), đối quang đơn hoặc kép; i-ốt tan trong nước khi có chỉ định" },
+      { ten: "Chuẩn bị BN", giaTri: "Khám không cấp cứu: tự tưới rửa lỗ mở thông trước; chế độ ăn như chụp đại tràng thường; mang dụng cụ tưới rửa và túi hậu môn nhân tạo dự phòng" },
+      { ten: "Thiết bị / ống thông", giaTri: "Bộ kit: đầu thụt qua lỗ mở, ống nối, túi baryt định lượng sẵn, miếng dán, chất bôi trơn, gạc; đầu tưới thuôn hoặc ống bóng nhỏ" },
+      { ten: "Tư thế thường quy", giaTri: "Phim định vị · ảnh soi chiếu · phim overhead sau soi theo yêu cầu · phim sau thải thuốc" },
+      { ten: "Kỹ thuật chụp", giaTri: "Như chụp đại tràng cản quang (xq-dai-trang); điều chỉnh tư thế vì giải phẫu thay đổi sau cắt đoạn ruột" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Hậu môn nhân tạo (colostomy): đầu ruột được đưa ra thành bụng trước tạo lỗ mở (stoma), thường sau cắt sigma / trực tràng do u, viêm; có thể tạm thời hoặc vĩnh viễn.",
+        "Đánh giá liền vết nối, tắc, rò / xì thuốc, hoặc đánh giá trước mổ.",
+        "Trước khi nối lại ruột: có thể bơm thêm thuốc qua đường hậu môn cùng lúc để đánh giá đoạn đại tràng cuối."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Như chụp đại tràng: nghi thủng tạng rỗng hoặc tắc đại tràng không dùng baryt — dùng i-ốt tan trong nước.",
+        "Xem hồ sơ: báo bác sĩ nếu mới nội soi có sinh thiết; hỏi dị ứng thuốc cản quang và latex.",
+        "BN đái tháo đường: không dùng glucagon trừ khi bác sĩ chỉ định.",
+        "Phụ nữ tuổi sinh đẻ: hỏi kinh nguyệt, tránh chụp khi có thai trừ khi thật cần thiết."
+      ]},
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Khám không cấp cứu: BN tưới rửa lỗ mở thông trước khi chụp.",
+        "BN có thể được dặn mang theo dụng cụ tưới rửa và túi hậu môn nhân tạo dự phòng.",
+        "Kiêng ăn như chụp đại tràng cản quang thường quy.",
+        "Mặc áo choàng bệnh viện, để hở phía trước hoặc sau tùy vị trí lỗ mở."
+      ]},
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Chuẩn bị phòng soi, mở khay kit và bày dụng cụ; pha thuốc theo quy định.",
+        "Lỗ mở không có cơ thắt để giữ thuốc nên dùng đầu tưới thuôn (tapered irrigation tip) đưa vào lỗ mở, giữ bằng miếng dán; ống túi thụt nối thẳng vào đầu tưới.",
+        "Có thể thay bằng ống thông bóng giữ nhỏ — đặt và bơm bóng phải hết sức nhẹ nhàng.",
+        "Chuẩn bị sẵn túi hậu môn nhân tạo sạch cho thì sau thải thuốc."
+      ]},
+      { tieuDe: "Quy trình thực hiện", items: [
+        "B1: Cho BN mặc áo choàng (hở trước hoặc sau tùy vị trí lỗ mở).",
+        "B2: Chuẩn bị phòng soi, mở khay, bày dụng cụ.",
+        "B3: Pha thuốc cản quang theo quy định.",
+        "B4: Chụp phim định vị bằng bóng X-quang thường.",
+        "B5: Mang găng, tháo bỏ băng gạc che lỗ mở.",
+        "B6: Sau khi bác sĩ đặt đầu tưới vào lỗ mở, dán cố định ống túi thụt.",
+        "B7: Phụ giúp trong thì soi chiếu (đối quang đơn hoặc kép như chụp đại tràng thường).",
+        "B8: Chụp các phim overhead sau soi theo yêu cầu.",
+        "B9: Hạ túi thụt cho thuốc chảy ngược về túi.",
+        "B10: Khi ruột đã hết thuốc, phụ chụp phim sau thải thuốc.",
+        "B11: Giúp BN vệ sinh và gắn lại túi hậu môn nhân tạo lên lỗ mở.",
+        "Thuốc đi theo đường khác (qua lỗ mở) và mốc giải phẫu thay đổi sau cắt ruột — KTV quan sát lúc soi để điều chỉnh tư thế chụp."
+      ]},
+      { tieuDe: "Tư thế 1 — Phim định vị bụng (thường quy)", items: [
+        "Tư thế bệnh nhân: theo phim bụng thường quy trước khám cản quang.",
+        "Vùng chụp / định tâm: bụng, bao gồm vùng lỗ mở.",
+        "Tia trung tâm: bóng X-quang thường; thông số như chụp đại tràng cản quang.",
+        "Hô hấp / thời điểm: trước khi đặt đầu tưới và bơm thuốc.",
+        "Phim đạt: thấy toàn bộ vùng khảo sát, không cử động."
+      ]},
+      { tieuDe: "Tư thế 2 — Phim overhead sau soi (theo yêu cầu)", items: [
+        "Tư thế bệnh nhân: theo các tư thế chụp đại tràng cản quang (PA/AP, chếch, nghiêng…) do bác sĩ yêu cầu.",
+        "Vùng chụp / định tâm: điều chỉnh theo giải phẫu sau cắt ruột đã quan sát được lúc soi.",
+        "Tia trung tâm: thông số như chụp đại tràng cản quang (xem xq-dai-trang).",
+        "Hô hấp / thời điểm: ngay sau soi khi ruột còn đầy thuốc; nín thở khi thở ra.",
+        "Phim đạt: thấy đoạn đại tràng cần đánh giá (vết nối, chỗ hẹp, chỗ rò)."
+      ]},
+      { tieuDe: "Tư thế 3 — Phim sau thải thuốc (thường quy)", items: [
+        "Tư thế bệnh nhân: như phim sau thải thuốc của chụp đại tràng.",
+        "Vùng chụp / định tâm: toàn bộ đại tràng còn lại.",
+        "Tia trung tâm: như chụp đại tràng cản quang.",
+        "Hô hấp / thời điểm: sau khi hạ túi cho thuốc chảy về và ruột đã hết thuốc.",
+        "Phim đạt: chỉ còn ít thuốc tồn dư, thấy niêm mạc."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Che chắn mô nhạy cảm ngoài vùng khảo sát; khu trú chùm tia.",
+        "Người trong phòng soi mặc áo chì; ảnh số: kiểm tra chỉ số phơi sáng, không tăng mAs vô cớ."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Nhiều BN không tự đi vệ sinh được — luôn có túi hậu môn nhân tạo sạch cho thì sau thải thuốc.",
+        "Túi thụt không cao quá 60 cm trên mặt bàn khi bắt đầu; kiểm tra nhiệt độ nước pha thuốc."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Lỗ mở thông rất mỏng manh, dễ thủng nếu ấn mạnh — đặt và bơm bóng ống thông hết sức nhẹ nhàng; đa số cơ sở yêu cầu bác sĩ làm bước này.",
+        "Không bao giờ ép đẩy đầu thụt; nghi thủng thì dùng i-ốt tan trong nước, không dùng baryt."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-hmnt-kit.jpg", caption: "Bộ dụng cụ hậu môn nhân tạo" },
+      { src: "images/xq/xq-hmnt-ong-thong.jpg", caption: "Đầu thụt / ống thông qua lỗ mở thông" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13"
+  },
   {
     id: "xq-uiv",
     phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
-    ten: "Chụp niệu đồ tĩnh mạch (UIV)",
-    tuKhoa: ["uiv", "niệu đồ tĩnh mạch", "ivu", "he tiet nieu", "than nieu quan bang quang"],
+    ten: "Chụp niệu đồ tĩnh mạch (UIV / IVU)",
+    tuKhoa: ["uiv", "ivu", "nieu do tinh mach", "intravenous urography", "excretory urography", "he tiet nieu", "than nieu quan bang quang", "ep nieu quan", "nephrogram", "kub"],
     thongSo: [
-      { ten: "Thuốc đối quang", giaTri: "I-ốt tan trong nước, làm ấm 32–35°C" },
-      { ten: "Liều / tốc độ tiêm", giaTri: "1 ml/kg (tối đa 2 ml/kg); 5–6 ml/giây" },
-      { ten: "Xét nghiệm trước", giaTri: "Creatinine máu + phim bụng không chuẩn bị" }
+      { ten: "Thuốc cản quang", giaTri: "I-ốt tan trong nước; loại không ion (áp lực thẩm thấu thấp) dung nạp tốt, ít phản ứng hơn loại ion" },
+      { ten: "Cách tiêm", giaTri: "Tiêm nhanh một lần (bolus), thường mất 30–60 giây; tính giờ từ LÚC BẮT ĐẦU tiêm" },
+      { ten: "Chuẩn bị BN", giaTri: "Bữa tối nhẹ, nhuận tràng, nhịn ăn từ nửa đêm (≥ 8 giờ), thụt tháo sáng hôm chụp; đi tiểu ngay trước chụp" },
+      { ten: "Sơ đồ phim thường quy", giaTri: "Phim nền → 1 phút (phim thận) → 5 phút → 10–15 phút → ~20 phút chếch → sau đi tiểu" },
+      { ten: "kV", giaTri: "75–80 kV (hệ số hóa); 70–75 kV (phim analog)" },
+      { ten: "Khoảng cách / lưới", giaTri: "SID tối thiểu 102 cm; có lưới; phim 35×43 cm dọc" }
     ],
     noiDung: [
-      { tieuDe: "Đại cương", items: [
-        "Khảo sát hình thái và chức năng bài tiết của đường dẫn niệu sau khi tiêm thuốc đối quang tĩnh mạch."
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Khảo sát hình thái và chức năng bài tiết của thận – niệu quản – bàng quang sau tiêm thuốc cản quang tĩnh mạch.",
+        "Sỏi và tắc nghẽn đường niệu, ứ nước thận (hydronephrosis): phim nền tìm vôi hóa; sau tiêm thấy dấu tắc, giãn đài bể thận, chậm ngấm thuốc.",
+        "Dị dạng bẩm sinh: niệu quản/bể thận đôi, thận lạc chỗ, thận hình móng ngựa, thận xoay bất thường.",
+        "Viêm đài bể thận mạn (pyelonephritis), u thận, thận đa nang; phim sau đi tiểu tư thế đứng: phì đại tiền liệt tuyến (BPH), sa bàng quang, sa thận.",
+        "CT hệ niệu hiện là chuẩn vàng tìm sỏi; UIV dùng khi được chỉ định hoặc không có phương tiện thay thế."
       ]},
-      { tieuDe: "⚠️ Chống chỉ định / nguy cơ", items: [
-        "Chống chỉ định / cân nhắc kỹ: tiền sử phản vệ với thuốc cản quang i-ốt; suy thận nặng (eGFR < 30 mL/phút/1,73m²) hoặc tổn thương thận cấp; cường giáp chưa kiểm soát; phụ nữ có thai (chỉ khi lợi ích vượt trội). Tiểu đường và đa u tủy KHÔNG còn là chống chỉ định riêng (ACR Manual) — chỉ cần đánh giá chức năng thận và đủ dịch.",
-        "Nhóm nguy cơ (tiền sử dị ứng vừa–nặng với cản quang, hen chưa kiểm soát, suy thận): dùng thuốc không ion áp lực thẩm thấu thấp; dự phòng corticoid/kháng H1 CHỈ theo chỉ định của bác sĩ (phác đồ 12–13 giờ hoặc khẩn), không dự phòng thường quy.",
-        "Metformin: eGFR ≥ 30 và không AKI → KHÔNG cần ngưng; eGFR < 30, AKI hoặc tiêm động mạch liều lớn → ngưng từ lúc tiêm, dùng lại sau 48 giờ khi chức năng thận ổn (ACR). Hai lần tiêm thuốc nên cách nhau ≥ 24–48 giờ nếu chức năng thận bình thường (lâu hơn nếu suy thận)."
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Hỏi tiền sử trước tiêm: dị ứng (thuốc, thức ăn, i-ốt), sốt cỏ khô, hen, mề đay, từng tiêm thuốc cản quang chưa — có yếu tố nào → khả năng phản ứng cao hơn, báo nhóm tiêm.",
+        "Nguy cơ phản ứng cao hơn (nhất là với thuốc ion): tiền sử phản ứng thuốc cản quang, hen, bệnh máu, bệnh thận/tim/gan, đái tháo đường.",
+        "Kiểm tra creatinine và BUN trong hồ sơ trước chụp (bình thường người lớn: creatinine 0,6–1,5 mg/dL; BUN 8–25 mg/100 mL); tăng → nguy cơ phản ứng cao hơn.",
+        "Metformin: hỏi BN có đang dùng không; có → báo ngay bác sĩ X-quang TRƯỚC khi tiêm, xác nhận chức năng thận hiện tại.",
+        "Metformin (theo sách): ngưng ít nhất 48 giờ sau chụp, chỉ dùng lại khi kiểm tra chức năng thận bình thường; lên kế hoạch với bác sĩ điều trị.",
+        "Dự phòng thuốc (premedication): một số BN được dùng thuốc trước để giảm mức độ phản ứng (vd. diphenhydramin + prednison trong ≥ 12 giờ trước chụp); hỏi và ghi lại BN đã dùng chưa.",
+        "Phụ nữ: hỏi kinh nguyệt; có thai chỉ chụp khi thật cần thiết và lợi ích vượt nguy cơ; thai đã biết nên hoãn đến quý 3 nếu buộc phải chụp.",
+        "Chống chỉ định ép niệu quản: nghi sỏi niệu quản, khối u ổ bụng, phình động mạch chủ bụng, mới mổ bụng, đau bụng dữ dội, chấn thương bụng cấp."
       ]},
-      { tieuDe: "Chuẩn bị người bệnh", items: [
-        "Không thuốc cản quang 3 ngày trước; ăn ít bã, nhuận tràng nhẹ, thụt tháo; nhịn ăn 4 giờ (uống < 50 ml nước); đi tiểu trước khi lên bàn.",
-        "Báo trước cảm giác nóng thoáng qua (20–30 giây) khi tiêm."
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Bữa tối nhẹ hôm trước; uống thuốc nhuận tràng làm sạch ruột; nhịn ăn từ nửa đêm (tối thiểu 8 giờ); thụt tháo sáng hôm chụp.",
+        "Nếu cùng ngày có chụp đại tràng cản quang: làm UIV trước.",
+        "Thay áo choàng (mở phía sau), chỉ giữ giày và tất.",
+        "Đi tiểu ngay trước khi chụp: tránh vỡ bàng quang quá căng khi ép sớm, tránh nước tiểu pha loãng thuốc trong bàng quang; nghi sỏi: có thể cho tiểu qua lọc theo quy định khoa.",
+        "Giải thích: cảm giác nóng bừng (nhất là ở mặt) và vị kim loại trong miệng khi tiêm là tác dụng phụ thường gặp, hết nhanh."
       ]},
-      { tieuDe: "Sơ đồ chụp (chức năng thận bình thường)", items: [
-        "Phim 5 phút: đánh giá chức năng bài tiết.",
-        "1–2 phim trong 15 phút đầu: đài bể thận, niệu quản, bàng quang gần đầy thuốc.",
-        "30 phút rút kim; nếu cần khảo sát bàng quang – niệu đạo: nhịn tiểu 2–3 giờ rồi chụp thì trước và sau đi tiểu.",
-        "Ép niệu quản khi đường dẫn niệu trên không rõ (CHỐNG chỉ định ép: có thai, mới mổ bụng, tắc đường niệu, đau bụng cấp, phình ĐMC, u ổ bụng, thận ghép)."
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Đọc kỹ nhãn nhiều lần: đúng thuốc, đúng đường dùng, đúng lượng, còn hạn; cho bác sĩ/người tiêm xem lọ rỗng.",
+        "Giữ lọ thuốc rỗng trong phòng đến khi BN rời khoa (phòng khi có phản ứng); đảm bảo vô khuẩn thuốc, bơm và kim khi rút thuốc.",
+        "Dụng cụ: kim luồn và kim cánh bướm 18, 20, 22G, dây nối, garô, bông cồn, găng sạch, khăn kê khuỷu, hộp đựng vật sắc nhọn, khay nôn.",
+        "Che sinh dục nam; chì đánh dấu phút, dấu P/T (R/L); dụng cụ ép niệu quản (nếu khoa dùng); khăn lạnh và khăn ấm.",
+        "Xe cấp cứu trong tầm tay; adrenalin hoặc diphenhydramin sẵn sàng để tiêm; oxy và máy hút hoạt động — kiểm tra TRƯỚC khi chụp.",
+        "Nếu BN có ống thông tiểu: kẹp lại trước khi tiêm."
+      ]},
+      { tieuDe: "Quy trình / sơ đồ phim", items: [
+        "Trao đổi bệnh sử với bác sĩ X-quang; chụp phim nền (scout) AP để kiểm tra chuẩn bị ruột, thông số phơi nhiễm, định vị, tìm vôi hóa → trình bác sĩ trước khi tiêm.",
+        "Ghi giờ bắt đầu, thời gian tiêm, loại và lượng thuốc; toàn bộ mốc phim tính từ LÚC BẮT ĐẦU tiêm.",
+        "1 phút (hoặc ngay khi tiêm xong): phim thận sớm (nephrogram) hoặc chụp cắt lớp thận (nephrotomogram).",
+        "5 phút: AP nằm ngửa, phim đủ KUB.",
+        "10–15 phút: AP nằm ngửa, phim đủ KUB.",
+        "~20 phút: chếch sau RPO và LPO để nhìn thận ở góc khác và tách niệu quản khỏi cột sống.",
+        "Sau đi tiểu: nằm sấp PA hoặc đứng AP, lấy trọn bàng quang.",
+        "Theo dõi sát BN suốt quá trình: phần lớn phản ứng xảy ra trong 5 phút đầu sau tiêm; có thể phản ứng muộn.",
+        "Ép niệu quản (nếu dùng): đặt bóng xẹp trước tiêm, bơm phồng sau tiêm, giữ đến khi chụp các phim sau ép; tháo ép rồi chụp ngay phim toàn bụng nằm ngửa (phim \"tràn\" – spill).",
+        "Đánh giá chức năng hai thận không đối xứng: có thể ép ngay sau phim 5 phút và tháo ngay trước phim 15 phút.",
+        "Không ép được → nghiêng đầu thấp (Trendelenburg) ~15° cho hiệu quả gần tương tự.",
+        "Tiền sử sa bàng quang/phì đại tiền liệt tuyến: thêm phim bàng quang tư thế đứng TRƯỚC khi đi tiểu.",
+        "Sỏi/tắc: niệu quản bên bệnh chậm ngấm thuốc → phim muộn cách 1–2 giờ; tắc cấp có thể nhiều giờ sau mới thấy thuốc.",
+        "UIV tăng huyết áp (ít làm hiện nay): phim ít nhất ở 1, 2, 3 phút, có thể thêm mỗi 30 giây, sau đó như UIV thường.",
+        "Bác sĩ X-quang xác nhận không cần thêm phim mới cho BN rời khoa."
+      ]},
+      { tieuDe: "Tư thế 1 — AP (phim nền & loạt phim)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, gối đầu, hai tay để dọc thân và tách khỏi người, kê dưới gối cho đỡ mỏi lưng.",
+        "Vùng chụp / định tâm: mặt phẳng dọc giữa trùng đường giữa bàn; thân và chậu không xoay; bờ dưới phim lấy khớp mu, không cắt cực trên thận (BN to: thêm phim nhỏ vùng bàng quang).",
+        "Tia trung tâm: vuông góc, vào ngang mào chậu trên đường giữa; SID ≥ 102 cm; phim 35×43 cm dọc, có lưới; 75–80 kV (DR).",
+        "Hô hấp / thời điểm: nín thở thì thở ra; phim nền trước tiêm, các phim sau tiêm theo đúng mốc thời gian.",
+        "Phim đạt: thấy toàn bộ hệ niệu từ bóng thận đến đáy bàng quang, có khớp mu ở bờ dưới.",
+        "Phim đạt: không xoay (cánh chậu và lồng sườn đối xứng), không rung động, tương phản đủ thấy hệ niệu.",
+        "Phim đạt: có dấu phút và dấu P/T trên mọi phim của loạt."
+      ]},
+      { tieuDe: "Tư thế 2 — AP vùng thận (phim thận sớm — nephrogram)", items: [
+        "Tư thế bệnh nhân: nằm ngửa như Tư thế 1, không xoay; nhắc BN nằm yên giữa các lần chụp.",
+        "Vùng chụp / định tâm: chỉ khu trú vùng hai thận.",
+        "Tia trung tâm: vuông góc, vào điểm giữa mũi ức và mào chậu; SID ≥ 102 cm; phim 30×35 cm ngang, có lưới; 75–80 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; chụp đúng 60 giây tính từ lúc bắt đầu tiêm (cài đặt bàn, phim, bàn điều khiển trước khi tiêm).",
+        "Phim đạt: nhu mô thận ngấm thuốc (thì nhu mô), bắt đầu có thuốc trong hệ đài bể thận; không rung động.",
+        "Phim đạt: nếu chụp cắt lớp tuyến tính (nephrotomogram, thường 3 mức cắt; mức đầu ≈ bề dày bụng ÷ 3, cộng 1 cm nếu nệm dày) — ghi mức cắt trên từng phim."
+      ]},
+      { tieuDe: "Tư thế 3 — Chếch sau phải & trái (RPO / LPO 30°)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, xoay thân 30° sang phải (RPO) rồi sang trái (LPO); co gối bên nâng, tay bên nâng vắt lên ngực.",
+        "Vùng chụp / định tâm: cột sống vào đường giữa bàn; có thể dùng phim 30×35 cm ngang chỉ lấy thận và niệu quản trên (định tâm giữa mũi ức – mào chậu) để che được sinh dục.",
+        "Tia trung tâm: vuông góc, vào ngang mào chậu trên cột sống; SID ≥ 102 cm; phim 35×43 cm dọc, có lưới; 75–80 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; khoảng phút 20 theo sơ đồ hoặc theo yêu cầu bác sĩ.",
+        "Phim đạt: thận bên nâng song song phim, không chồng thân đốt sống; niệu quản bên thấp tách khỏi cột sống.",
+        "Phim đạt: không chếch quá mức; lấy được thận ở bờ trên và trọn khớp mu ở bờ dưới; có dấu phút, dấu P/T."
+      ]},
+      { tieuDe: "Tư thế 4 — AP sau đi tiểu (đứng hoặc nằm)", items: [
+        "Tư thế bệnh nhân: đứng tựa lưng vào giá chụp (hoặc nằm sấp PA / nằm ngửa AP), tay tách khỏi thân, không xoay.",
+        "Vùng chụp / định tâm: mặt phẳng dọc giữa vào giữa phim; bờ dưới lấy trọn khớp mu (nam lớn tuổi: lấy cả vùng tiền liệt tuyến).",
+        "Tia trung tâm: vuông góc, vào ngang mào chậu trên đường giữa (BN to: thấp hơn 2,5 cm); SID ≥ 102 cm; phim 35×43 cm dọc, có lưới; 75–80 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; chụp ngay sau khi BN đi tiểu.",
+        "Phim đạt: thấy toàn hệ niệu chỉ còn thuốc tồn dư; trọn khớp mu; cánh chậu đối xứng.",
+        "Phim đạt: có dấu \"đứng\"/\"sau đi tiểu\" và dấu P/T; tư thế đứng giúp đánh giá sa thận, sa bàng quang, BPH."
+      ]},
+      { tieuDe: "Tư thế 5 — AP có ép niệu quản (tùy chọn)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, đã đặt sẵn dụng cụ ép (bóng xẹp) trước khi tiêm; co và kê gối; tay tách khỏi thân.",
+        "Vùng chụp / định tâm: bờ trên hai bóng ép ngang mào chậu, mép trong hai bóng gần chạm nhau ngay cạnh cột sống (chỗ niệu quản bắt chéo cơ thắt lưng, trong khớp cùng chậu).",
+        "Tia trung tâm: vuông góc, vào điểm giữa mũi ức và mào chậu; SID ≥ 102 cm; phim 30×35 cm ngang, có lưới; 75–80 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; bơm bóng ngay sau tiêm, giữ đến khi bác sĩ cho tháo; trình tự phim theo bác sĩ.",
+        "Phim đạt: đài bể thận và niệu quản trên ngấm thuốc rõ hơn; không xoay, không rung động."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Che chắn các mô nhạy xạ ngoài vùng khảo sát; có sẵn tấm che sinh dục nam.",
+        "Khu trú chùm tia đủ 4 cạnh theo vùng giải phẫu.",
+        "Phụ nữ có thai (thường chỉ định để loại trừ tắc nghẽn): bàn với bác sĩ X-quang giảm số phim; dùng kV cao, mAs thấp."
+      ]},
+      { tieuDe: "Xử trí phản ứng thuốc cản quang", items: [
+        "Nhẹ (lo âu, choáng nhẹ, buồn nôn/nôn, ngứa, mề đay rải rác): trấn an, thở chậm, nghiêng BN khi nôn, khăn mát; báo điều dưỡng/bác sĩ và tiếp tục theo dõi.",
+        "Vừa (mề đay nhiều, phù mạch, co thắt phế quản, phù thanh quản, tụt HA, nhịp > 100 hoặc < 60): gọi hỗ trợ y tế ngay, theo dõi liên tục.",
+        "Nặng (HA tâm thu < 80 mmHg, mạch < 50, loạn nhịp, co giật, mất ý thức, ngừng tim/thở): báo động cấp cứu ngay — xem Công cụ khẩn cấp › Sốc phản vệ / Ngưng tuần hoàn (CPR).",
+        "Thoát mạch: báo điều dưỡng/bác sĩ, kê chi cao hơn tim, chườm lạnh rồi chườm ấm, ghi hồ sơ — xem Công cụ khẩn cấp › Thoát mạch thuốc cản quang.",
+        "Viêm tĩnh mạch tại chỗ tiêm (đau, đỏ, sưng): bỏ vị trí đó, chọn chỗ phía trên hoặc chi bên kia; báo điều dưỡng/bác sĩ, ghi hồ sơ.",
+        "Ghi hồ sơ mọi phản ứng; ghi vị trí tiêm, giờ, loại và lượng thuốc. Dặn BN báo bác sĩ nếu khó đi tiểu hoặc có triệu chứng lạ (phản ứng muộn đến 48 giờ)."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Mốc thời gian tính từ lúc BẮT ĐẦU tiêm, không phải lúc tiêm xong; mỗi phim phải có dấu phút.",
+        "Phim nền phải được bác sĩ X-quang xem trước khi tiêm.",
+        "Có phim muộn: cả ê-kíp phải biết giờ chụp phim kế tiếp trước khi rời khoa cuối ngày."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Chỉ tiêm khi xe cấp cứu, oxy, máy hút và thuốc cấp cứu đã sẵn sàng tại phòng; theo dõi sát BN, nhất là 5 phút đầu sau tiêm.",
+        "Không ép niệu quản khi có chống chỉ định (nghi sỏi niệu quản, khối u ổ bụng, phình ĐMC bụng, mới mổ bụng, đau bụng dữ dội, chấn thương bụng cấp).",
+        "BN đang dùng metformin: báo bác sĩ X-quang TRƯỚC khi tiêm."
       ]}
     ],
-    nguon: "QUY TRÌNH XQ KHOA CĐHA BVHVGL.docx"
-  },
-
-  {
-    id: "xq-tc-vtc",
-    phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
-    ten: "Chụp tử cung – vòi tử cung (HSG)",
-    tuKhoa: ["tu cung voi tu cung", "hsg", "tc vtc", "vo sinh", "voi trung"],
-    thongSo: [
-      { ten: "Thuốc đối quang", giaTri: "I-ốt tan trong nước, bơm qua cổ tử cung" },
-      { ten: "Thời điểm", giaTri: "4–8 ngày sau sạch kinh" },
-      { ten: "Áp lực bơm tối đa", giaTri: "< 200 mmHg" }
+    hinhAnh: [
+      { src: "images/xq/xq-uiv-1-ct.jpg", caption: "Tư thế 1 — AP (phim nền & loạt phim)" },
+      { src: "images/xq/xq-uiv-1-phim.jpg", caption: "Tư thế 1 — AP (phim nền & loạt phim)" },
+      { src: "images/xq/xq-uiv-2-ct.jpg", caption: "Tư thế 2 — AP vùng thận (phim thận sớm — nephrogram)" },
+      { src: "images/xq/xq-uiv-2-phim.jpg", caption: "Tư thế 2 — AP vùng thận (phim thận sớm — nephrogram)" },
+      { src: "images/xq/xq-uiv-3-ct.jpg", caption: "Tư thế 3 — Chếch sau phải & trái (RPO / LPO 30°)" },
+      { src: "images/xq/xq-uiv-3-phim.jpg", caption: "Tư thế 3 — Chếch sau phải & trái (RPO / LPO 30°)" },
+      { src: "images/xq/xq-uiv-4-ct.jpg", caption: "Tư thế 4 — AP sau đi tiểu (đứng hoặc nằm)" },
+      { src: "images/xq/xq-uiv-4-phim.jpg", caption: "Tư thế 4 — AP sau đi tiểu (đứng hoặc nằm)" },
+      { src: "images/xq/xq-uiv-5-ct.jpg", caption: "Tư thế 5 — AP có ép niệu quản" },
+      { src: "images/xq/xq-uiv-5-phim.jpg", caption: "Tư thế 5 — AP có ép niệu quản" }
     ],
-    noiDung: [
-      { tieuDe: "Đại cương & chỉ định", items: [
-        "Khảo sát lòng tử cung và hai vòi tử cung bằng bơm thuốc đối quang qua lỗ cổ tử cung.",
-        "Chỉ định: vô sinh, dị dạng/khối choán chỗ lòng tử cung, lạc nội mạc, kiểm tra vòng tránh thai."
-      ]},
-      { tieuDe: "⚠️ Chống chỉ định tuyệt đối", items: [
-        "Mang thai (làm phần đầu chu kỳ; nghi ngờ → thử beta HCG).",
-        "Nhiễm trùng phần phụ (nghi ngờ → công thức máu, tốc độ lắng, siêu âm tìm ứ nước vòi)."
-      ]},
-      { tieuDe: "Các bước chính", items: [
-        "Chụp phim tiểu khung không chuẩn bị (tìm vôi hóa, chất cản quang).",
-        "Tư thế phụ khoa; sát khuẩn; đặt mỏ vịt; thăm cổ tử cung (có khí hư/viêm → hoãn).",
-        "Đặt dụng cụ vào cổ tử cung (đã đuổi hết bọt khí); bơm thuốc nhẹ từng đợt, theo dõi dưới tăng sáng.",
-        "Chụp phim thẳng (lớp mỏng, rồi đầy thuốc) thấy lòng tử cung + hai vòi + thuốc ra phúc mạc.",
-        "Nếu không thông: bơm áp lực cao (< 200 mmHg) duy trì 5 phút."
-      ]}
-    ],
-    nguon: "QUY TRÌNH XQ KHOA CĐHA BVHVGL.docx"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14"
   },
-
   {
     id: "xq-nieu-dao-bang-quang",
     phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
-    ten: "Chụp niệu đạo – bàng quang ngược dòng",
-    tuKhoa: ["nieu dao bang quang", "nguoc dong", "retrograde", "urethrocystography"],
+    ten: "Chụp bàng quang – niệu đạo cản quang (ngược dòng / VCUG)",
+    tuKhoa: ["nieu dao bang quang", "nguoc dong", "retrograde cystography", "retrograde urethrography", "vcug", "voiding cystourethrography", "chup bang quang", "trao nguoc bang quang nieu quan", "chup luc di tieu"],
     thongSo: [
-      { ten: "Thuốc đối quang", giaTri: "I-ốt tan trong nước, bơm ngược dòng qua niệu đạo" },
-      { ten: "Lượng bơm ban đầu", giaTri: "60–100 ml" },
-      { ten: "Kỹ thuật", giaTri: "2 thì: ngược dòng + đi tiểu" }
+      { ten: "Thuốc cản quang", giaTri: "I-ốt tan trong nước, đưa vào qua ống thông niệu đạo" },
+      { ten: "Lượng / cách bơm", giaTri: "Bàng quang: 150–500 ml, cho chảy theo trọng lực — KHÔNG bơm áp lực; niệu đạo nam: bơm đủ làm đầy toàn bộ niệu đạo" },
+      { ten: "Chuẩn bị BN", giaTri: "Không cần chuẩn bị đặc biệt; đi tiểu hết trước khi đặt ống thông" },
+      { ten: "Tư thế thường quy", giaTri: "AP chếch chân 10–15° + chếch sau 2 bên 45–60°; đi tiểu: RPO 30° (nam) / AP (nữ)" },
+      { ten: "kV", giaTri: "75–80 kV (DR); analog 70–75 kV (nghiêng 80–90 kV)" },
+      { ten: "Khoảng cách / lưới", giaTri: "SID tối thiểu 102 cm; có lưới; phim 35×43 cm (người lớn), 30×35 cm (trẻ em)" }
     ],
     noiDung: [
-      { tieuDe: "Đại cương & chỉ định", items: [
-        "Khảo sát hình thái và chức năng bài xuất của đường niệu thấp (chủ yếu nam) bằng bơm thuốc đối quang ngược dòng.",
-        "Chỉ định: túi thừa/u/vỡ bàng quang, bàng quang thần kinh; hẹp/túi thừa/rò niệu đạo; trào ngược bàng quang – niệu quản."
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Chụp bàng quang ngược dòng (retrograde cystography): chấn thương, sỏi, u, viêm bàng quang; dấu tắc nghẽn.",
+        "Trào ngược bàng quang – niệu quản (vesicoureteral reflux); nghi rò bàng quang – trực tràng/tử cung (phim nghiêng).",
+        "Chụp bàng quang – niệu đạo lúc đi tiểu (VCUG): khảo sát chức năng đi tiểu, nguyên nhân bí tiểu, tiểu không tự chủ, chấn thương.",
+        "Chụp niệu đạo ngược dòng (retrograde urethrography, nam): chấn thương và tắc nghẽn niệu đạo."
       ]},
-      { tieuDe: "⚠️ Chống chỉ định", items: [
-        "Đang nhiễm khuẩn tiết niệu (nghi ngờ → xét nghiệm nước tiểu trước)."
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Không bơm thuốc dưới áp lực hoặc vội vàng: nguy cơ vỡ bàng quang.",
+        "Xả hết nước trong bóng ống thông trước khi rút; rút thật nhẹ nhàng để không làm tổn thương niệu đạo.",
+        "Phim nghiêng chỉ là tùy chọn vì liều bức xạ vùng sinh dục cao."
       ]},
-      { tieuDe: "Chuẩn bị người bệnh", items: [
-        "Đi tiểu trước khi lên bàn; thụt tháo phân trước chụp."
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Không cần chuẩn bị đặc biệt (không nhịn ăn, không làm sạch ruột).",
+        "Cho BN đi tiểu hết trước khi đặt ống thông; giải thích các bước, đặc biệt thì đi tiểu trên bàn chụp."
       ]},
-      { tieuDe: "Các bước chính", items: [
-        "Chụp niệu không chuẩn bị (sau đi tiểu).",
-        "Sát khuẩn lỗ sáo, đặt ống thông Foley vào niệu đạo trước (cách hố thuyền 2–3 cm), bơm phồng bóng bằng NaCl 2–3 ml.",
-        "Bơm 60–100 ml thuốc đối quang, theo dõi tăng sáng; ngừng nếu đau nhiều hoặc thoát thuốc ra thành niệu đạo.",
-        "Chụp lúc bơm (nín thở): phim thẳng và chếch.",
-        "Chụp bàng quang đầy (có thể bơm thêm NaCl ~200 ml): phim thẳng 30×40 cm lấy hết bàng quang và hai thận tìm trào ngược; chụp chếch/nghiêng."
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Bộ đặt ống thông bàng quang vô khuẩn; bình/túi thuốc treo để chảy theo trọng lực.",
+        "Kẹp dương vật (Brodney clamp) và ống thông chuyên dụng khi chụp niệu đạo nam.",
+        "Bô hứng thấu xạ hoặc tấm thấm cho thì đi tiểu; máy tăng sáng có ghi hình cho thì đi tiểu; dấu P/T.",
+        "Đọc kỹ nhãn thuốc nhiều lần; cho người thực hiện xem lọ rỗng."
+      ]},
+      { tieuDe: "Quy trình / sơ đồ phim", items: [
+        "BN đi tiểu hết; đặt ống thông bàng quang trong điều kiện vô khuẩn.",
+        "Mở kẹp, tháo hết nước tiểu tồn dư trong bàng quang.",
+        "Cho thuốc chảy vào bàng quang theo trọng lực, chậm, có người theo dõi; thường cần 150–500 ml đến khi đầy.",
+        "Bác sĩ chụp điểm dưới tăng sáng hoặc KTV chụp phim tại bàn: AP chếch chân 10–15° + chếch sau hai bên; nghiêng nếu cần.",
+        "Thì đi tiểu (VCUG): xả hết nước trong bóng ống thông rồi rút ống thật nhẹ; cho BN tiểu (đứng dễ tiểu hơn), ghi hình dưới tăng sáng: nữ AP hoặc hơi chếch, nam RPO 30°.",
+        "Sau khi tiểu xong: chụp AP sau đi tiểu nếu bác sĩ yêu cầu.",
+        "Chụp niệu đạo ngược dòng (nam): gắn kẹp Brodney ở đầu dương vật, đặt ống vào niệu đạo xa, tiêm đủ thuốc làm đầy toàn bộ niệu đạo rồi chụp RPO 30°."
+      ]},
+      { tieuDe: "Tư thế 1 — AP bàng quang (chếch chân 10–15°)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, chân duỗi thẳng, mặt phẳng dọc giữa vào giữa bàn.",
+        "Vùng chụp / định tâm: đoạn cuối niệu quản, bàng quang, niệu đạo đoạn gần (nam); nam lớn tuổi lấy cả vùng tiền liệt tuyến ngay dưới khớp mu.",
+        "Tia trung tâm: chếch chân 10–15°, vào trên khớp mu 5 cm; tìm trào ngược: vào ngang mào chậu; SID ≥ 102 cm; phim 35×43 cm dọc (trẻ em 30×35 cm), có lưới; 75–80 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; chụp khi bàng quang đầy thuốc.",
+        "Phim đạt: bàng quang không bị xương mu chồng lên; thấy đoạn cuối niệu quản, bàng quang (và niệu đạo đoạn gần ở nam)."
+      ]},
+      { tieuDe: "Tư thế 2 — Chếch sau phải & trái (RPO / LPO 45–60°)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, xoay thân 45–60°; co nhẹ chân bên thấp để giữ tư thế, chân bên nâng không co quá mức cần.",
+        "Vùng chụp / định tâm: mặt sau bên bàng quang, đặc biệt chỗ nối niệu quản – bàng quang.",
+        "Tia trung tâm: vuông góc, vào trên khớp mu 5 cm và trong gai chậu trước trên (GCTT) 5 cm; tìm trào ngược: ngang mào chậu; SID ≥ 102 cm; có lưới; 75–80 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; chụp cả hai bên.",
+        "Phim đạt: bàng quang không bị đùi bên nâng che; thấy rõ vùng nối niệu quản – bàng quang."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng bàng quang (tùy chọn)", items: [
+        "Tư thế bệnh nhân: nằm nghiêng thật, không xoay.",
+        "Vùng chụp / định tâm: bàng quang và vùng giữa bàng quang với tử cung/trực tràng (tìm đường rò).",
+        "Tia trung tâm: vuông góc, vào điểm trên 5 cm và ra sau 5 cm so với khớp mu; SID ≥ 102 cm; có lưới; 75–80 kV (DR) — analog 80–90 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; chỉ chụp khi bác sĩ yêu cầu (liều sinh dục cao).",
+        "Phim đạt: hai khớp háng và hai xương đùi chồng khít nhau."
+      ]},
+      { tieuDe: "Tư thế 4 — Lúc đi tiểu (VCUG): RPO 30° (nam) / AP (nữ)", items: [
+        "Tư thế bệnh nhân: nằm hoặc đứng; nam xoay chếch sau phải 30° (RPO), niệu đạo chiếu lên phần mềm đùi phải; nữ AP, hai chân duỗi, hơi dạng.",
+        "Vùng chụp / định tâm: bàng quang và toàn bộ niệu đạo; mặt phẳng dọc giữa vào giữa bàn (nữ).",
+        "Tia trung tâm: vuông góc, vào khớp mu; SID ≥ 102 cm; phim 24×30 cm dọc, có lưới; 75–80 kV.",
+        "Hô hấp / thời điểm: nín thở thì thở ra; chụp lúc BN đang đi tiểu (tốt nhất dưới tăng sáng có ghi hình).",
+        "Phim đạt: bàng quang và niệu đạo đầy thuốc; nam: niệu đạo nằm trên phần mềm đùi phải; nữ: niệu đạo thấy dưới khớp mu.",
+        "Phim đạt: không quá đen vùng tiền liệt tuyến và niệu đạo."
+      ]},
+      { tieuDe: "Tư thế 5 — Niệu đạo ngược dòng ở nam (RPO 30°)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, xoay chếch sau phải 30° (RPO).",
+        "Vùng chụp / định tâm: toàn bộ chiều dài niệu đạo, định tâm vào khớp mu.",
+        "Tia trung tâm: vuông góc, vào khớp mu (sách không nêu riêng cỡ phim/kV — dùng như Tư thế 4).",
+        "Hô hấp / thời điểm: chụp khi đã tiêm đủ thuốc làm đầy toàn bộ niệu đạo.",
+        "Phim đạt: niệu đạo đầy thuốc, chiếu lên phần mềm đùi phải, chỉ chồng phần thấp xương chậu và đầu trên xương đùi."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Che chắn mô nhạy xạ ngoài vùng khảo sát; khu trú chùm tia 4 cạnh.",
+        "Phim nghiêng chỉ chụp khi bác sĩ yêu cầu vì liều sinh dục cao.",
+        "Thì đi tiểu: ưu tiên tăng sáng có ghi hình để bắt đúng từng giai đoạn."
+      ]},
+      { tieuDe: "Xử trí phản ứng thuốc cản quang", items: [
+        "Nhận biết và xử trí theo mức độ (nhẹ / vừa / nặng) như mục Xử trí phản ứng của Chụp niệu đồ tĩnh mạch.",
+        "Phản ứng nặng (khó thở, tụt HA, mất ý thức): báo động cấp cứu — xem Công cụ khẩn cấp › Sốc phản vệ / Ngưng tuần hoàn (CPR).",
+        "Ghi hồ sơ loại, lượng thuốc và mọi phản ứng; báo điều dưỡng/bác sĩ."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Mở kẹp và tháo hết nước tiểu trong bàng quang trước khi cho thuốc vào.",
+        "Phải xả hết nước trong bóng ống thông trước khi rút — rút mạnh dễ làm tổn thương niệu đạo.",
+        "Chuẩn bị bô/tấm thấm thấu xạ cho thì đi tiểu; tư thế đứng giúp BN dễ tiểu hơn."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "KHÔNG bơm thuốc vào bàng quang dưới áp lực hoặc vội vàng — nguy cơ vỡ bàng quang; để thuốc chảy theo trọng lực, luôn có người theo dõi."
       ]}
     ],
-    nguon: "QUY TRÌNH XQ KHOA CĐHA BVHVGL.docx"
+    hinhAnh: [
+      { src: "images/xq/xq-bq-1-ct.jpg", caption: "Tư thế 1 — AP bàng quang (chếch chân 10–15°)" },
+      { src: "images/xq/xq-bq-1-phim.jpg", caption: "Tư thế 1 — AP bàng quang (chếch chân 10–15°)" },
+      { src: "images/xq/xq-bq-2-ct.jpg", caption: "Tư thế 2 — Chếch sau phải & trái (RPO / LPO 45–60°)" },
+      { src: "images/xq/xq-bq-2-phim.jpg", caption: "Tư thế 2 — Chếch sau phải & trái (RPO / LPO 45–60°)" },
+      { src: "images/xq/xq-bq-3-ct.jpg", caption: "Tư thế 3 — Nghiêng bàng quang" },
+      { src: "images/xq/xq-bq-4-phim.jpg", caption: "Tư thế 4 — Lúc đi tiểu (VCUG): RPO 30° (nam) / AP (nữ) — nam" },
+      { src: "images/xq/xq-bq-4-phim2.jpg", caption: "Tư thế 4 — Lúc đi tiểu (VCUG): RPO 30° (nam) / AP (nữ) — nữ" },
+      { src: "images/xq/xq-bq-5-phim.jpg", caption: "Tư thế 5 — Niệu đạo ngược dòng ở nam (RPO 30°)" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14"
+  },
+  {
+    id: "xq-nieu-quan-be-than-nguoc-dong",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
+    ten: "Chụp niệu quản – bể thận ngược dòng (Retrograde urography)",
+    tuKhoa: ["nieu quan be than nguoc dong", "retrograde urography", "retrograde pyelography", "chup be than nguoc dong", "ong thong nieu quan", "ureteral catheter", "soi bang quang", "tu the san khoa"],
+    thongSo: [
+      { ten: "Thuốc cản quang", giaTri: "I-ốt tan trong nước" },
+      { ten: "Đường đưa thuốc", giaTri: "Bác sĩ tiết niệu bơm ngược dòng qua ống thông niệu quản (đặt qua niệu đạo – bàng quang – niệu quản đến bể thận)" },
+      { ten: "Chuẩn bị BN", giaTri: "BN thường được an thần hoặc gây mê; thực hiện như một thủ thuật ngoại khoa nhỏ" },
+      { ten: "Tư thế / nơi chụp", giaTri: "Tư thế sản khoa cải tiến (chân gác giá đỡ) trên bàn soi bàng quang – X-quang, thường ở khu phẫu thuật" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Xác định vị trí sỏi tiết niệu hoặc các nguyên nhân tắc nghẽn khác của đường niệu trên.",
+        "Ứ nước thận (hydronephrosis): thấy bể thận, đài thận và niệu quản giãn phía trên chỗ tắc.",
+        "Đây là khám nghiệm KHÔNG đánh giá chức năng (nonfunctional): thuốc vào thẳng hệ đài bể thận, không qua quá trình bài tiết của thận."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Chương 14 không nêu chống chỉ định riêng; chỉ định và đặt ống thông do bác sĩ tiết niệu quyết định.",
+        "BN được an thần/gây mê: KTV phối hợp với ê-kíp phẫu thuật trong suốt quá trình chụp."
+      ]},
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "BN nằm trên bàn soi bàng quang – X-quang ở tư thế sản khoa cải tiến (lithotomy), hai chân đặt trên giá đỡ.",
+        "BN thường được an thần hoặc gây mê trước thủ thuật."
+      ]},
+      { tieuDe: "Chuẩn bị phòng & thuốc cản quang", items: [
+        "Bàn phối hợp soi bàng quang – chụp X-quang (thường đặt tại khu phẫu thuật).",
+        "Thuốc cản quang i-ốt tan trong nước: đọc kỹ nhãn nhiều lần, cho người bơm thuốc xem lọ rỗng trước khi dùng."
+      ]},
+      { tieuDe: "Quy trình thực hiện", items: [
+        "Đặt BN tư thế sản khoa cải tiến; chụp phim nền (scout) trước khi bơm thuốc.",
+        "Bác sĩ tiết niệu soi bàng quang, luồn ống thông qua niệu đạo, bàng quang, lên niệu quản đến bể thận.",
+        "Bác sĩ bơm thuốc cản quang ngược dòng qua ống thông niệu quản; KTV chụp phim bể thận – niệu quản theo yêu cầu.",
+        "Chi tiết kỹ thuật thực hiện trong phòng mổ được trình bày ở Chương 15 (thủ thuật phẫu thuật) của sách."
+      ]},
+      { tieuDe: "Tư thế 1 — Phim nền (scout) tư thế sản khoa cải tiến", items: [
+        "Tư thế bệnh nhân: nằm ngửa trên bàn soi bàng quang – X-quang, tư thế sản khoa cải tiến, hai chân gác giá đỡ.",
+        "Vùng chụp / định tâm: hệ niệu (thận – niệu quản – bàng quang) theo yêu cầu bác sĩ.",
+        "Hô hấp / thời điểm: chụp trước khi bơm thuốc.",
+        "Phim đạt: thấy vùng hệ niệu, dùng để so sánh với phim sau bơm thuốc."
+      ]},
+      { tieuDe: "Tư thế 2 — Phim bể thận ngược dòng (retrograde pyelogram)", items: [
+        "Tư thế bệnh nhân: giữ nguyên tư thế sản khoa cải tiến như phim nền.",
+        "Vùng chụp / định tâm: bên có ống thông — bể thận, đài thận, niệu quản và bàng quang.",
+        "Tia trung tâm: như phim nền (sách không nêu thông số riêng).",
+        "Hô hấp / thời điểm: chụp khi bác sĩ đang/đã bơm thuốc đầy hệ đài bể thận.",
+        "Phim đạt: thấy đài nhỏ, đài lớn, bể thận, chỗ nối bể thận – niệu quản (UPJ), niệu quản đoạn gần và xa, bàng quang; thấy ống thông trong niệu quản."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Chương 14 không nêu riêng cho kỹ thuật này; áp dụng nguyên tắc chung của chương: che chắn mô nhạy xạ ngoài vùng khảo sát, khu trú chùm tia 4 cạnh."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Kỹ thuật này hiện ít làm hơn vì CT được dùng nhiều để tìm sỏi và vị trí tắc nghẽn đường niệu.",
+        "Không dùng phim ngược dòng để đánh giá chức năng thận — đó là vai trò của niệu đồ tĩnh mạch (UIV)."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-nieu-quan-nd-1-ct.jpg", caption: "Tư thế 1 — tư thế sản khoa cải tiến (phòng mổ)" },
+      { src: "images/xq/xq-nieu-quan-nd-2-phim.jpg", caption: "Bể thận ngược dòng — ống thông trong niệu quản phải" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14"
+  },
+  {
+    id: "xq-tc-vtc",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ đặc biệt",
+    ten: "Chụp tử cung – vòi tử cung cản quang (HSG)",
+    tuKhoa: ["tu cung voi tu cung", "hsg", "hysterosalpingography", "hysterosalpingogram", "tc vtc", "vo sinh", "thong voi trung", "voi trung", "fallopian tube", "infertility"],
+    thongSo: [
+      { ten: "Thuốc cản quang", giaTri: "I-ốt tan trong nước (ưu tiên); lượng tùy bác sĩ, có thể bơm từng đợt" },
+      { ten: "Thời điểm chụp trong chu kỳ", giaTri: "7–10 ngày tính từ ngày đầu hành kinh" },
+      { ten: "Chuẩn bị BN", giaTri: "Làm sạch ruột theo quy định; có thể uống giảm đau nhẹ; đi tiểu ngay trước chụp; ký cam kết" },
+      { ten: "Dụng cụ", giaTri: "Khay HSG vô khuẩn, mỏ vịt, cannula hoặc ống thông có bóng (balloon catheter), ± kẹp cổ tử cung (tenaculum)" },
+      { ten: "Tư thế / phim", giaTri: "Nằm ngửa tư thế sản khoa (lithotomy); phim AP 24×30 cm, định tâm 5 cm trên khớp mu; ± chếch LPO/RPO" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Đánh giá vô sinh nữ: tìm tắc một hoặc hai vòi tử cung (fallopian tube), khiếm khuyết chức năng/cấu trúc.",
+        "Có thể có tác dụng điều trị: bơm thuốc làm giãn, duỗi thẳng vòi hẹp, xoắn hoặc tắc.",
+        "Bệnh lý lòng tử cung (siêu âm thường là lựa chọn đầu): polyp nội mạc, u xơ, dính buồng tử cung.",
+        "Triệu chứng gợi ý: ra máu tử cung bất thường, đau vùng chậu, cảm giác căng tức vùng chậu.",
+        "Khối vùng chậu, rò, sẩy thai liên tiếp, dị tật bẩm sinh.",
+        "Kiểm tra vòi tử cung sau thắt vòi hoặc phẫu thuật tạo hình vòi."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Có thai – chống chỉ định; vì vậy thường chụp 7–10 ngày sau ngày đầu hành kinh.",
+        "Viêm vùng chậu cấp (acute pelvic inflammatory disease).",
+        "Đang ra máu tử cung (active uterine bleeding)."
+      ]},
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Yêu cầu chuẩn bị do quy định khoa; có thể gồm làm sạch ruột (nhuận tràng nhẹ, viên đặt hậu môn, thụt tháo) để tránh hơi/phân che.",
+        "Có thể dặn uống thuốc giảm đau nhẹ trước chụp để giảm đau quặn.",
+        "Đi tiểu ngay trước khi chụp – tránh làm lệch tử cung và vòi tử cung.",
+        "Giải thích thủ thuật, biến chứng có thể gặp; bắt buộc ký cam kết đồng ý (informed consent).",
+        "Bác sĩ có thể khám phụ khoa bằng tay trước khi bắt đầu."
+      ]},
+      { tieuDe: "Dụng cụ & thuốc cản quang", items: [
+        "Máy X-quang tăng sáng truyền hình (fluoroscopy) thường quy hoặc số hóa; lý tưởng là bàn nghiêng được tư thế Trendelenburg.",
+        "Gắn giá đỡ chân phụ khoa (gynecologic stirrups) vào bàn nếu có.",
+        "Khay HSG vô khuẩn dùng một lần; kẹp cổ tử cung (tenaculum) khi bác sĩ yêu cầu.",
+        "Thuốc cản quang i-ốt tan trong nước được ưu tiên: hấp thu dễ, không để lại cặn, hiện hình đủ.",
+        "Nhược điểm thuốc tan trong nước: gây đau khi bơm, có thể đau kéo dài vài giờ sau thủ thuật.",
+        "Thuốc gốc dầu (trước đây): hiện hình tốt nhưng hấp thu rất chậm, nguy cơ tắc mạch dầu lên phổi.",
+        "Lượng thuốc tùy bác sĩ; có thể bơm từng đợt nhỏ (fractional injection)."
+      ]},
+      { tieuDe: "Quy trình thực hiện", items: [
+        "BN nằm ngửa tư thế sản khoa (lithotomy); không có giá đỡ chân → co gối, đặt bàn chân ở cuối bàn.",
+        "Trải khăn vô khuẩn; kỹ thuật vô khuẩn đặt mỏ vịt (speculum) vào âm đạo.",
+        "Sát khuẩn thành âm đạo và cổ tử cung bằng dung dịch sát khuẩn.",
+        "Đặt cannula hoặc ống thông có bóng vào ống cổ tử cung; bóng giúp bít cổ tử cung, tránh thuốc trào ra ngoài.",
+        "Dùng kẹp cổ tử cung nếu cần để đưa vào và cố định cannula/ống thông.",
+        "Sau khi đặt xong, bác sĩ có thể rút mỏ vịt và cho BN đầu thấp nhẹ (Trendelenburg) để thuốc vào lòng tử cung dễ hơn.",
+        "Gắn bơm tiêm chứa thuốc vào cannula/ống thông; bác sĩ bơm chậm dưới tăng sáng.",
+        "Vòi thông: thuốc chảy qua đầu xa vòi, tràn vào ổ phúc mạc (peritoneal spill)."
+      ]},
+      { tieuDe: "Phim chụp", items: [
+        "Phim 1 – Phim chuẩn bị (scout): chụp khu trú dưới tăng sáng, hoặc phim AP trên bàn (overhead).",
+        "Phim 2 – Thì đầy tử cung: loạt ảnh khu trú trong lúc bơm, khi thuốc làm đầy buồng tử cung.",
+        "Phim 3 – Thì đầy vòi tử cung: ảnh khu trú khi hai vòi ngấm thuốc.",
+        "Phim 4 – Thì tràn phúc mạc: sau bơm, chụp thêm ghi nhận thuốc tràn vào ổ phúc mạc.",
+        "Phim chếch sau trái/phải (LPO/RPO) khi bác sĩ yêu cầu để bộc lộ rõ giải phẫu.",
+        "Không có tăng sáng: bơm từng đợt, chụp 1 phim sau mỗi đợt (đầy tử cung, đầy vòi, thuốc trong phúc mạc).",
+        "Tư thế bệnh nhân: thường nằm ngửa suốt quá trình chụp; thêm chếch LPO/RPO khi cần.",
+        "Vùng chụp / định tâm: khung chậu; phim AP chuẩn bị trên cassette 24×30 cm, định tâm 5 cm trên khớp mu.",
+        "Tia trung tâm: tia trung tâm và cassette cùng định tâm vào điểm 5 cm trên khớp mu.",
+        "Phim đạt: vòng chậu ở giữa trường chiếu; thấy cannula/ống thông có bóng trong cổ tử cung.",
+        "Phim đạt: lòng tử cung và hai vòi ngấm thuốc nằm giữa phim; thấy thuốc trong phúc mạc nếu ≥1 vòi thông.",
+        "Phim đạt: độ sáng, tương phản đủ thấy giải phẫu và thuốc; dấu P/T không chồng lên giải phẫu."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Tuân thủ nguyên tắc ALARA (Image Gently/Image Wisely) khi làm thủ thuật đặc biệt.",
+        "Khu trú trường chiếu (collimation) cho phim chuẩn bị và từng ảnh khu trú."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Có thai là chống chỉ định – chụp trong khoảng 7–10 ngày sau ngày đầu hành kinh.",
+        "Không làm khi viêm vùng chậu cấp hoặc đang ra máu tử cung.",
+        "Thuốc gốc dầu có nguy cơ tắc mạch dầu lên phổi – ưu tiên thuốc tan trong nước."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Bảo đảm kỹ thuật vô khuẩn suốt thủ thuật (khăn, mỏ vịt, sát khuẩn cổ tử cung).",
+        "Báo trước BN có thể đau khi bơm, đau có thể kéo dài vài giờ sau thủ thuật.",
+        "Nhắc BN đi tiểu ngay trước chụp để tử cung, vòi không bị đẩy lệch."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-tc-vtc-giai-phau.jpg", caption: "Giải phẫu tử cung – vòi tử cung" },
+      { src: "images/xq/xq-tc-vtc-dung-cu.jpg", caption: "Khay dụng cụ vô khuẩn" },
+      { src: "images/xq/xq-tc-vtc-phim-nen.jpg", caption: "Ảnh nền (scout) khung chậu" },
+      { src: "images/xq/xq-tc-vtc-phim-tu-cung.jpg", caption: "Thuốc làm đầy buồng tử cung" },
+      { src: "images/xq/xq-tc-vtc-phim-trao.jpg", caption: "Thuốc qua vòi, tràn ổ phúc mạc" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 19"
+  },
+  {
+    id: "xq-cth-nguyen-tac",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Nguyên tắc chụp X-quang chấn thương & tại giường",
+    tuKhoa: ["chan thuong", "trauma", "mobile", "tai giuong", "may xquang di dong", "portable", "cap cuu", "nguyen tac chan thuong", "gay xuong", "fracture", "trat khop", "bo bot", "cast", "thuat ngu gay xuong"],
+    thongSo: [
+      { ten: "Nguyên tắc 1", giaTri: "Hai phim vuông góc 90° với nhau, giữ đúng thẳng hàng tia trung tâm – vùng chụp – tấm nhận ảnh (CR-part-IR)" },
+      { ten: "Nguyên tắc 2", giaTri: "Lấy trọn cấu trúc / vùng chấn thương trên tấm nhận ảnh" },
+      { ten: "Nguyên tắc 3", giaTri: "An toàn cho bệnh nhân, nhân viên y tế và người xung quanh (ALARA)" },
+      { ten: "Từ khóa", giaTri: "Thích ứng (adaptation): xoay tia & tấm nhận ảnh thay vì xoay bệnh nhân" }
+    ],
+    noiDung: [
+      { tieuDe: "Đặc điểm chụp chấn thương & tại giường", items: [
+        "BN chấn thương, yếu, nặng thường không đưa được về phòng chụp → dùng máy X-quang di động tại khoa cấp cứu, tại giường hoặc phòng mổ.",
+        "Kể cả khi đưa về phòng chụp, BN thường được cố định: nằm trên ván cứng (backboard), đeo nẹp cổ, nẹp chi → phải điều chỉnh góc tia và vị trí tấm nhận ảnh.",
+        "Thường mọi phim phải chụp ở tư thế nằm ngửa; phim nghiêng chụp tia ngang (cross-table) cần lưới cố định.",
+        "Hệ thống kỹ thuật số (CR/DR) rất phù hợp: dải phơi sáng rộng giúp giảm chụp lại, ảnh được truyền ngay đến bác sĩ đọc và bác sĩ cấp cứu.",
+        "Khu trú chùm tia chặt và định tâm chính xác: loại bỏ vật kim loại (đồng xu, khóa ván cứng…) khỏi trường chiếu, giảm tia tán xạ."
+      ]},
+      { tieuDe: "Nguyên tắc 1 — Hai phim vuông góc, đúng thẳng hàng tia – vùng chụp – tấm nhận ảnh", items: [
+        "Chụp tối thiểu 2 phim vuông góc 90° với nhau: ưu tiên AP (hoặc PA) thật và nghiêng thật.",
+        "Đạt được bằng cách xoay vùng chụp (định vị thường quy) HOẶC nghiêng tia trung tâm và tấm nhận ảnh (định vị thích ứng chấn thương) khi BN không xoay được.",
+        "Khi đã thích ứng, ghi lại cách chụp: góc tia, hướng chiếu (AP, PA, nghiêng, chếch, tia ngang), tư thế đứng/nửa ngồi/nằm.",
+        "Ngoại lệ: nẹp lớn, đai lưng, khung kéo… cản trở → vẫn cố chụp 2 phim càng gần 90° càng tốt (kể cả khi cả hai đều hơi chếch). Chỉ chụp 1 phim khi không còn cách nào khác, và ghi lý do vào hồ sơ/phiếu chỉ định.",
+        "Ngoại lệ về thẳng hàng: có thể giữ được tia – vùng chụp nhưng tấm nhận ảnh không vuông góc với tia (vd chếch CS cổ chấn thương, tấm nhận ảnh nằm phẳng) → ảnh hơi biến dạng nhưng chấp nhận được trong chấn thương."
+      ]},
+      { tieuDe: "Nguyên tắc 2 — Lấy trọn cấu trúc / vùng chấn thương", items: [
+        "Chọn tấm nhận ảnh đủ lớn hoặc dùng nhiều tấm để không bỏ sót tổn thương.",
+        "Xương dài chi trên/chi dưới (lần chụp đầu): lấy CẢ HAI KHỚP để phát hiện gãy thứ phát xa chỗ tổn thương (vd gãy đầu xa xương chày có thể kèm gãy đầu gần xương mác). Áp dụng cho cả phim AP và nghiêng; nếu chi quá dài, chụp thêm tấm nhỏ cho khớp còn lại.",
+        "Quy tắc \"luôn lấy 1 khớp\": mọi phim kiểm tra theo dõi chi trên/chi dưới phải lấy tối thiểu khớp gần chỗ gãy nhất, kể cả khi ổ gãy ở giữa thân xương.",
+        "Lồng ngực, ngực, bụng: BN to có thể cần 2 tấm nhận ảnh đặt ngang để lấy trọn vùng.",
+        "Phim nghiêng tia ngang: tránh để tia phân kỳ chiếu vùng chụp ra ngoài tấm nhận ảnh (cột sống, sọ… nằm sát mặt bàn). Nếu nghi chấn thương cột sống không được kê đầu → kéo BN ra mép bàn/cáng và đặt tấm nhận ảnh thấp hơn mặt bàn (chấp nhận tăng OID, phóng đại; chỉnh mAs theo định luật bình phương khoảng cách)."
+      ]},
+      { tieuDe: "Nguyên tắc 3 — An toàn cho bệnh nhân, nhân viên và người xung quanh", items: [
+        "Khi phải di chuyển thiết bị, thanh chắn giường để tiếp cận BN: kiểm tra thiết bị đó không gắn vào BN; làm nhanh và an toàn.",
+        "Không bao giờ cho rằng BN không thể cử động: luôn dựng lại TẤT CẢ thanh chắn giường (kể cả khi trước đó BN không dựng) và trả thiết bị về vị trí cũ.",
+        "Trong cấp cứu thời gian rất quan trọng, nhưng tuyệt đối không phát tia khi có người không được che chắn ở gần chùm tia chính. ALARA áp dụng cho cả nhân viên y tế và người xung quanh."
+      ]},
+      { tieuDe: "Thuật ngữ trật khớp – tổn thương", items: [
+        "Trật khớp (dislocation/luxation): xương bật khỏi khớp, mất hoàn toàn tiếp xúc mặt khớp. Hay gặp: vai, ngón tay/ngón cái, xương bánh chè, háng. Mọi cử động đều đau → tránh di chuyển; chụp 2 bình diện vuông góc. Nếu khớp đã tự nắn về, vẫn chụp tối thiểu 2 phim để tìm tổn thương/gãy bong.",
+        "Bán trật (subluxation): trật một phần (vd đốt sống lệch ra sau; khuỷu kéo ở trẻ em – bán trật chỏm xương quay, thường tự nắn khi ngửa cẳng tay để chụp AP khuỷu).",
+        "Bong gân (sprain): vặn xoắn khớp làm rách một phần dây chằng, không trật khớp; có thể sưng, bầm nhiều, triệu chứng giống gãy xương — X-quang giúp phân biệt.",
+        "Đụng dập (contusion): tổn thương dạng bầm, có thể kèm gãy bong (vd \"hip pointer\" ở mào chậu).",
+        "Gãy xương (fracture): phải hết sức thận trọng khi di chuyển, định vị; không bao giờ ép chi vào tư thế. Gãy rõ hoặc đau nhiều khi cử động → điều chỉnh tư thế cho phù hợp."
+      ]},
+      { tieuDe: "Thuật ngữ thẳng trục & các loại gãy", bang: {
+        cols: ["Thuật ngữ", "Ý nghĩa"],
+        rows: [
+          ["Thẳng trục (alignment)", "Trục dọc các mảnh gãy còn song song với nhau"],
+          ["Tiếp xúc giải phẫu (anatomic apposition)", "Hai đầu gãy tiếp xúc đầu – đầu"],
+          ["Mất tiếp xúc (distraction)", "Hai đầu thẳng trục nhưng bị kéo xa nhau (vd do kéo quá mức)"],
+          ["Chồng ngắn (bayonet apposition)", "Hai mảnh chồng lên nhau, thân xương tiếp xúc nhưng không phải ở đầu gãy"],
+          ["Gập góc vẹo trong (varus)", "Đầu xa mảnh gãy hướng về đường giữa, đỉnh góc chỉ ra ngoài"],
+          ["Gập góc vẹo ngoài (valgus)", "Đầu xa mảnh gãy hướng ra xa đường giữa, đỉnh góc chỉ vào trong"],
+          ["Gãy kín / gãy hở", "Kín: xương không xuyên qua da. Hở (compound): đầu xương lòi qua da"],
+          ["Gãy không hoàn toàn", "Không cắt ngang hết xương, hay gặp ở trẻ em: gãy phồng vỏ (torus), gãy cành tươi (greenstick)"],
+          ["Gãy hoàn toàn", "Xương gãy thành 2 mảnh: ngang, chéo, xoắn (spiral)"],
+          ["Gãy nhiều mảnh (comminuted)", "≥ 2 mảnh; gồm gãy hai tầng (segmental), gãy cánh bướm (butterfly), gãy vụn (splintered)"],
+          ["Gãy cài (impacted)", "Mảnh này cắm vào mảnh kia; hay ở đầu xương đùi, xương cánh tay, xương quay"],
+          ["Gãy bong (avulsion)", "Gân/dây chằng kéo bong một mảnh xương"],
+          ["Gãy lún (compression)", "Thân đốt sống bị lún, giảm chiều cao bờ trước"],
+          ["Gãy lún sọ (depressed, ping-pong)", "Một mảnh xương sọ bị lõm vào"],
+          ["Gãy sụn tiếp hợp (epiphyseal)", "Qua sụn tăng trưởng ở trẻ em; phân loại Salter-Harris 1–5"],
+          ["Gãy bệnh lý", "Do bệnh của xương: loãng xương, u…"],
+          ["Gãy hình sao (stellate)", "Đường gãy tỏa từ một điểm, hay ở xương bánh chè (đập gối vào bảng táp-lô)"],
+          ["Gãy mỏi (stress, march)", "Không do chấn thương; do lực lặp lại (đốt bàn chân khi hành quân, đầu xa xương chày khi chạy); khó thấy trên X-quang"],
+          ["Gãy ba mắt cá (trimalleolar)", "Mắt cá trong, mắt cá ngoài và bờ sau đầu xa xương chày"],
+          ["Gãy vụn đốt xa (tuft/burst)", "Gãy nhiều mảnh đốt xa ngón tay do bị đè dập"]
+        ]
+      }},
+      { tieuDe: "Các loại gãy mang tên riêng", bang: {
+        cols: ["Tên", "Mô tả"],
+        rows: [
+          ["Barton", "Gãy nội khớp bờ sau đầu xa xương quay"],
+          ["Mallet (baseball)", "Gãy đốt xa ngón tay do bóng đập đầu ngón duỗi; thường kèm gãy bong nền sau đốt xa"],
+          ["Bennett", "Gãy dọc nền xương bàn 1 vào khớp cổ – bàn, thường kèm trật/bán trật ra sau"],
+          ["Boxer", "Gãy đầu xa xương bàn 5, gập góc đỉnh ra sau (thấy rõ trên phim nghiêng)"],
+          ["Colles", "Gãy đầu xa xương quay, mảnh xa di lệch ra sau (ngã chống tay ra trước)"],
+          ["Smith (Colles đảo ngược)", "Gãy đầu xa xương quay, mảnh xa di lệch ra trước (ngã ngửa chống tay)"],
+          ["Hangman", "Gãy qua cuống đốt trục C2, có/không trượt C2–C3"],
+          ["Hutchinson (chauffeur)", "Gãy nội khớp mỏm trâm quay"],
+          ["Monteggia", "Gãy nửa trên xương trụ kèm trật chỏm xương quay"],
+          ["Pott", "Gãy hoàn toàn đầu xa xương mác kèm tổn thương lớn khớp cổ chân (dây chằng, thường gãy đầu xa xương chày hoặc mắt cá trong)"],
+          ["Blowout / tripod", "Gãy sàn ổ mắt / gãy bờ ngoài ổ mắt – xương gò má – xương hàm trên do đánh trực tiếp"]
+        ]
+      }},
+      { tieuDe: "Sau nắn chỉnh & bó bột", items: [
+        "Nắn kín (closed reduction): nắn mảnh gãy bằng tay, cố định bột/nẹp — không phẫu thuật.",
+        "Nắn hở (open reduction, ORIF): phẫu thuật bộc lộ ổ gãy, cố định bằng vít, nẹp, đinh.",
+        "Phim kiểm tra sau nắn (cả nắn kín và nắn hở) phải gồm 2 phim vuông góc nhau.",
+        "Chi bó bột thường cần tăng điều kiện chụp do dày hơn; bột thạch cao dày, nặng, đặc hơn bột sợi thủy tinh."
+      ]},
+      { tieuDe: "Bảng quy đổi điều kiện khi có bột", bang: {
+        cols: ["Loại bột", "Tăng điều kiện"],
+        rows: [
+          ["Bột thạch cao nhỏ – vừa", "+5 đến +7 kV"],
+          ["Bột thạch cao lớn", "+8 đến +10 kV"],
+          ["Bột sợi thủy tinh", "+3 đến +4 kV (có thể không cần tăng với hệ thống kỹ thuật số)"]
+        ]
+      }},
+      { tieuDe: "Phương tiện chẩn đoán thay thế", items: [
+        "CT: dùng ngày càng nhiều trong cấp cứu, thay một số khám nghiệm truyền thống (vd X-quang sọ); dựng hình 3D hữu ích đánh giá chấn thương xương.",
+        "Siêu âm: đánh giá sớm chấn thương bụng kín (tìm dịch/máu tự do trong ổ bụng); lựa chọn hàng đầu cho cấp cứu phụ khoa (vd chửa ngoài tử cung).",
+        "Chụp mạch & can thiệp: nút mạch cầm máu; chụp quai động mạch chủ ngày càng được thay bằng CT mạch."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Nghi chấn thương cột sống: KHÔNG di chuyển BN, KHÔNG tháo nẹp cổ, KHÔNG xoay/kê đầu cổ cho đến khi đã loại trừ gãy/bán trật CS cổ (tối thiểu phim AP và nghiêng tia ngang CS cổ).",
+        "Không phát tia khi có người không được che chắn ở gần chùm tia chính."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-nt-1-ct.jpg", caption: "Thích ứng: AP bàn chân bằng cách nghiêng tia & tấm nhận ảnh, không gấp chân" },
+      { src: "images/xq/xq-cth-nt-2-ct.jpg", caption: "Ngoại lệ: chếch CS cổ chấn thương, tấm nhận ảnh không vuông góc tia" },
+      { src: "images/xq/xq-cth-nt-3-ct.jpg", caption: "Nghiêng sọ tia ngang khi KHÔNG nghi chấn thương cột sống (kê cao đầu)" },
+      { src: "images/xq/xq-cth-nt-4-ct.jpg", caption: "Nghi chấn thương cột sống: đặt tấm nhận ảnh thấp hơn mặt bàn" },
+      { src: "images/xq/xq-cth-nt-5-ct.jpg", caption: "Kiểm tra sau nắn – bó bột: PA cẳng tay – cổ tay" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-nguc",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Ngực chấn thương / tại giường (AP nằm – nửa ngồi – nằm nghiêng)",
+    tuKhoa: ["nguc tai giuong", "phoi tai giuong", "chest mobile", "bedside chest", "ap supine chest", "ban ngoi", "semierect", "lateral decubitus", "muc nuoc hoi", "chan thuong nguc", "phoi cap cuu"],
+    thongSo: [
+      { ten: "SID", giaTri: "122–183 cm (dùng 183 cm nếu được)" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "35 × 43 cm đặt ngang (BN trung bình – to)" },
+      { ten: "kV", giaTri: "90–125 kV" },
+      { ten: "Lưới", giaTri: "Tùy; lưới hội tụ khó dùng khi chụp di động (dễ cắt lưới)" },
+      { ten: "Che chắn", giaTri: "Che mô nhạy xạ ngoài vùng khảo sát" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Bọc tấm nhận ảnh trong vỏ gối/túi bọc để không chạm da trần của BN (vệ sinh, dễ luồn).",
+        "Đặt tấm nhận ảnh NGANG (trừ BN rất nhỏ): chụp nằm với SID ngắn dễ cắt góc sườn hoành do tia phân kỳ."
+      ]},
+      { tieuDe: "Tư thế 1 — AP nằm ngửa tại giường", items: [
+        "Tư thế bệnh nhân: nằm ngửa; bỏ gối sau đầu, ngửa cổ nhẹ để xương hàm dưới không che đỉnh phổi; xoay trong hai tay (nếu được) để kéo xương bả vai ra khỏi phế trường; mặt phẳng trán song song tấm nhận ảnh (kê đệm dưới tấm nhận ảnh nếu cần).",
+        "Vùng chụp / định tâm: bờ trên tấm nhận ảnh cao hơn vai khoảng 4–5 cm.",
+        "Tia trung tâm: vào điểm dưới hõm ức 8–10 cm; chếch 3–5° về phía chân (hoặc nâng đầu giường nhẹ) để tia vuông góc trục dọc xương ức — mô phỏng PA, tránh xương đòn che đỉnh phổi.",
+        "Hô hấp / thuốc: chụp cuối lần hít vào sâu thứ hai."
+      ]},
+      { tieuDe: "Tư thế 2 — AP nửa ngồi tại giường", items: [
+        "Tư thế bệnh nhân: nâng đầu giường đến tư thế đứng nếu được; nếu BN chỉ nửa ngồi được, các yêu cầu như AP nằm.",
+        "Tia trung tâm: chếch tia để giữ vuông góc với tấm nhận ảnh; vào điểm dưới hõm ức 8–10 cm.",
+        "Hô hấp / thuốc: chụp cuối lần hít vào sâu thứ hai."
+      ]},
+      { tieuDe: "Tư thế 3 — Nằm nghiêng (lateral decubitus) AP, tia ngang", items: [
+        "Chỉ định: tìm mức nước – hơi khi BN không ngồi dậy được.",
+        "Tư thế bệnh nhân: nằm nghiêng tại giường (tấm nhận ảnh sau lưng) hoặc trên cáng trước giá đỡ tấm nhận ảnh; kê đệm thấu xạ dưới ngực và vai, giơ hai tay lên đầu.",
+        "Tia trung tâm: tia ngang; định tâm và thẳng hàng như AP nằm, điều chỉnh theo tư thế nằm nghiêng."
+      ]},
+      { tieuDe: "Tư thế 4 — Nghiêng ngực tia ngang (tùy chọn)", items: [
+        "Điều kiện: BN giơ được hai tay tối thiểu 90° khỏi thân.",
+        "Tư thế bệnh nhân: nằm ngửa trên đệm thấu xạ; tấm nhận ảnh song song mặt phẳng dọc giữa, bờ trên cao hơn vai 5 cm.",
+        "Tia trung tâm: tia ngang vào ngang mức T7."
+      ]},
+      { tieuDe: "Cảnh báo", items: [
+        "Nghi chấn thương cột sống hoặc đa chấn thương nặng: KHÔNG di chuyển BN. BN thường nằm trên ván cứng — nhờ nhân viên y tế khác hỗ trợ khi luồn tấm nhận ảnh dưới ván; một số cáng cấp cứu có khay đặt tấm nhận ảnh bên dưới."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-nguc-1-ct.jpg", caption: "Tư thế 1 — AP nằm ngửa tại giường" },
+      { src: "images/xq/xq-cth-nguc-2-ct.jpg", caption: "Tư thế 2 — AP nửa ngồi tại giường" },
+      { src: "images/xq/xq-cth-nguc-3-ct.jpg", caption: "Tư thế 3 — Nằm nghiêng, tia ngang" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-uc-suon",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Xương ức & xương sườn chấn thương (AP chếch, nghiêng tia ngang)",
+    tuKhoa: ["xuong uc chan thuong", "sternum trauma", "xuong suon chan thuong", "ribs trauma", "gay xuong suon", "gay xuong uc", "tren co hoanh", "duoi co hoanh", "lpo xuong uc"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Ức: 24 × 30 hoặc 30 × 35 cm, ngang · Sườn: 35 × 43 cm, ngang (hai bên)" },
+      { ten: "kV ức", giaTri: "70–80 kV, có lưới" },
+      { ten: "kV sườn", giaTri: "Trên cơ hoành 75–80 kV · Dưới cơ hoành 85–90 kV (có lưới)" },
+      { ten: "Kỹ thuật thở (ức)", giaTri: "Phát tia 2–3 giây, BN thở nông nhẹ để xóa mờ phổi và sườn sau" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Xương ức gần như không thấy trên AP/PA thẳng vì bị cột sống ngực chồng lên → cần chồng xương ức lên bóng tim đồng nhất: tư thế chếch sau trái (LPO) hoặc tia chếch ngang tương đương khi BN nằm ngửa (gây biến dạng nhưng có thể bắt buộc).",
+        "Chấn thương xương sườn: nếu BN đứng được thì ít đau hơn nằm (nằm đè lên chỗ tổn thương). Chọn trên hay dưới cơ hoành theo vùng tổn thương.",
+        "Luôn chụp kèm phim ngực để đánh giá tổn thương phổi/lồng ngực do gãy sườn (tốt nhất đứng hoặc nằm nghiêng để thấy mức nước – hơi)."
+      ]},
+      { tieuDe: "Tư thế 1 — AP chếch xương ức (LPO hoặc tia chếch ngang)", items: [
+        "Tư thế bệnh nhân: nếu được, xoay chếch sau trái 15–20°, tia vuông góc tấm nhận ảnh; nếu không xoay được, BN nằm ngửa, chếch tia 15–20° theo hướng trong – ngoài từ phải sang trái (đặt lưới ngang để tránh cắt lưới).",
+        "Vùng chụp / định tâm: bờ trên tấm nhận ảnh trên hõm ức khoảng 4 cm, tấm nhận ảnh định tâm theo tia chiếu.",
+        "Tia trung tâm: vuông góc vào giữa xương ức. Ngực sâu, to → xoay/chếch ít hơn (~15°); ngực nhỏ → nhiều hơn (~20°).",
+        "Hô hấp / thuốc: kỹ thuật thở 2–3 giây (BN thở nông, nhẹ)."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng xương ức tia ngang", items: [
+        "Tư thế bệnh nhân: nằm ngửa, giơ hai tay lên đầu nếu được.",
+        "Vùng chụp / định tâm: tấm nhận ảnh có lưới đặt cạnh BN, song song mặt phẳng dọc giữa, định tâm vào giữa xương ức (giữa hõm ức và mũi ức).",
+        "Tia trung tâm: tia ngang vào giữa xương ức.",
+        "Hô hấp / thuốc: chụp khi hít vào hết."
+      ]},
+      { tieuDe: "Tư thế 3 — AP xương sườn trên / dưới cơ hoành", items: [
+        "Tư thế bệnh nhân: nằm ngửa, tấm nhận ảnh có lưới dưới BN, định tâm hai bên lồng ngực.",
+        "Vùng chụp / định tâm: trên cơ hoành — định tâm như AP ngực; dưới cơ hoành — bờ dưới tấm nhận ảnh ngang mào chậu.",
+        "Tia trung tâm: trên cơ hoành — vuông góc, vào điểm dưới hõm ức 8–10 cm; dưới cơ hoành — vuông góc vào giữa tấm nhận ảnh.",
+        "Hô hấp / thuốc: trên cơ hoành — nín thở khi hít vào; dưới cơ hoành — nín thở khi thở ra."
+      ]},
+      { tieuDe: "Tư thế 4 — Chếch xương sườn trên / dưới cơ hoành", items: [
+        "Tư thế bệnh nhân: nếu di chuyển an toàn, xoay BN 30–45°, bên tổn thương sát tấm nhận ảnh.",
+        "Vùng chụp / định tâm: định tâm hai bên lồng ngực, trên hoặc dưới cơ hoành như phim AP.",
+        "Tia trung tâm: vuông góc vào giữa tấm nhận ảnh.",
+        "Thay thế khi BN bất động nằm ngửa: chếch tia 30–40° trong – ngoài, lưới đặt ngang, định tâm vùng tổn thương — ảnh sẽ biến dạng trừ khi nghiêng cả tấm nhận ảnh."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-uc-1-ct.jpg", caption: "Tư thế 1 — AP chếch xương ức, tia chếch 15–20°" },
+      { src: "images/xq/xq-cth-uc-2-ct.jpg", caption: "Tư thế 2 — Nghiêng xương ức tia ngang" },
+      { src: "images/xq/xq-cth-uc-3-ct.jpg", caption: "Tư thế 3 — AP xương sườn trên cơ hoành" },
+      { src: "images/xq/xq-cth-uc-3-ct2.jpg", caption: "Tư thế 3 — AP xương sườn dưới cơ hoành" },
+      { src: "images/xq/xq-cth-uc-4-ct.jpg", caption: "Tư thế 4 — Thay thế: tia chếch 30–40° khi BN bất động" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-bung",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Bụng chấn thương / tại giường (AP nằm, nằm nghiêng trái, nằm ngửa tia ngang)",
+    tuKhoa: ["bung tai giuong", "bung chan thuong", "abdomen mobile", "ap supine abdomen", "left lateral decubitus", "dorsal decubitus", "hoi tu do", "muc nuoc hoi", "phinh dong mach chu bung"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "35 × 43 cm dọc (BN to: 2 tấm đặt ngang)" },
+      { ten: "kV", giaTri: "70–80 kV, có lưới" },
+      { ten: "Dấu", giaTri: "Gắn dấu tư thế nằm nghiêng và dấu chiều trên (nếu có)" },
+      { ten: "Hô hấp", giaTri: "Nín thở khi thở ra" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "BN to: có thể cần 2 tấm 35 × 43 cm đặt ngang — một tấm cho bụng trên và cơ hoành, một tấm cho bụng dưới và khớp mu (2 lần phát tia).",
+        "Chụp nằm nghiêng: cho BN nằm nghiêng tối thiểu 5 phút trước khi phát tia để hơi kịp lên vị trí cao nhất trong ổ bụng."
+      ]},
+      { tieuDe: "Tư thế 1 — AP nằm ngửa", items: [
+        "Tư thế bệnh nhân: nằm ngửa; nếu chụp tại giường, bọc tấm nhận ảnh trong vỏ gối cho dễ luồn; kê đệm dưới tấm nhận ảnh để tấm phẳng, vuông góc với tia (tránh xoay và cắt lưới trên nệm mềm).",
+        "Vùng chụp / định tâm: tấm nhận ảnh dọc theo mặt phẳng dọc giữa, định tâm ngang mào chậu; hai bên bụng trên – dưới cách đều mép tấm nhận ảnh.",
+        "Tia trung tâm: vuông góc vào ngang mào chậu, giữa tấm nhận ảnh.",
+        "Hô hấp / thuốc: nín thở khi thở ra."
+      ]},
+      { tieuDe: "Tư thế 2 — Nằm nghiêng trái (left lateral decubitus) AP/PA, tia ngang", items: [
+        "Chỉ định: tìm mức nước – hơi và hơi tự do trong ổ bụng khi không chụp đứng được. Có thể chụp tại giường, trên cáng ở cấp cứu hoặc trên cáng trước giá chụp đứng.",
+        "Tư thế bệnh nhân: nằm nghiêng trái; kê đệm/ván dưới hông và ngực để BN không lún vào nệm (tránh mất phần bụng phía dưới trên ảnh); không xoay.",
+        "Vùng chụp / định tâm: phải lấy được cơ hoành và bụng trên — tâm tấm nhận ảnh cao hơn mào chậu 3–5 cm.",
+        "Tia trung tâm: tia ngang vào giữa tấm nhận ảnh có lưới, vuông góc với tấm nhận ảnh.",
+        "Hô hấp / thuốc: nín thở khi thở ra."
+      ]},
+      { tieuDe: "Tư thế 3 — Nằm ngửa tia ngang (dorsal decubitus), nghiêng", items: [
+        "Không phải phim tại giường thường gặp.",
+        "Chỉ định: phát hiện phình động mạch chủ bụng, hoặc thay cho phim nằm nghiêng khi BN không thể xoay trở.",
+        "Tư thế bệnh nhân: nằm ngửa trên cáng trước giá chụp đứng; kê đệm để định tâm bụng vào tấm nhận ảnh.",
+        "Tia trung tâm: tia ngang vào giữa tấm nhận ảnh."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-bung-1-ct.jpg", caption: "Tư thế 1 — AP nằm ngửa tại giường" },
+      { src: "images/xq/xq-cth-bung-2-ct.jpg", caption: "Tư thế 2 — Nằm nghiêng trái, tia ngang" },
+      { src: "images/xq/xq-cth-bung-3-ct.jpg", caption: "Tư thế 3 — Nằm ngửa tia ngang trước giá chụp đứng" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-ban-tay",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Ngón tay, ngón cái, bàn tay & cổ tay chấn thương",
+    tuKhoa: ["ban tay chan thuong", "ngon tay chan thuong", "ngon cai chan thuong", "co tay chan thuong", "hand trauma", "finger trauma", "thumb trauma", "wrist trauma"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "18 × 24 hoặc 24 × 30 cm (dùng cỡ nhỏ nhất có thể)" },
+      { ten: "kV", giaTri: "60–70 kV" },
+      { ten: "Che chắn", giaTri: "Che mô nhạy xạ ngoài vùng khảo sát" }
+    ],
+    noiDung: [
+      { tieuDe: "Tư thế 1 — AP (PA) bàn tay / cổ tay, BN nằm ngửa", items: [
+        "Tư thế bệnh nhân: nằm ngửa; đặt bàn tay/cổ tay lên tấm nhận ảnh trên cáng hoặc bàn cạnh BN (dịch BN sang một bên để có chỗ). Nếu duỗi hết được ngón và bàn tay → chụp AP/PA như thường quy (Chương 4).",
+        "Vùng chụp / định tâm: bàn tay — khớp bàn ngón 3; ngón 2–4 — khớp liên đốt gần.",
+        "Tia trung tâm: vuông góc với vùng chụp và tấm nhận ảnh."
+      ]},
+      { tieuDe: "Tư thế 2 — AP ngón tay khi ngón/bàn tay gấp một phần", items: [
+        "Tư thế bệnh nhân: BN không duỗi hết ngón được → đặt phần cần khảo sát càng song song tấm nhận ảnh càng tốt.",
+        "Tia trung tâm: vuông góc với phần cần khảo sát và tấm nhận ảnh; nghiêng tấm nhận ảnh và tia khi cần để giữ vuông góc."
+      ]},
+      { tieuDe: "Tư thế 3 — Chếch & nghiêng ngón tay, bàn tay, cổ tay", items: [
+        "Tư thế bệnh nhân: xoay ngoài như định vị thường quy, HOẶC giữ nguyên và điều chỉnh góc tia và tấm nhận ảnh (vd nghiêng cổ tay).",
+        "Tia trung tâm: định tâm và khu trú vào vùng cần khảo sát."
+      ]},
+      { tieuDe: "Tư thế 4 — PA & nghiêng ngón cái", items: [
+        "Tư thế bệnh nhân: PA ngón cái — dùng miếng xốp thấu xạ kê; nghiêng ngón cái — có thể chếch tia để có hình nghiêng (sẽ biến dạng nhẹ).",
+        "Vùng chụp / định tâm: lấy trọn ngón cái gồm toàn bộ xương bàn 1 và xương thang.",
+        "Tia trung tâm: tia và tấm nhận ảnh định tâm vào khớp bàn – ngón 1."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-tay-1-ct.jpg", caption: "Tư thế 1 — AP đầu gần xương bàn & cổ tay" },
+      { src: "images/xq/xq-cth-tay-1-ct2.jpg", caption: "Tư thế 1 — AP bàn tay" },
+      { src: "images/xq/xq-cth-tay-2-ct.jpg", caption: "Tư thế 2 — AP ngón tay khi bàn tay gấp một phần" },
+      { src: "images/xq/xq-cth-tay-3-ct.jpg", caption: "Tư thế 3 — Chếch ngón tay, bàn tay, cổ tay" },
+      { src: "images/xq/xq-cth-tay-3-ct2.jpg", caption: "Tư thế 3 — Nghiêng cổ tay và bàn tay" },
+      { src: "images/xq/xq-cth-tay-4-ct.jpg", caption: "Tư thế 4 — PA ngón cái" },
+      { src: "images/xq/xq-cth-tay-4-ct2.jpg", caption: "Tư thế 4 — Nghiêng ngón cái (chếch tia)" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-cang-tay",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Cẳng tay & cổ tay chấn thương (kể cả sau nắn – bó bột)",
+    tuKhoa: ["cang tay chan thuong", "forearm trauma", "co tay bo bot", "sau nan", "postreduction", "bo bot cang tay", "gay xuong quay", "gay xuong tru"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "30 × 35 hoặc 35 × 43 cm (lấy cả hai khớp)" },
+      { ten: "kV", giaTri: "70–75 kV" },
+      { ten: "Có bột", giaTri: "Thạch cao nhỏ – vừa +5 đến +7 kV · Sợi thủy tinh +3 đến +4 kV (có thể không cần với kỹ thuật số)" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Lần chụp chấn thương đầu: lấy cả khớp khuỷu và khớp cổ tay. Phim sau nắn có thể chỉ lấy khớp gần ổ gãy nhất, tùy quy định của khoa."
+      ]},
+      { tieuDe: "Tư thế 1 — PA cẳng tay (lấy cả hai khớp)", items: [
+        "Tư thế bệnh nhân: nằm ngửa; điều chỉnh mặt phẳng tấm nhận ảnh và tia cho phù hợp phim PA.",
+        "Vùng chụp / định tâm: giữa cẳng tay; khu trú lấy cả khớp khuỷu và khớp cổ tay.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, vào giữa cẳng tay."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng cẳng tay tia ngang", items: [
+        "Tư thế bệnh nhân: sấp bàn tay tối đa có thể; kê đỡ bàn tay và cánh tay để có tư thế nghiêng.",
+        "Tia trung tâm: tia ngang, vuông góc 90° so với phim PA (tia – vùng chụp – tấm nhận ảnh)."
+      ]},
+      { tieuDe: "Tư thế 3 — PA & nghiêng cẳng tay – cổ tay sau nắn (có bột)", items: [
+        "Tư thế bệnh nhân: dịch BN sang một bên cáng để có chỗ đặt tấm nhận ảnh.",
+        "Vùng chụp / định tâm: PA — lấy khớp cổ tay hoặc khuỷu (khớp gần ổ gãy nhất), hoặc cả hai nếu yêu cầu.",
+        "Tia trung tâm: phim nghiêng — điều chỉnh cánh tay, tấm nhận ảnh và tia để có hình vuông góc 90° với PA.",
+        "Điều kiện: tăng kV theo loại bột (xem Thông số)."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-cangtay-1-ct.jpg", caption: "Tư thế 1 — PA cẳng tay lấy cả hai khớp" },
+      { src: "images/xq/xq-cth-cangtay-2-ct.jpg", caption: "Tư thế 2 — Nghiêng cẳng tay tia ngang" },
+      { src: "images/xq/xq-cth-cangtay-3-ct.jpg", caption: "Tư thế 3 — PA cẳng tay – cổ tay có bột" },
+      { src: "images/xq/xq-cth-cangtay-3-ct2.jpg", caption: "Tư thế 3 — Nghiêng cẳng tay – cổ tay có bột" },
+      { src: "images/xq/xq-cth-cangtay-3-phim.jpg", caption: "PA cổ tay bó bột sợi thủy tinh" },
+      { src: "images/xq/xq-cth-cangtay-3-phim2.jpg", caption: "Nghiêng cổ tay bó bột sợi thủy tinh" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-khuyu",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Khuỷu chấn thương (PA tia ngang, nghiêng, Coyle)",
+    tuKhoa: ["khuyu chan thuong", "elbow trauma", "coyle", "chom xuong quay", "radial head", "mom vet", "coronoid", "khuyu gap"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "20 × 24 hoặc 24 × 30 cm" },
+      { ten: "kV", giaTri: "70–80 kV" },
+      { ten: "Che chắn", giaTri: "Đặt tấm chì giữa tấm nhận ảnh và thân BN" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Tối thiểu 2 phim: AP/PA và nghiêng.",
+        "BN đa chấn thương (nghi tổn thương ngực/cột sống), khuỷu gấp một phần và bàn tay sấp → chụp PA tia ngang và nghiêng tia đứng như dưới đây.",
+        "Nếu tổn thương lan đến đầu trên xương cánh tay hoặc vai → chụp toàn bộ xương cánh tay (cả khớp khuỷu và vai) kèm phim nghiêng xuyên ngực."
+      ]},
+      { tieuDe: "Tư thế 1 — PA khuỷu tia ngang (khuỷu gấp, bàn tay sấp)", items: [
+        "Tư thế bệnh nhân: đặt tấm nhận ảnh đứng giữa cánh tay duỗi và thân BN (che chì giữa tấm nhận ảnh và ngực); kê đỡ dưới cánh tay và bàn tay.",
+        "Tia trung tâm: tia ngang, vuông góc mặt phẳng liên mỏm trên lồi cầu để có PA thật."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng khuỷu (khuỷu gấp một phần)", items: [
+        "Tư thế bệnh nhân: giữ cánh tay như phim PA, khuỷu gấp một phần; đặt tấm nhận ảnh dưới khuỷu và cẳng tay.",
+        "Tia trung tâm: chếch tia khi cần để song song mặt phẳng liên mỏm trên lồi cầu (vuông góc 90° với phim PA)."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng trục chấn thương cho chỏm xương quay (Coyle)", items: [
+        "Chỉ định: nghi gãy chỏm xương quay khi BN không duỗi hết khuỷu để chụp chếch thường quy.",
+        "Tư thế bệnh nhân: khuỷu gấp 90°.",
+        "Tia trung tâm: chếch 45° về phía gần (hướng về vai)."
+      ]},
+      { tieuDe: "Tư thế 4 — Nghiêng trục chấn thương cho mỏm vẹt (Coyle)", items: [
+        "Chỉ định: nghi gãy mỏm vẹt xương trụ.",
+        "Tư thế bệnh nhân: khuỷu gấp 80°.",
+        "Tia trung tâm: chếch 45° về phía xa (ra xa vai).",
+        "Xem thêm phương pháp Coyle và phim mẫu ở mục khuỷu tay (Chi trên)."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-khuyu-1-ct.jpg", caption: "Tư thế 1 — PA khuỷu tia ngang" },
+      { src: "images/xq/xq-cth-khuyu-2-ct.jpg", caption: "Tư thế 2 — Nghiêng khuỷu gấp một phần" },
+      { src: "images/xq/xq-cth-khuyu-3-ct.jpg", caption: "Tư thế 3 — Coyle chỏm xương quay: gấp 90°, tia 45° về vai" },
+      { src: "images/xq/xq-cth-khuyu-4-ct.jpg", caption: "Tư thế 4 — Coyle mỏm vẹt: gấp 80°, tia 45° ra xa vai" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-canh-tay",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Xương cánh tay chấn thương (AP, nghiêng, nghiêng xuyên ngực)",
+    tuKhoa: ["canh tay chan thuong", "humerus trauma", "xuyen nguc", "transthoracic lateral", "co phau thuat xuong canh tay", "gay co xuong canh tay"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "35 × 43 cm" },
+      { ten: "kV", giaTri: "75–80 kV (cánh tay > 10 cm: dùng lưới, tăng kV)" },
+      { ten: "kV xuyên ngực", giaTri: "80–90 kV, bắt buộc có lưới" },
+      { ten: "Xuyên ngực", giaTri: "Phát tia 2–3 giây, kỹ thuật thở nếu được" }
+    ],
+    noiDung: [
+      { tieuDe: "Cảnh báo", items: [
+        "Có dấu hiệu gãy hoặc trật: KHÔNG xoay cánh tay khi chụp AP và nghiêng lần đầu."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Phim AP lấy cả khớp khuỷu và khớp vai; muốn thấy cả đầu trên và đầu dưới thì cần 2 phim nghiêng.",
+        "Các lần chụp sau có thể chỉ lấy khớp gần tổn thương, tùy quy định của khoa."
+      ]},
+      { tieuDe: "Tư thế 1 — AP xương cánh tay", items: [
+        "Tư thế bệnh nhân: nằm ngửa; nhẹ nhàng luồn tấm nhận ảnh dưới vai và cánh tay (thường phải đặt chéo theo cánh tay; chi quá dài thì chụp thêm khớp còn thiếu). Dạng nhẹ cánh tay và ngửa bàn tay nếu tình trạng cho phép.",
+        "Vùng chụp / định tâm: lấy cả khớp vai và khớp khuỷu.",
+        "Tia trung tâm: vào giữa xương cánh tay."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng 1/3 giữa – dưới xương cánh tay", items: [
+        "Tư thế bệnh nhân: kê đỡ cánh tay cẩn thận bằng miếng xốp để có tư thế nghiêng; gấp khuỷu 90° nếu được.",
+        "Vùng chụp / định tâm: tấm nhận ảnh đứng giữa cánh tay và thân, bờ trên đẩy sâu vào nách tối đa; đặt tấm chì giữa tấm nhận ảnh và ngực.",
+        "Tia trung tâm: tia ngang, vuông góc với 1/3 dưới xương cánh tay và tấm nhận ảnh."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng xuyên ngực đầu trên xương cánh tay (tia ngang)", items: [
+        "Tư thế bệnh nhân: tấm nhận ảnh có lưới đặt sát vai và cánh tay tổn thương (đường lưới thẳng đứng); giơ tay bên đối diện lên đầu (nâng vai đối diện); cho BN hạ thấp vai bên khảo sát.",
+        "Tia trung tâm: tia ngang xuyên qua lồng ngực vào cổ phẫu thuật xương cánh tay và đường giữa lưới.",
+        "Vai bên khảo sát không hạ được: chếch tia 10–15° về phía đầu (kiểm tra hướng lưới để tránh cắt lưới).",
+        "Hô hấp / thuốc: phát tia 2–3 giây với kỹ thuật thở nếu được.",
+        "Có thể chụp tại phòng: BN nằm trên cáng, bên tổn thương áp vào giá chụp đứng."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-canhtay-1-ct.jpg", caption: "Tư thế 1 — AP xương cánh tay lấy cả hai khớp" },
+      { src: "images/xq/xq-cth-canhtay-2-ct.jpg", caption: "Tư thế 2 — Nghiêng 1/3 giữa – dưới" },
+      { src: "images/xq/xq-cth-canhtay-3-ct.jpg", caption: "Tư thế 3 — Nghiêng xuyên ngực đầu trên" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-vai",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Vai, xương bả vai & xương đòn chấn thương",
+    tuKhoa: ["vai chan thuong", "shoulder trauma", "xuong ba vai", "scapula", "scapular y", "xuong don chan thuong", "clavicle trauma", "trat khop vai", "xoay trung gian"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "24 × 30 cm (xương đòn: đặt ngang)" },
+      { ten: "kV", giaTri: "80–85 kV, có lưới" },
+      { ten: "Che chắn", giaTri: "Che mô nhạy xạ ngoài vùng khảo sát" }
+    ],
+    noiDung: [
+      { tieuDe: "Tư thế 1 — AP vai (xoay trung gian)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, cánh tay để xuôi bên thân ở tư thế xoay trung gian (AP vai chấn thương – Chương 5).",
+        "Vùng chụp / định tâm: tấm nhận ảnh (có lưới, dưới BN nếu nằm cáng) định tâm vào khớp vai.",
+        "Tia trung tâm: vuông góc vào khớp vai.",
+        "Phim nghiêng vai: dùng phim nghiêng xuyên ngực (xem mục Xương cánh tay chấn thương)."
+      ]},
+      { tieuDe: "Tư thế 2 — AP xương bả vai", items: [
+        "Tư thế bệnh nhân: nằm ngửa, nhẹ nhàng dạng cánh tay 90° khỏi thân nếu được.",
+        "Tia trung tâm: vuông góc vào xương bả vai; tấm nhận ảnh định tâm theo tia."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng xương bả vai \"chữ Y\" (AP chếch, ngoài – trong)", items: [
+        "Tư thế bệnh nhân: chếch sau, bên khảo sát nâng lên, tay bắt chéo sang vai đối diện nếu được. Sờ bờ xương bả vai, xoay cả người cho đến khi xương bả vai nghiêng thật (thường chếch sau 25–30°); kê gối xốp góc nếu cần.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh; nếu BN không xoay đủ, chếch tia cho song song với thân xương bả vai (đặt lưới ngang để tránh cắt lưới; ảnh sẽ biến dạng nhẹ).",
+        "Vùng chụp / định tâm: giữa bờ ngoài (bờ nách) xương bả vai."
+      ]},
+      { tieuDe: "Tư thế 4 — AP và AP chếch đầu xương đòn", items: [
+        "Tư thế bệnh nhân: nằm ngửa, cánh tay xuôi bên thân; tấm nhận ảnh đặt ngang, định tâm vào xương đòn.",
+        "Tia trung tâm: AP — vuông góc vào giữa xương đòn; AP chếch — chếch 15–30° về phía đầu (BN gầy cần 30°, BN dày 15°).",
+        "Nếu cần lưới cho BN to: đặt đường lưới theo chiều dọc để không cắt lưới khi chếch tia."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-vai-1-ct.jpg", caption: "Tư thế 1 — AP vai" },
+      { src: "images/xq/xq-cth-vai-2-ct.jpg", caption: "Tư thế 2 — AP xương bả vai" },
+      { src: "images/xq/xq-cth-vai-3-ct.jpg", caption: "Tư thế 3 — Sờ bờ xương bả vai để xác định nghiêng thật" },
+      { src: "images/xq/xq-cth-vai-3-ct2.jpg", caption: "Tư thế 3 — Nghiêng xương bả vai chữ Y" },
+      { src: "images/xq/xq-cth-vai-4-ct.jpg", caption: "Tư thế 4 — AP xương đòn, tia vuông góc" },
+      { src: "images/xq/xq-cth-vai-4-ct2.jpg", caption: "Tư thế 4 — AP chếch xương đòn, tia 15–30° lên đầu" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-ban-chan",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Ngón chân & bàn chân chấn thương (AP, chếch, nghiêng tia ngang)",
+    tuKhoa: ["ban chan chan thuong", "foot trauma", "ngon chan chan thuong", "toe trauma", "xuong got chan thuong", "calcaneus trauma"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "20 × 24 hoặc 24 × 30 cm" },
+      { ten: "kV", giaTri: "60–70 kV" },
+      { ten: "Che chắn", giaTri: "Che mô nhạy xạ ngoài vùng khảo sát" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Tối thiểu 2 phim vuông góc 90°; phim chếch thường không chụp trong lần chấn thương đầu, trừ khi cần khảo sát nền xương bàn và xương cổ chân.",
+        "Chấn thương một ngón chân: thường chụp cả bàn chân.",
+        "Nếu BN gấp gối và đặt phẳng bàn chân lên bàn được → chụp AP (và chếch) ngón chân như thường quy (Chương 6)."
+      ]},
+      { tieuDe: "Tư thế 1 — AP bàn chân / ngón chân (chân duỗi)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, chân duỗi, ngón chân hướng lên; đặt tấm nhận ảnh đứng áp vào gan bàn chân, giữ bằng giá đỡ hoặc gối/bao cát.",
+        "Tia trung tâm: bắt đầu vuông góc tấm nhận ảnh rồi chếch về phía sau khoảng 10° so với gan bàn chân (tương đương chếch 10° về gót khi chụp AP thường quy).",
+        "Vùng chụp / định tâm: khớp cổ – bàn (TMT) thứ 3."
+      ]},
+      { tieuDe: "Tư thế 2 — Chếch bàn chân (tùy chọn)", items: [
+        "Tư thế bệnh nhân: giữ như phim AP, không di chuyển BN.",
+        "Tia trung tâm: chếch ngang 30–40° hướng ngoài – trong so với gan bàn chân, định tâm khớp cổ – bàn thứ 3."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng bàn chân / xương gót (ngoài – trong), tia ngang", items: [
+        "Tư thế bệnh nhân: kê đỡ dưới bàn chân và cổ chân; tấm nhận ảnh đứng áp mặt trong.",
+        "Tia trung tâm: tia ngang vào nền các xương bàn (nghiêng bàn chân); nghiêng xương gót — vào điểm dưới mắt cá ngoài 2 cm."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-banchan-1-ct.jpg", caption: "Tư thế 1 — AP bàn chân, tấm nhận ảnh đứng" },
+      { src: "images/xq/xq-cth-banchan-2-ct.jpg", caption: "Tư thế 2 — Chếch bàn chân, tia chếch 30–40°" },
+      { src: "images/xq/xq-cth-banchan-3-ct.jpg", caption: "Tư thế 3 — Nghiêng bàn chân / xương gót, tia ngang" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-co-chan-cang-chan",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Cổ chân & cẳng chân chấn thương (AP, AP mortise, nghiêng)",
+    tuKhoa: ["co chan chan thuong", "ankle trauma", "mortise", "cang chan chan thuong", "tibia fibula trauma", "xuong chay xuong mac", "bong gan co chan"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm (cẳng chân đặt chéo: có thể cần 112 cm)" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Cổ chân 24 × 30 cm dọc · Cẳng chân người lớn 35 × 43 cm dọc" },
+      { ten: "kV", giaTri: "70–80 kV" },
+      { ten: "Che chắn", giaTri: "Che mô nhạy xạ ngoài vùng khảo sát" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Cổ chân: phim AP mortise thường dùng trong chấn thương/bong gân (thay hoặc thêm vào AP thật, theo quy định của khoa); luôn có phim nghiêng.",
+        "Lấy càng nhiều đầu xa xương chày – mác càng tốt trên mọi phim cổ chân chấn thương.",
+        "Cẳng chân: lần đầu lấy cả khớp cổ chân và khớp gối; các lần sau có thể chỉ lấy khớp gần ổ gãy, tùy quy định của khoa."
+      ]},
+      { tieuDe: "Tư thế 1 — AP cổ chân (tùy chọn)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, chân duỗi; đặt tấm nhận ảnh dưới cổ chân, định tâm hai mắt cá. Không ép gấp mu bàn chân, để bàn chân tự nhiên (giúp thấy nền xương bàn 5 — vị trí hay gãy).",
+        "Tia trung tâm: song song trục dọc bàn chân, vào giữa hai mắt cá."
+      ]},
+      { tieuDe: "Tư thế 2 — AP mortise cổ chân", items: [
+        "Tư thế bệnh nhân: như AP, tấm nhận ảnh dưới cổ chân định tâm hai mắt cá.",
+        "Tia trung tâm: chếch ngang ngoài – trong 15–20° so với trục dọc bàn chân để vuông góc mặt phẳng liên mắt cá; vào giữa hai mắt cá."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng cổ chân (ngoài – trong), tia ngang", items: [
+        "Tư thế bệnh nhân: tấm nhận ảnh đứng áp mặt trong cổ chân, định tâm mắt cá; kê đỡ dưới bàn chân và cổ chân.",
+        "Tia trung tâm: tia ngang vào mắt cá ngoài, vuông góc tấm nhận ảnh (nghiêng thật: mắt cá ngoài nằm sau mắt cá trong 15–20°)."
+      ]},
+      { tieuDe: "Tư thế 4 — AP cẳng chân", items: [
+        "Tư thế bệnh nhân: đặt tấm nhận ảnh lớn dưới cẳng chân lấy cả khớp gối và cổ chân (đặt chéo nếu cần).",
+        "Tia trung tâm: vào giữa thân xương cẳng chân, chếch ngang ngoài – trong cho song song trục dọc bàn chân."
+      ]},
+      { tieuDe: "Tư thế 5 — Nghiêng cẳng chân (ngoài – trong), tia ngang", items: [
+        "Tư thế bệnh nhân: kê đỡ dưới gối, cẳng chân và cổ chân; tấm nhận ảnh đứng áp mặt trong cẳng chân (cố định bằng băng dính hoặc giá đỡ).",
+        "Tia trung tâm: tia ngang (vuông góc 90° với AP), vào giữa thân xương cẳng chân.",
+        "BN to: có thể cần thêm tấm nhỏ — dùng tấm lớn cho khớp gần chỗ tổn thương, tấm nhỏ cho khớp còn lại (phim nghiêng khó đặt chéo tấm nhận ảnh)."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-cochan-1-ct.jpg", caption: "Tư thế 1 — AP cổ chân" },
+      { src: "images/xq/xq-cth-cochan-2-ct.jpg", caption: "Tư thế 2 — AP mortise, tia chếch 15–20°" },
+      { src: "images/xq/xq-cth-cochan-3-ct.jpg", caption: "Tư thế 3 — Nghiêng cổ chân tia ngang" },
+      { src: "images/xq/xq-cth-cochan-4-ct.jpg", caption: "Tư thế 4 — AP cẳng chân" },
+      { src: "images/xq/xq-cth-cochan-5-ct.jpg", caption: "Tư thế 5 — Nghiêng cẳng chân tia ngang" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-goi",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Gối chấn thương (AP, nghiêng tia ngang, chếch trong)",
+    tuKhoa: ["goi chan thuong", "knee trauma", "tran dich khop goi", "effusion", "xuong banh che chan thuong", "chom xuong mac", "nghieng goi tia ngang"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "24 × 30 cm dọc" },
+      { ten: "kV", giaTri: "75–85 kV" },
+      { ten: "Lưới", giaTri: "Bắt buộc nếu gối dày > 10 cm" }
+    ],
+    noiDung: [
+      { tieuDe: "Tư thế 1 — AP gối (chân duỗi)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, chân duỗi; tấm nhận ảnh dưới gối, định tâm khe khớp (dưới đỉnh xương bánh chè 1,25 cm).",
+        "Tia trung tâm: vào khe khớp gối, song song trục dọc bàn chân theo chiều ngang. BN trung bình không cần chếch; đùi – mông dày: chếch 3–5° về phía đầu; đùi – mông gầy: chếch 3–5° về phía chân."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng gối (ngoài – trong), tia ngang", items: [
+        "Tư thế bệnh nhân: tấm nhận ảnh đứng áp mặt trong gối, định tâm ngang khe khớp (dưới đỉnh xương bánh chè 2 cm); kê đỡ dưới gối để gối và cẳng chân vào giữa tấm nhận ảnh.",
+        "Tia trung tâm: tia ngang, vuông góc tấm nhận ảnh.",
+        "Ý nghĩa: nghiêng thật tia ngang, không gấp gối → thấy vùng túi hoạt dịch dưới bánh chè và các đệm mỡ (di lệch, mức dịch); tràn dịch khớp thấy rõ — dấu hiệu mạnh của bệnh lý khớp gối. Cũng tốt cho gãy/trật xương bánh chè."
+      ]},
+      { tieuDe: "Tư thế 3 — Chếch trong gối (tia chếch ngang ngoài – trong, tùy chọn)", items: [
+        "Chỉ định: thấy rõ chỏm và cổ xương mác không bị che, khi được yêu cầu.",
+        "Tư thế bệnh nhân: kê đỡ dưới cẳng chân và gối; đỡ tấm nhận ảnh (lưới đặt ngang) gần vuông góc với tia để giảm biến dạng.",
+        "Tia trung tâm: chếch 45° ngoài – trong, vào khe khớp gối (dưới đỉnh xương bánh chè 2 cm)."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-goi-1-ct.jpg", caption: "Tư thế 1 — AP gối" },
+      { src: "images/xq/xq-cth-goi-2-ct.jpg", caption: "Tư thế 2 — Nghiêng gối tia ngang" },
+      { src: "images/xq/xq-cth-goi-3-ct.jpg", caption: "Tư thế 3 — Chếch trong gối, tia chếch 45°" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-chau-hang-dui",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Khung chậu, khớp háng & xương đùi chấn thương (kể cả Danelius-Miller)",
+    tuKhoa: ["khung chau chan thuong", "pelvis trauma", "khop hang chan thuong", "hip trauma", "danelius miller", "axiolateral hip", "nghieng hang", "co xuong dui", "gay co xuong dui", "xuong dui chan thuong", "femur trauma", "chau thap sau mo"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "35 × 43 cm (háng Danelius-Miller: 24 × 30 cm)" },
+      { ten: "kV", giaTri: "Đầu xa xương đùi 80–85 kV · Đầu gần xương đùi, khung chậu 85–90 kV · Danelius-Miller 80–90 kV có lưới" },
+      { ten: "Che chắn", giaTri: "Che tuyến sinh dục khi không che vùng khảo sát (BN nữ có thể không che được buồng trứng khi khảo sát khung chậu)" }
+    ],
+    noiDung: [
+      { tieuDe: "Cảnh báo", items: [
+        "Nghi gãy cổ xương đùi/háng: KHÔNG xoay trong chân. Có dấu hiệu gãy: KHÔNG xoay hay di chuyển chân."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Lần chụp chấn thương háng đầu tiên luôn phải có phim AP khung chậu để so sánh hai bên háng."
+      ]},
+      { tieuDe: "Tư thế 1 — AP khung chậu", items: [
+        "Tư thế bệnh nhân: bọc tấm nhận ảnh có lưới, luồn dưới khung chậu, đặt ngang, định tâm giữa BN; không xoay (hai gai chậu trước trên cách đều tấm nhận ảnh); xoay trong bàn chân 15° nếu được (xem Cảnh báo).",
+        "Vùng chụp / định tâm: bờ trên tấm nhận ảnh trên mào chậu khoảng 2,5 cm.",
+        "Tia trung tâm: vuông góc vào giữa tấm nhận ảnh và khung chậu.",
+        "Chậu thấp ngay sau mổ háng: bờ trên tấm nhận ảnh ngang mào chậu, định tâm khớp mu — thấy trọn ổ cối, khớp háng và dụng cụ kết hợp xương; phải lấy hết toàn bộ dụng cụ phẫu thuật."
+      ]},
+      { tieuDe: "Tư thế 2 — AP khớp háng & đầu trên xương đùi", items: [
+        "Tư thế bệnh nhân: tấm nhận ảnh 35 × 43 cm dọc dưới háng; xoay trong chân 15° nếu được (xem Cảnh báo).",
+        "Vùng chụp / định tâm: khớp háng — điểm trong gai chậu trước trên 5 cm, ngang mấu chuyển lớn.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh."
+      ]},
+      { tieuDe: "Tư thế 3 — AP & nghiêng 1/3 giữa – dưới xương đùi", items: [
+        "Tư thế bệnh nhân: nằm ngửa; AP — tấm nhận ảnh dưới đùi; nghiêng — tấm nhận ảnh đứng áp mặt trong đùi, tia ngang.",
+        "Vùng chụp / định tâm: lấy khớp gối (khớp gần tổn thương)."
+      ]},
+      { tieuDe: "Tư thế 4 — Nghiêng trục háng dưới – trên (Danelius-Miller)", items: [
+        "Chỉ định: chấn thương MỘT bên háng.",
+        "Tư thế bệnh nhân: nằm ngửa; tấm nhận ảnh đứng áp sát bên hông BN ngay trên mào chậu; xoay trong chân bên khảo sát nếu được; nâng chân bên đối diện càng cao càng tốt.",
+        "Tia trung tâm: tia ngang, vuông góc cổ xương đùi và mặt phẳng tấm nhận ảnh; với lưới đường thẳng đứng, tia phải vào đường giữa lưới.",
+        "Lưới: đường lưới thẳng đứng (trừ khi BN được kê cao để háng ngang tâm tấm nhận ảnh) để tránh cắt lưới.",
+        "Phim đạt: thấy rõ chỏm và cổ xương đùi."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-chau-1-ct.jpg", caption: "Tư thế 1 — AP khung chậu tại giường" },
+      { src: "images/xq/xq-cth-chau-2-ct.jpg", caption: "Tư thế 2 — AP khớp háng" },
+      { src: "images/xq/xq-cth-chau-3-ct.jpg", caption: "Tư thế 3 — AP 1/3 giữa – dưới xương đùi" },
+      { src: "images/xq/xq-cth-chau-3-ct2.jpg", caption: "Tư thế 3 — Nghiêng 1/3 giữa – dưới xương đùi" },
+      { src: "images/xq/xq-cth-chau-4-ct.jpg", caption: "Tư thế 4 — Danelius-Miller tại giường" },
+      { src: "images/xq/xq-cth-chau-4-phim.jpg", caption: "Nghiêng trục háng Danelius-Miller" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-cs-co",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Cột sống cổ chấn thương (AP, há miệng, nghiêng tia ngang, swimmer, chếch chấn thương)",
+    tuKhoa: ["cot song co chan thuong", "c spine trauma", "cross table lateral", "nghieng co tia ngang", "swimmer", "c7 t1", "ha mieng", "open mouth", "dens", "chech chan thuong cot song co", "trauma oblique", "nep co"],
+    thongSo: [
+      { ten: "SID", giaTri: "AP: tối thiểu 102 cm · Nghiêng: 153–183 cm · Chếch chấn thương: tối thiểu 153 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "24 × 30 cm" },
+      { ten: "kV", giaTri: "75–85 kV (chếch chấn thương 80–85 kV)" },
+      { ten: "Lưới", giaTri: "Tùy kích thước BN và quy định khoa; không dùng lưới khi chếch tia hai chiều" },
+      { ten: "Tiêu điểm", giaTri: "Tiêu điểm nhỏ (phim chếch)" }
+    ],
+    noiDung: [
+      { tieuDe: "Cảnh báo", items: [
+        "KHÔNG tháo nẹp cổ, KHÔNG di chuyển đầu – cổ BN cho đến khi loại trừ gãy CS cổ — tối thiểu cần phim AP và nghiêng tia ngang.",
+        "Chỉ nhờ người không thuộc khoa CĐHA (không mang thai) kéo vai BN xuống SAU KHI đã loại trừ gãy CS cổ."
+      ]},
+      { tieuDe: "Tư thế 1 — AP cột sống cổ", items: [
+        "Tư thế bệnh nhân: nằm ngửa (nghi chấn thương cột sống); nhẹ nhàng đặt tấm nhận ảnh vào khay Bucky hoặc luồn tấm có lưới dọc dưới BN, bờ trên cao hơn lỗ tai ngoài 3–5 cm.",
+        "Tia trung tâm: chếch 15–20° về phía đầu, ra ở mức C4 (vào ngang bờ dưới sụn giáp)."
+      ]},
+      { tieuDe: "Tư thế 2 — AP há miệng C1–C2", items: [
+        "Tư thế bệnh nhân: nếu tình trạng cho phép, BN há miệng tối đa mà không cử động đầu cổ.",
+        "Tia trung tâm: chếch khi cần cho song song đường nối bờ dưới răng hàm trên – nền sọ (đỉnh mỏm chũm)."
+      ]},
+      { tieuDe: "Tư thế 3 — AP chếch trục vùng C1–C2 (tùy chọn)", items: [
+        "Chỉ định: không chụp được há miệng mà cần khảo sát CS cổ cao — thấy mỏm răng trong lỗ chẩm (giống phương pháp Fuchs nhưng giữ cổ trung gian, chếch tia theo đường cằm – lỗ tai MML).",
+        "Vùng chụp / định tâm: tấm nhận ảnh dọc, định tâm theo tia chiếu.",
+        "Tia trung tâm: chếch 35–40° về phía đầu (song song MML), vào ngay dưới cằm."
+      ]},
+      { tieuDe: "Tư thế 4 — Nghiêng cột sống cổ tia ngang", items: [
+        "Tư thế bệnh nhân: tấm nhận ảnh đứng áp vai, song song mặt phẳng dọc giữa, bờ trên cao hơn lỗ tai ngoài 3–5 cm; phải lấy được vùng C7–T1. BN thả lỏng và hạ vai tối đa.",
+        "Tia trung tâm: tia ngang vào C4 (bờ trên sụn giáp) và đường giữa lưới (hoặc xoay lưới cho đường giữa thẳng đứng để tránh cắt lưới).",
+        "Tăng SID lên 153–183 cm nếu máy và phòng cho phép — giảm phân kỳ, giảm phóng đại, thấy C7 tốt hơn.",
+        "Có thể giữ BN trên cáng, đẩy sát giá chụp đứng rồi canh tia."
+      ]},
+      { tieuDe: "Tư thế 5 — Nghiêng swimmer (C7–T1), tia ngang", items: [
+        "Chỉ định: không thấy C7–T1 trên phim nghiêng CS cổ.",
+        "Tư thế bệnh nhân: tấm nhận ảnh đặt như phim nghiêng tia ngang; nâng tay và vai sát tấm nhận ảnh, hạ vai đối diện tối đa.",
+        "Tia trung tâm: tia ngang vào C7–T1 (trên hõm ức khoảng 4 cm), trùng tâm lưới (đường lưới thẳng đứng). Không hạ được vai đối diện: chếch 5° về phía chân."
+      ]},
+      { tieuDe: "Tư thế 6 — AP chếch trục chấn thương (LPO & RPO)", items: [
+        "Chỉ định: phát hiện bán trật/trật, thấy cuống sống và lỗ liên hợp khi không có CT. Chụp cả hai bên để so sánh.",
+        "Tư thế bệnh nhân: nằm ngửa, đầu cổ cố định; tấm nhận ảnh dọc, đặt phẳng trên bàn/cáng dưới BN, bờ trên ngang lỗ tai ngoài, lệch tâm sang một bên để bù góc chếch 45°.",
+        "Tia trung tâm: chếch 45° ngoài – trong, kèm chếch 15° về phía đầu nếu máy cho phép; vào ngang C4 (bờ dưới sụn giáp). Không dùng lưới (chếch hai chiều gây cắt lưới).",
+        "Phương pháp này gây biến dạng cuống sống và lỗ liên hợp nhưng là lựa chọn khi không có CT."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-csco-1-ct.jpg", caption: "Tư thế 1 — AP CS cổ, tia 15–20° lên đầu" },
+      { src: "images/xq/xq-cth-csco-2-ct.jpg", caption: "Tư thế 2 — AP há miệng C1–C2" },
+      { src: "images/xq/xq-cth-csco-3-ct.jpg", caption: "Tư thế 3 — AP chếch trục C1–C2, tia 35–40° lên đầu" },
+      { src: "images/xq/xq-cth-csco-4-ct.jpg", caption: "Tư thế 4 — Nghiêng CS cổ tia ngang" },
+      { src: "images/xq/xq-cth-csco-5-ct.jpg", caption: "Tư thế 5 — Swimmer C7–T1" },
+      { src: "images/xq/xq-cth-csco-6-ct.jpg", caption: "Tư thế 6 — Chếch chấn thương: tia 45° ngang + 15° lên đầu" },
+      { src: "images/xq/xq-cth-csco-6-phim.jpg", caption: "AP chếch trục chấn thương CS cổ" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-cs-nguc-tl",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Cột sống ngực & thắt lưng chấn thương (AP, nghiêng tia ngang)",
+    tuKhoa: ["cot song nguc chan thuong", "cot song that lung chan thuong", "thoracic spine trauma", "lumbar spine trauma", "nghieng tia ngang", "cross table", "ven cung", "backboard", "l5 s1"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "35 × 43 cm dọc (L5–S1: 18 × 24 cm dọc)" },
+      { ten: "kV", giaTri: "85–95 kV, có lưới (nghiêng L5–S1: 95–105 kV)" },
+      { ten: "Che chắn", giaTri: "Che mô nhạy xạ ngoài vùng khảo sát" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Nếu BN đủ khả năng xoay nghiêng → chụp nghiêng CS ngực, thắt lưng thường quy (Chương 8, 9).",
+        "Lưới kiểu nằm nghiêng (decubitus grid, lá chì nằm ngang) có thể đặt ngang thân BN để tia vào gần đường giữa lưới — áp dụng cho nghiêng tia ngang cả ngực và thắt lưng.",
+        "Có thể giữ BN trên cáng, đẩy cáng sát giá chụp đứng rồi canh tia."
+      ]},
+      { tieuDe: "Tư thế 1 — AP cột sống ngực", items: [
+        "Tư thế bệnh nhân: nằm ngửa; tấm nhận ảnh trong Bucky hoặc luồn lưới và tấm nhận ảnh dưới BN, bờ trên cao hơn vai 3 cm.",
+        "Tia trung tâm: vuông góc vào giữa tấm nhận ảnh, ngang T7 (dưới hõm ức 8–10 cm)."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng cột sống ngực tia ngang", items: [
+        "Tư thế bệnh nhân: kê cao BN bằng ván cứng hoặc kéo BN ra mép bàn và đặt tấm nhận ảnh đứng thấp hơn mặt bàn (cố định bằng giá đỡ, băng dính, bao cát); BN giơ hai tay lên đầu hoặc bắt chéo trên ngực để không che đốt sống.",
+        "Tia trung tâm: tia ngang vào cột sống và gần đường giữa lưới, ngang T7 (dưới hõm ức 8–10 cm)."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng swimmer (tùy chọn)", items: [
+        "Tư thế bệnh nhân: như nghiêng tia ngang; nâng tay và vai sát tấm nhận ảnh, hạ vai đối diện tối đa.",
+        "Tia trung tâm: tia ngang vào C7–T1 (trên hõm ức khoảng 4 cm), trùng tâm lưới (đường lưới thẳng đứng); không hạ được vai: chếch 5° về phía chân."
+      ]},
+      { tieuDe: "Tư thế 4 — AP cột sống thắt lưng", items: [
+        "Tư thế bệnh nhân: tấm nhận ảnh dọc trong Bucky hoặc luồn lưới dưới BN, định tâm ngang mào chậu; gấp nhẹ gối nếu tình trạng cho phép.",
+        "Tia trung tâm: vuông góc vào giữa tấm nhận ảnh, ngang L4–L5."
+      ]},
+      { tieuDe: "Tư thế 5 — Nghiêng cột sống thắt lưng tia ngang", items: [
+        "Tư thế bệnh nhân: kê cao BN bằng ván cứng hoặc kéo ra mép bàn, tấm nhận ảnh đứng thấp hơn mặt bàn, định tâm ngang mào chậu (L4–L5).",
+        "Tia trung tâm: tia ngang vào cột sống và giữa lưới, ngang L4–L5 hoặc mào chậu."
+      ]},
+      { tieuDe: "Tư thế 6 — Nghiêng L5–S1 (tùy chọn)", items: [
+        "Vùng chụp / định tâm: dưới mào chậu 4 cm và sau gai chậu trước trên 5 cm; tấm nhận ảnh 18 × 24 cm dọc.",
+        "Tia trung tâm: tia ngang vào giữa tấm nhận ảnh; gấp nhẹ gối nếu được."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-cstl-1-ct.jpg", caption: "Tư thế 1 — AP CS ngực" },
+      { src: "images/xq/xq-cth-cstl-2-ct.jpg", caption: "Tư thế 2 — Nghiêng CS ngực tia ngang" },
+      { src: "images/xq/xq-cth-cstl-4-ct.jpg", caption: "Tư thế 4 — AP CS thắt lưng" },
+      { src: "images/xq/xq-cth-cstl-5-ct.jpg", caption: "Tư thế 5 — Nghiêng CS thắt lưng tia ngang" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-so",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Sọ chấn thương (nghiêng tia ngang, AP 0°, Caldwell đảo, Towne)",
+    tuKhoa: ["so chan thuong", "skull trauma", "nghieng so tia ngang", "ap 0 do", "reverse caldwell", "caldwell dao", "towne chan thuong", "dich xoang buom", "muc nuoc hoi noi so"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "24 × 30 cm (AP: dọc)" },
+      { ten: "kV", giaTri: "80–90 kV, có lưới" },
+      { ten: "Tiêu điểm", giaTri: "Tiêu điểm nhỏ" },
+      { ten: "Khu trú", giaTri: "Khu trú 4 cạnh theo vùng giải phẫu cần khảo sát" }
+    ],
+    noiDung: [
+      { tieuDe: "Cảnh báo", items: [
+        "Phải loại trừ gãy, bán trật/trật CS cổ trước khi di chuyển hay chỉnh đầu – cổ BN (kể cả để sửa xoay và chỉnh các đường định vị sọ)."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Chuẩn bị: tháo mọi vật kim loại, nhựa, vật tháo được khỏi đầu.",
+        "Nếu được, trượt BN lên bàn chụp bằng một lần di chuyển, không cử động đầu cổ; có thể đặt lưới rời dưới đầu hoặc dưới ván cứng; không cần tháo nẹp cổ hay ván cứng.",
+        "Phim sọ chấn thương chụp AP (sọ thường quy chụp PA): ổ mắt phóng đại hơn, khớp dọc và khớp lam-đa ít phóng đại hơn; tiêu chuẩn đánh giá phim không đổi. Phim AP tăng liều tuyến giáp và thủy tinh thể, nhưng lợi ích vượt nguy cơ khi BN không nằm sấp được."
+      ]},
+      { tieuDe: "Tư thế 1 — Nghiêng sọ chấn thương, tia ngang", items: [
+        "Tư thế bệnh nhân: nằm ngửa. Nếu được phép chỉnh đầu (xem Cảnh báo): kê sọ trên miếng xốp thấu xạ. Nếu KHÔNG được chỉnh đầu: kéo BN ra mép bàn, đặt tấm nhận ảnh có lưới thấp hơn mặt bàn và xương chẩm ≥ 2,5 cm để tia phân kỳ không cắt phần sọ sau. Bên khảo sát sát tấm nhận ảnh.",
+        "Vùng chụp / định tâm: nghiêng thật — mặt phẳng dọc giữa song song tấm nhận ảnh, đường dưới ổ mắt – lỗ tai (IOML) vuông góc mặt bàn; lấy trọn sọ, không cắt đỉnh sọ (dùng tấm lớn hơn nếu cần).",
+        "Tia trung tâm: tia ngang (bắt buộc để thấy mức nước – hơi nội sọ), vuông góc tấm nhận ảnh, vào điểm trên lỗ tai ngoài 5 cm.",
+        "Ý nghĩa: thấy tràn dịch xoang bướm — có thể là dấu hiệu chấn thương nội sọ."
+      ]},
+      { tieuDe: "Tư thế 2 — AP 0° so với OML", items: [
+        "Tư thế bệnh nhân: nằm ngửa, không cử động đầu cổ; trượt cả người BN để mặt phẳng dọc giữa trùng đường giữa bàn/lưới.",
+        "Tia trung tâm: song song đường ổ mắt – lỗ tai (OML) — BN đeo nẹp cổ thường khoảng 10–15° về phía chân, tùy từng BN; vào ấn đường (glabella), tấm nhận ảnh định tâm theo tia chiếu."
+      ]},
+      { tieuDe: "Tư thế 3 — AP 15° (Caldwell đảo — reverse Caldwell)", items: [
+        "Tư thế bệnh nhân: như AP 0°.",
+        "Tia trung tâm: xác định OML trên BN (thay đổi khi BN đeo nẹp cổ, cổ ngửa) rồi chếch 15° về phía đầu so với OML (thường gần vuông góc với BN và tấm nhận ảnh); vào gốc mũi (nasion)."
+      ]},
+      { tieuDe: "Tư thế 4 — AP chếch trục 30° (Towne)", items: [
+        "Tư thế bệnh nhân: như AP 0°.",
+        "Tia trung tâm: chếch 30° về phía chân so với OML (hoặc 37° so với IOML); đi qua điểm giữa hai lỗ tai ngoài, ra ở lỗ chẩm (vào mặt phẳng dọc giữa trên cung mày 6 cm).",
+        "Góc tia không vượt quá 45° (biến dạng quá mức). Nếu chưa đạt 30° so với OML trước khi tới 45°: lưng yên và mỏm yên sau sẽ hiện trên lỗ chẩm.",
+        "Ngoại lệ: nếu đã loại trừ chấn thương CS cổ, có thể cúi cằm cho OML vuông góc tấm nhận ảnh và chỉnh tia tương ứng."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-so-1-phim.jpg", caption: "Nghiêng sọ chấn thương tia ngang" },
+      { src: "images/xq/xq-cth-so-2-ct.jpg", caption: "Tư thế 2 — AP 0°, tia song song OML vào ấn đường" },
+      { src: "images/xq/xq-cth-so-2-phim.jpg", caption: "AP 0° so với OML" },
+      { src: "images/xq/xq-cth-so-3-ct.jpg", caption: "Tư thế 3 — Caldwell đảo, tia 15° lên đầu vào gốc mũi" },
+      { src: "images/xq/xq-cth-so-3-phim.jpg", caption: "AP Caldwell đảo 15°" },
+      { src: "images/xq/xq-cth-so-3-phim2.jpg", caption: "PA Caldwell thường quy (so sánh)" },
+      { src: "images/xq/xq-cth-so-4-ct.jpg", caption: "Tư thế 4 — Towne, tia 30° xuống chân" },
+      { src: "images/xq/xq-cth-so-4-phim.jpg", caption: "Towne chấn thương 30° so với OML" },
+      { src: "images/xq/xq-cth-so-4-phim2.jpg", caption: "Towne chấn thương góc < 30° (lưng yên chiếu trên lỗ chẩm)" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-cth-mat-ham",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ chấn thương",
+    ten: "Xương mặt & xương hàm dưới chấn thương (Waters đảo, nghiêng, AP, chếch trục hàm)",
+    tuKhoa: ["xuong mat chan thuong", "facial bones trauma", "reverse waters", "waters dao", "acanthioparietal", "xuong ham duoi chan thuong", "mandible trauma", "khop thai duong ham", "chech truc ham", "axiolateral oblique"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Mặt: 24 × 30 cm dọc · Hàm dưới: 18 × 24 cm (AP dọc, chếch trục ngang)" },
+      { ten: "kV", giaTri: "Mặt 80–90 kV · Hàm dưới 75–85 kV (có lưới)" },
+      { ten: "Tiêu điểm", giaTri: "Tiêu điểm nhỏ (xương mặt)" }
+    ],
+    noiDung: [
+      { tieuDe: "Cảnh báo", items: [
+        "Phải loại trừ gãy, bán trật/trật CS cổ trước mọi thao tác chỉnh đầu – cổ. Tất cả các phim dưới đây chụp được mà không di chuyển đầu cổ, BN nằm ngửa.",
+        "Nghi chấn thương CS cổ: KHÔNG kê đầu bằng miếng xốp — thay bằng tăng góc chếch tia."
+      ]},
+      { tieuDe: "Lưu ý", items: [
+        "Nếu được, trượt BN lên bàn bằng một lần di chuyển; không nâng đầu để luồn lưới — có thể đặt dưới ván cứng; không cần tháo nẹp cổ hay ván cứng.",
+        "Tháo mọi vật kim loại, nhựa, vật tháo được khỏi đầu và vùng hàm; trượt BN để mặt phẳng dọc giữa trùng đường giữa bàn/lưới."
+      ]},
+      { tieuDe: "Tư thế 1 — Waters đảo (acanthioparietal — reverse Waters)", items: [
+        "Ý nghĩa: thấy rõ nhất các cấu trúc xương mặt và vùng hàm trên — xương hàm trên và xoang hàm chiếu trên bờ xương đá.",
+        "Tia trung tâm: chếch về phía đầu cho song song đường cằm – lỗ tai (MML); vào gai mũi trước (acanthion), tấm nhận ảnh định tâm theo tia."
+      ]},
+      { tieuDe: "Tư thế 2 — Waters đảo cải biên (tùy chọn)", items: [
+        "Ý nghĩa: thấy rõ nhất sàn ổ mắt và toàn bộ bờ ổ mắt; bờ xương đá chiếu ở giữa xoang hàm.",
+        "Tia trung tâm: chếch về phía đầu cho song song đường môi – lỗ tai (LML); vào gai mũi trước."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng xương mặt, tia ngang", items: [
+        "Tư thế bệnh nhân: tấm nhận ảnh có lưới đặt dọc, đứng sát bên khảo sát.",
+        "Tia trung tâm: tia ngang (bắt buộc để thấy mức nước – hơi nội sọ), vào xương gò má — điểm giữa khóe mắt ngoài và lỗ tai ngoài."
+      ]},
+      { tieuDe: "Tư thế 4 — AP xương hàm dưới", items: [
+        "Ý nghĩa: thấy rõ nhất ngành lên và thân xương hàm phía ngoài.",
+        "Tư thế bệnh nhân: tấm nhận ảnh có lưới dưới đầu và vai hoặc dưới ván cứng; có thể giữ nẹp cổ.",
+        "Tia trung tâm: chếch về phía chân cho song song OML; vào giữa xương hàm dưới (ngang khe môi)."
+      ]},
+      { tieuDe: "Tư thế 5 — AP chếch trục xương hàm dưới", items: [
+        "Ý nghĩa: thấy rõ nhất mỏm lồi cầu, lồi cầu và khớp thái dương – hàm.",
+        "Tia trung tâm: không chỉnh đầu, chếch 35–40° về phía chân so với OML; qua vùng lồi cầu, khoảng trước lỗ tai ngoài 5 cm."
+      ]},
+      { tieuDe: "Tư thế 6 — Nghiêng chếch trục xương hàm dưới (axiolateral oblique), tia ngang", items: [
+        "Ý nghĩa: thấy rõ nhất ngành lên, thân và cằm; thường chụp cả hai bên.",
+        "Tư thế bệnh nhân: tấm nhận ảnh dựng cạnh mặt, song song mặt phẳng dọc giữa, bờ dưới thấp hơn cằm 2,5 cm. Hạ vai và nâng cằm nếu được (chỉ khi không nghi gãy/bán trật CS cổ). Đầu nghiêng thật → thấy ngành lên và thân đoạn gần; xoay đầu 10–20° về phía tấm nhận ảnh → thấy thân đoạn giữa – xa và vùng cằm.",
+        "Tia trung tâm: tia ngang chếch 25–30° về phía đầu, thêm chếch ra sau 5–10° nếu cần để tránh vai (chếch hai chiều thì không dùng lưới được); vào điểm dưới góc hàm 5 cm ở bên xa tấm nhận ảnh.",
+        "Khu trú sát bờ xương hàm dưới, không để vai trong trường sáng."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-cth-mat-1-ct.jpg", caption: "Tư thế 1 — Waters đảo, tia song song MML" },
+      { src: "images/xq/xq-cth-mat-1-phim.jpg", caption: "Waters đảo" },
+      { src: "images/xq/xq-cth-mat-2-ct.jpg", caption: "Tư thế 2 — Waters đảo cải biên, tia song song LML" },
+      { src: "images/xq/xq-cth-mat-2-phim.jpg", caption: "Waters đảo cải biên" },
+      { src: "images/xq/xq-cth-mat-3-ct.jpg", caption: "Tư thế 3 — Nghiêng xương mặt tia ngang" },
+      { src: "images/xq/xq-cth-mat-3-phim.jpg", caption: "Nghiêng xương mặt tia ngang" },
+      { src: "images/xq/xq-cth-mat-4-ct.jpg", caption: "Tư thế 4 — AP xương hàm dưới" },
+      { src: "images/xq/xq-cth-mat-4-phim.jpg", caption: "AP xương hàm dưới" },
+      { src: "images/xq/xq-cth-mat-5-ct.jpg", caption: "Tư thế 5 — AP chếch trục 35–40° xuống chân" },
+      { src: "images/xq/xq-cth-mat-5-phim.jpg", caption: "AP chếch trục xương hàm dưới" },
+      { src: "images/xq/xq-cth-mat-6-ct.jpg", caption: "Tư thế 6 — Chếch trục hàm tia ngang 25–30° lên đầu" },
+      { src: "images/xq/xq-cth-mat-6-phim.jpg", caption: "Chếch trục hàm — gãy thân xương hàm trái" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+  },
+  {
+    id: "xq-te-nguyen-tac",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Nguyên tắc chụp X-quang trẻ em (giao tiếp, cố định, bảo vệ bức xạ, chỉ định)",
+    tuKhoa: ["tre em", "nhi", "pediatric", "nguyen tac chup tre em", "co dinh tre", "pigg-o-stat", "quan khan", "mummifying", "bao ve buc xa tre em", "image gently", "che tuyen sinh duc", "bao hanh tre em", "child abuse", "skeletal survey", "salter harris", "cot hoa", "sun tiep hop"],
+    thongSo: [
+      { ten: "Thời gian phát tia", giaTri: "Ngắn nhất có thể, mA cao — chống mờ do cử động" },
+      { ten: "Lưới", giaTri: "Chỉ dùng khi vùng chụp dày > 10 cm" },
+      { ten: "Khu trú", giaTri: "Khu trú 4 cạnh sát vùng khảo sát; định tâm chính xác" },
+      { ten: "Liều", giaTri: "ALARA — tăng kV để giảm mAs; kiểm tra chỉ số phơi sáng sau xử lý ảnh, tránh \"dose creep\"" },
+      { ten: "Tuổi", giaTri: "Trẻ sơ sinh đến 12–14 tuổi; trẻ lớn chụp như người lớn (giảm điều kiện, che tuyến sinh dục)" }
+    ],
+    noiDung: [
+      { tieuDe: "Giao tiếp với trẻ & cha mẹ", items: [
+        "Thành công phụ thuộc trước hết vào thái độ, cách tiếp cận trẻ của KTV; sau đó là chuẩn bị kỹ thuật trong phòng (dụng cụ cố định).",
+        "Không mặc định trẻ hiểu; phần lớn trẻ 2–3 tuổi có thể được hướng dẫn chụp mà không cần cố định hay cha mẹ hỗ trợ. Ấn tượng đầu tiên tạo niềm tin.",
+        "Lần gặp đầu: tự giới thiệu là KTV sẽ chụp cho trẻ; hỏi xem bác sĩ đã giải thích gì; giải thích bằng ngôn ngữ dễ hiểu những việc sẽ làm và cần trẻ làm gì; nói trước về cố định như biện pháp cuối cùng nếu trẻ không hợp tác.",
+        "Vai trò cha mẹ (3 khả năng): (1) ở trong phòng để động viên; (2) trực tiếp giúp giữ trẻ; (3) chờ bên ngoài — bắt buộc nếu người mẹ/người giúp đang mang thai, hoặc khi sự lo lắng của cha mẹ làm trẻ khó hợp tác.",
+        "Nếu cha mẹ giữ trẻ: giải thích kỹ quy trình và cách giữ đúng — giữ chắc giúp ảnh tốt và giảm chụp lại, giảm liều cho trẻ."
+      ]},
+      { tieuDe: "Cố định (immobilization)", items: [
+        "Phải có sự đồng ý của cha mẹ trước khi dùng dụng cụ cố định; nếu cha mẹ từ chối, xin ý kiến bác sĩ CĐHA hoặc bác sĩ chỉ định.",
+        "Dụng cụ chuyên dụng: Tam-em board, Pigg-O-Stat, Posi-Tot, Papoose Board — KTV phải biết dùng đúng để an toàn.",
+        "Pigg-O-Stat: dùng chụp ngực và bụng tư thế đứng cho trẻ nhỏ đến khoảng 5 tuổi — trẻ ngồi yên xe đạp nhỏ, chân thả qua lỗ, hai tay giơ lên đầu, hai tấm kẹp nhựa trong ép hai bên thân; xoay giá để chụp PA và nghiêng mà không di chuyển trẻ.",
+        "Dụng cụ sẵn có: băng dính, ga/khăn, bao cát, khối xốp thấu xạ có bọc, đai ép, tất ống, băng thun. Băng dính: dùng loại cho da nhạy cảm; nếu dùng băng dính thường thì xoắn lại hoặc lót gạc để mặt dính không chạm da (gạc, băng dính có thể gây ảnh giả).",
+        "Quấn khăn (\"mummifying\") cho trẻ sơ sinh và trẻ đến 2–3 tuổi, 4 bước: (1) gấp đôi/gấp ba tấm ga theo chiều dọc trên bàn; (2) đặt trẻ giữa tấm ga, tay phải sát thân, kéo mép ga gần KTV vắt chặt qua người trẻ; (3) đặt tay trái sát thân trên lớp ga, vắt phần ga còn lại qua tay trái sang bên phải và luồn dưới người; (4) kéo chặt để trẻ không rút tay ra được. Chuẩn bị phòng xong trước khi đưa trẻ vào."
+      ]},
+      { tieuDe: "Sự phát triển xương (cốt hóa)", items: [
+        "Khung chậu trẻ nhỏ: xương cánh chậu, ngồi, mu tách rời bởi khe sụn tăng trưởng vùng ổ cối; chỏm xương đùi cũng như tách khỏi cổ — là vùng sụn bình thường, KHÔNG nhầm với gãy xương.",
+        "Thân xương (D) = trung tâm cốt hóa nguyên phát; đầu xương (E) = trung tâm cốt hóa thứ phát; hành xương (M) = nơi xương dài ra; sụn tiếp hợp (EP) giữa hành xương và đầu xương, tồn tại đến khi trưởng thành (~25 tuổi).",
+        "Đầu xương thay đổi kích thước, hình dạng theo tuổi (vd đầu trên xương mác chưa thấy lúc 3 tuổi, rõ lúc 12 tuổi). KTV cần nhận biết các giai đoạn phát triển bình thường."
+      ]},
+      { tieuDe: "Nghi trẻ bị bạo hành (child abuse)", items: [
+        "Phần lớn gặp ở trẻ < 3 tuổi. Vai trò chính của KTV: chụp ảnh chất lượng, khai thác bệnh sử kỹ từ cha mẹ/người giám hộ và trao đổi với bác sĩ CĐHA — cơ chế tổn thương không khớp bệnh sử là dấu hiệu nghi ngờ.",
+        "Dấu hiệu X-quang gợi ý cao: tổn thương hành xương kinh điển (CML — gãy góc, gãy \"quai xô\") do giật kéo chi hoặc ôm ngực lắc mạnh; gãy nhiều xương sườn, nhất là phía sau (hội chứng lắc trẻ); gãy xương bả vai phía sau, xương ức phía trước; nhiều ổ gãy ở các giai đoạn liền khác nhau (cần phân biệt gãy bệnh lý, vd tạo xương bất toàn).",
+        "Phương pháp chuẩn: chụp khảo sát toàn bộ xương (skeletal survey) gồm: AP sọ, nghiêng sọ, nghiêng CS cổ, AP ngực, nghiêng ngực, AP khung chậu, nghiêng CS thắt lưng, AP hai xương cánh tay, AP hai cẳng tay, chếch hai bàn tay, AP hai xương đùi, AP hai xương chày, AP hai bàn chân.",
+        "KHÔNG chấp nhận kỹ thuật \"babygram\" (đặt cả trẻ lên tấm nhận ảnh, mở rộng khu trú để chụp một lần).",
+        "Phương tiện khác: CT (tổn thương tạng, xương, chấn thương não do lắc — dùng protocol nhi), MRI (mô mềm, thần kinh trung ương — không phải lựa chọn ban đầu), siêu âm (tạng, không bức xạ), y học hạt nhân (ổ gãy kín đáo, giai đoạn liền xương)."
+      ]},
+      { tieuDe: "Bảo vệ bức xạ", items: [
+        "Chiến dịch Image Gently: bỏ lưới khi vùng chụp dày < 10 cm; khu trú đúng vùng khảo sát; tăng kV để giảm mAs; luôn ý thức mối liên quan giữa độ dày cơ thể – kỹ thuật – liều.",
+        "Giảm chụp lại và tránh \"dose creep\": cố định đúng + kỹ thuật mA cao – thời gian ngắn; có bảng điều kiện chụp theo cân nặng; mỗi khoa có danh mục quy trình chụp nhi cụ thể để không phát tia thừa.",
+        "Che tuyến sinh dục bằng tấm che tiếp xúc cho mọi trẻ, trừ khi che mất vùng giải phẫu cần khảo sát ở bụng dưới, khung chậu. Giải thích cho cha mẹ các biện pháp khác: khu trú sát, điều kiện liều thấp, ít phim nhất.",
+        "Cha mẹ ở trong phòng: mặc áo chì; tay gần/trong chùm tia chính phải đeo găng chì. Phụ nữ trong độ tuổi sinh đẻ phải được hỏi có thai không — nếu có thai thì chờ bên ngoài."
+      ]},
+      { tieuDe: "Chuẩn bị trước khi đưa trẻ vào phòng", items: [
+        "Sẵn sàng dụng cụ cố định, tấm che; đặt sẵn tấm nhận ảnh, dấu và cài sẵn điều kiện chụp.",
+        "Xác định trước các phim cần chụp (có thể phải hỏi bác sĩ CĐHA).",
+        "Nếu 2 KTV cùng làm, phân rõ nhiệm vụ: KTV hỗ trợ cài điều kiện, phát tia, xử lý ảnh; KTV chính đặt tư thế, hướng dẫn cha mẹ, chỉnh bóng, khu trú, che chắn.",
+        "Cởi bỏ quần áo, băng, tã ở vùng chụp — vì điều kiện chụp thấp nên dễ tạo bóng, ảnh giả."
+      ]},
+      { tieuDe: "Lưu ý với hệ thống kỹ thuật số (CR/DR)", items: [
+        "Khu trú 4 cạnh và định tâm chính xác vùng chụp – tia – tấm nhận ảnh (quan trọng cho xử lý ảnh).",
+        "Dùng dải kV khuyến cáo theo tuổi, kích thước; mA cao, thời gian ngắn. mAs quá thấp khi kV cao có thể gây nhiễu lượng tử (mottle).",
+        "Kiểm tra chỉ số phơi sáng sau xử lý để chắc liều nằm trong khoảng đúng.",
+        "DR: bỏ lưới khi vùng chụp < 10 cm — phim ngực, bụng trẻ nhỏ vẫn đạt mà giảm liều đáng kể."
+      ]},
+      { tieuDe: "Chỉ định lâm sàng — ngực trẻ em", bang: {
+        cols: ["Bệnh / tình trạng", "Khám nghiệm X-quang"],
+        rows: [
+          ["Hít dị vật (tắc cơ học) — hay ở phế quản phải", "AP & nghiêng ngực hoặc AP & nghiêng đường thở trên"],
+          ["Hen phế quản", "PA & nghiêng ngực (thường bình thường)"],
+          ["Viêm thanh khí phế quản (croup, 1–3 tuổi)", "PA & nghiêng ngực; AP & nghiêng đường thở trên (hẹp thuôn đường thở trên, rõ trên AP)"],
+          ["Xơ nang (cystic fibrosis)", "PA & nghiêng ngực"],
+          ["Viêm nắp thanh môn (2–5 tuổi, nguy cơ tắc thở cấp)", "AP & nghiêng ngực, nghiêng đường thở trên (thường khám tại cấp cứu)"],
+          ["Bệnh màng trong / suy hô hấp sơ sinh (trẻ non tháng)", "PA & nghiêng ngực (mờ dạng hạt lan tỏa)"],
+          ["Hít phân su (sơ sinh)", "AP & nghiêng ngực (có thể tràn khí màng phổi, xẹp phổi)"],
+          ["Bệnh tuyến giáp: bướu giáp bẩm sinh, suy giáp bẩm sinh, Graves sơ sinh", "PA & nghiêng ngực; AP & nghiêng đường thở trên; khảo sát xương dài (tuổi xương)"]
+        ]
+      }},
+      { tieuDe: "Chỉ định lâm sàng — hệ xương trẻ em", bang: {
+        cols: ["Bệnh / tình trạng", "Khám nghiệm (điều chỉnh điều kiện)"],
+        rows: [
+          ["Dính khớp sọ sớm (craniosynostosis)", "AP & nghiêng sọ"],
+          ["Loạn sản / trật khớp háng bẩm sinh", "Siêu âm, AP háng"],
+          ["Loãng xương thiếu niên vô căn", "Khảo sát toàn bộ xương hoặc AP hai chi (giảm nhẹ điều kiện)"],
+          ["Loạn sản sụn – xương (vd loạn sản sụn achondroplasia)", "Khảo sát xương dài"],
+          ["Hoại tử xương sụn: Kohler (xương thuyền bàn chân), Legg-Calvé-Perthes (háng), Osgood-Schlatter (đầu trên xương chày), Scheuermann (gù cột sống)", "AP, (có thể chếch) & nghiêng chi/vùng tổn thương"],
+          ["Tạo xương bất toàn (osteogenesis imperfecta)", "Khảo sát toàn bộ xương, gồm AP & nghiêng sọ (giảm điều kiện nhiều, đến 50%)"],
+          ["Còi xương (nhuyễn xương trẻ em)", "AP hai chi dưới (giảm vừa, tùy mức độ và tuổi)"],
+          ["Gãy sụn tiếp hợp Salter-Harris (I–V)", "AP, (có thể chếch) & nghiêng chi tổn thương"],
+          ["Tật nứt đốt sống (spina bifida)", "Siêu âm trước sinh; PA & nghiêng cột sống; CT hoặc MRI vùng tổn thương"],
+          ["Bàn chân khoèo bẩm sinh (talipes)", "AP & nghiêng bàn chân (phương pháp Kite)"]
+        ]
+      }},
+      { tieuDe: "Chỉ định lâm sàng — bụng trẻ em", bang: {
+        cols: ["Bệnh / tình trạng", "Khám nghiệm"],
+        rows: [
+          ["Teo tịt ống tiêu hóa (atresia)", "AP bụng và/hoặc chụp ống tiêu hóa cản quang"],
+          ["Đái máu", "Siêu âm"],
+          ["Bệnh Hirschsprung (phình đại tràng bẩm sinh)", "AP bụng và/hoặc chụp ống tiêu hóa"],
+          ["Lỗ tiểu lệch thấp / lệch cao", "Chẩn đoán lâm sàng, có thể chụp niệu đạo"],
+          ["Tắc ruột: liệt ruột, lồng ruột, tắc ruột phân su, xoắn ruột", "Bộ phim bụng cấp; chụp ruột non hoặc thụt đại tràng"],
+          ["Viêm ruột hoại tử", "Bộ phim bụng cấp"],
+          ["Thận đa nang", "Siêu âm, CT hoặc MRI"],
+          ["Viêm thận – bể thận", "Siêu âm"],
+          ["Hẹp môn vị", "Chụp dạ dày – tá tràng và/hoặc siêu âm"],
+          ["U (neuroblastoma, Wilms)", "X-quang vùng tổn thương, CT, siêu âm"],
+          ["Nhiễm khuẩn tiết niệu", "Chụp bàng quang – niệu đạo khi đi tiểu (VCUG)"],
+          ["Trào ngược bàng quang – niệu quản", "VCUG hoặc y học hạt nhân"]
+        ]
+      }},
+      { tieuDe: "Phương tiện thay thế", items: [
+        "CT: mô mềm (sọ não, phổi HRCT); CT thận đã thay phần lớn UIV; CT xoắn ốc nhanh, ít phụ thuộc nín thở. Giảm liều CT nhi: chỉnh thông số theo kích thước, giới hạn vùng quét, dùng protocol nhi, giảm mA cho xương/phổi, tăng kV và pitch, hạn chế quét nhiều thì.",
+        "Siêu âm: không bức xạ — trật khớp háng bẩm sinh, hẹp môn vị (có thể thay chụp dạ dày), sọ não qua thóp, mạch máu ở trẻ hồng cầu hình liềm.",
+        "MRI: thời gian dài, thường cần an thần; dùng đánh giá, phân giai đoạn u, co giật mới khởi phát.",
+        "Y học hạt nhân: chức năng cơ quan, ổ gãy kín đáo và giai đoạn liền xương."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-nt-giao-tiep.jpg", caption: "KTV làm quen, tạo niềm tin với trẻ" },
+      { src: "images/xq/xq-te-nt-pigg-o-stat.jpg", caption: "Dụng cụ cố định Pigg-O-Stat (đặt chụp PA ngực)" },
+      { src: "images/xq/xq-te-nt-dung-cu.jpg", caption: "Dụng cụ hỗ trợ cố định thông dụng" },
+      { src: "images/xq/xq-te-nt-quan-1.jpg", caption: "Quấn khăn bước 1 — gấp tấm ga theo chiều dọc" },
+      { src: "images/xq/xq-te-nt-quan-2.jpg", caption: "Quấn khăn bước 2 — tay phải sát thân, vắt ga qua người" },
+      { src: "images/xq/xq-te-nt-quan-3.jpg", caption: "Quấn khăn bước 3 — vắt ga qua tay trái, luồn dưới người" },
+      { src: "images/xq/xq-te-nt-quan-4.jpg", caption: "Quấn khăn bước 4 — kéo chặt hoàn tất" },
+      { src: "images/xq/xq-te-nt-chau-3t.jpg", caption: "Khung chậu bình thường trẻ 3 tuổi (khe sụn tăng trưởng)" },
+      { src: "images/xq/xq-te-nt-ban-tay-9t.jpg", caption: "Bàn tay bình thường trẻ 9 tuổi (đầu xương, sụn tiếp hợp)" },
+      { src: "images/xq/xq-te-nt-gay-goc.jpg", caption: "Gãy góc hành xương đùi (CML) — gợi ý bạo hành" },
+      { src: "images/xq/xq-te-nt-salter-harris.jpg", caption: "Phân loại gãy sụn tiếp hợp Salter-Harris I–V" },
+      { src: "images/xq/xq-te-nt-che-sinh-duc.jpg", caption: "Tấm che tuyến sinh dục tiếp xúc" },
+      { src: "images/xq/xq-te-nt-ao-chi.jpg", caption: "Áo chì và găng chì cho cha mẹ giữ trẻ" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-nguc",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Ngực trẻ em (AP/PA nằm – đứng Pigg-O-Stat, nghiêng)",
+    tuKhoa: ["nguc tre em", "phoi tre em", "pediatric chest", "pigg-o-stat", "ap nam tre so sinh", "nghieng nguc tre em", "x quang phoi nhi"],
+    thongSo: [
+      { ten: "SID", giaTri: "128–153 cm (nâng bóng cao nhất có thể); nghiêng đứng Pigg-O-Stat: tối thiểu 183 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Theo kích thước trẻ (nằm: đặt dưới trẻ)" },
+      { ten: "kV", giaTri: "AP/PA 75–85 kV · Nghiêng 80–90 kV" },
+      { ten: "Lưới", giaTri: "Không cần" },
+      { ten: "Thời gian", giaTri: "Ngắn nhất có thể" },
+      { ten: "Hô hấp", giaTri: "Chụp ở lần hít vào sâu thứ hai; trẻ khóc: phát tia ngay khi trẻ hít vào hết" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Bệnh lý phế trường, cơ hoành, lồng ngực, trung thất (tim, mạch lớn), khí quản.",
+        "Tràn máu màng phổi, phù phổi: cần phim tia ngang để thấy mức nước – hơi.",
+        "Nên chụp tư thế đứng nếu được (Pigg-O-Stat hoặc dụng cụ tương tự); trừ trẻ trong lồng ấp và trẻ chưa giữ được đầu."
+      ]},
+      { tieuDe: "Tư thế 1 — AP ngực nằm ngửa", items: [
+        "Tư thế bệnh nhân: nằm ngửa, dùng dụng cụ cố định khi cần; hai tay giơ thẳng lên (kéo xương bả vai khỏi phế trường), hai chân duỗi (tránh xoay chậu).",
+        "Cha mẹ hỗ trợ (không mang thai): cởi áo trẻ; cha mẹ mặc áo chì, đeo găng chì (hoặc che tấm chì lên tay); đặt trẻ lên tấm nhận ảnh; một tay giữ hai tay trẻ trên đầu đồng thời giữ đầu hơi ngửa (tránh chồng đỉnh phổi), tay kia giữ hai chân ngang gối; cha mẹ đứng không che tầm nhìn của KTV.",
+        "Vùng chụp / định tâm: trẻ ở giữa tấm nhận ảnh, vai dưới bờ trên 5 cm; không xoay lồng ngực.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, vào mặt phẳng dọc giữa ngang giữa lồng ngực (khoảng ngang núm vú).",
+        "Khu trú: sát 4 cạnh đến bờ ngoài lồng ngực."
+      ]},
+      { tieuDe: "Tư thế 2 — PA ngực đứng với Pigg-O-Stat", items: [
+        "Tư thế bệnh nhân: trẻ ngồi trên yên, chân thả qua lỗ giữa; chỉnh độ cao yên để bờ trên tấm nhận ảnh cao hơn vai khoảng 2,5 cm; hai tay giơ lên, hai tấm kẹp ép chắc hai bên thân, cố định bằng chân đế và dây đai.",
+        "Che chắn: nâng tấm chì đến khoảng 2,5 cm trên mào chậu; đặt dấu P/T và dấu \"hít vào\" ở phần dưới ảnh.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, ngang giữa phế trường (ngang núm vú); không xoay.",
+        "Hô hấp / thuốc: trẻ khóc — theo dõi nhịp thở, phát tia khi trẻ hít vào hết và nín; trẻ thường nín thở được sau khi tập thử.",
+        "Phim đạt: thấy trọn phổi từ đỉnh đến góc sườn hoành; khí quản chứa khí từ T1, rốn phổi, tuyến ức, tim, lồng ngực. Cằm nâng đủ, không chồng đỉnh phổi. Không xoay (bờ sườn hai bên và hai khớp ức – đòn cách đều cột sống). Hít vào đủ: thấy 9 (đôi khi 10) cung sườn sau trên cơ hoành. Thấy vân phổi mảnh; bóng sườn, đốt sống mờ qua tim; bờ sườn, cơ hoành, tim sắc nét (không cử động)."
+      ]},
+      { tieuDe: "Tư thế 3 — Nghiêng ngực nằm / tia ngang", items: [
+        "Tư thế bệnh nhân: nằm nghiêng thật (thường nghiêng trái), hai tay giơ lên trên đầu, gấp khuỷu, đầu kẹp giữa hai tay. Nếu dùng dụng cụ cố định: giữ nguyên tư thế như phim AP, xoay bóng chụp tia ngang, đặt trẻ sát tấm nhận ảnh.",
+        "Cha mẹ hỗ trợ: đặt trẻ nằm nghiêng trái trên tấm nhận ảnh (trừ khi yêu cầu nghiêng phải); một tay giữ hai tay trẻ trên đầu, tay kia đặt ngang hông để trẻ không xoay; che chì tay cha mẹ.",
+        "Vùng chụp / định tâm: trẻ giữa tấm nhận ảnh, vai dưới bờ trên khoảng 5 cm; nghiêng thật, không xoay.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, vào mặt phẳng trán giữa ngang núm vú.",
+        "Hô hấp / thuốc: chụp ở lần hít vào sâu thứ hai."
+      ]},
+      { tieuDe: "Tư thế 4 — Nghiêng ngực đứng với Pigg-O-Stat", items: [
+        "Dùng cho trẻ đến khoảng 4 tuổi.",
+        "Tư thế bệnh nhân: như PA đứng; nếu chụp tiếp sau PA — xoay trẻ cùng đế xoay 90° sang tư thế nghiêng, giữ nguyên tấm chì, đổi dấu cho đúng bên nghiêng.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, ngang giữa lồng ngực (ngang núm vú); SID tối thiểu 183 cm.",
+        "Phim đạt: thấy trọn phổi từ đỉnh đến góc sườn hoành, từ xương ức đến sườn sau; cằm và tay nâng đủ, không chồng mô mềm lên đỉnh phổi; không xoay (sườn sau và góc sườn hoành hai bên chồng nhau); cơ hoành, bờ sườn, vân phổi sắc nét; thấy mờ bờ sườn và vân phổi qua bóng tim mà không cháy phổi."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-nguc-1-ct.jpg", caption: "Tư thế 1 — AP ngực nằm với dụng cụ cố định" },
+      { src: "images/xq/xq-te-nguc-2-ct.jpg", caption: "Tư thế 2 — PA ngực đứng với Pigg-O-Stat" },
+      { src: "images/xq/xq-te-nguc-2-phim.jpg", caption: "PA ngực trẻ em" },
+      { src: "images/xq/xq-te-nguc-3-ct.jpg", caption: "Tư thế 3 — Nghiêng ngực nằm (có dụng cụ cố định)" },
+      { src: "images/xq/xq-te-nguc-3-ct2.jpg", caption: "Tư thế 3 — Nghiêng ngực tia ngang khi nằm ngửa trong dụng cụ cố định" },
+      { src: "images/xq/xq-te-nguc-4-ct.jpg", caption: "Tư thế 4 — Nghiêng trái đứng với Pigg-O-Stat" },
+      { src: "images/xq/xq-te-nguc-4-phim.jpg", caption: "Nghiêng ngực trẻ em" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-chi-tren",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Chi trên trẻ em (AP & nghiêng)",
+    tuKhoa: ["chi tren tre em", "pediatric upper limb", "cang tay tre em", "khuyu tre em", "ban tay tre em", "canh tay tre em"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Theo kích thước trẻ" },
+      { ten: "kV", giaTri: "60–70 kV" },
+      { ten: "Lưới", giaTri: "Không dùng cho trẻ sơ sinh, trẻ nhỏ" },
+      { ten: "Thời gian", giaTri: "Ngắn nhất có thể" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Theo quy định của khoa về phim chụp chi trên theo tuổi và chỉ định.",
+        "Trẻ sơ sinh, trẻ nhỏ: có thể chụp toàn bộ chi trên trên một phim.",
+        "Trẻ lớn (xương vùng khớp phát triển nhiều hơn, trừ khi khảo sát toàn bộ xương): chụp riêng từng khớp (khuỷu, cổ tay), tia vào khớp cần khảo sát. Khảo sát bàn tay ở trẻ lớn: PA, chếch và nghiêng như người lớn.",
+        "Chỉ định: gãy xương, trật khớp, dị tật bẩm sinh, bệnh lý chi trên."
+      ]},
+      { tieuDe: "Tư thế 1 — AP chi trên", items: [
+        "Tư thế bệnh nhân: nằm ngửa, cố định khi cần (băng dính, bao cát, hoặc cha mẹ giữ).",
+        "Vùng chụp / định tâm: xương dài — tấm nhận ảnh dưới chi, lấy cả khớp trên và dưới; khớp — tấm nhận ảnh dưới khớp, lấy tối thiểu 2,5–5 cm xương dài phía trên và dưới. Đặt chi theo trục dọc tấm nhận ảnh (hoặc chéo góc nếu cần lấy trọn chi và hai khớp).",
+        "Ngửa bàn tay và cẳng tay về tư thế AP (bàn tay, ngón duỗi).",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, vào giữa vùng chụp."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng chi trên", items: [
+        "Tư thế bệnh nhân: nằm ngửa, dạng cánh tay, xoay cẳng tay và cổ tay về tư thế nghiêng.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, vào giữa vùng chụp.",
+        "Khu trú sát 4 cạnh vùng khảo sát."
+      ]},
+      { tieuDe: "Tư thế 3 — PA & chếch bàn tay (trẻ lớn)", items: [
+        "Bàn tay là ngoại lệ: chụp PA và chếch.",
+        "Phim chếch nên dùng miếng xốp góc đỡ ngón — không có đỡ thì ngón không song song tấm nhận ảnh, che khớp liên đốt."
+      ]},
+      { tieuDe: "Phim đạt", items: [
+        "Thường 2 phim vuông góc 90°; khu trú đúng vùng khảo sát.",
+        "Không cử động: bè xương và bờ xương sắc nét.",
+        "Điều kiện tối ưu: thấy mô mềm và khe khớp mà thân xương dài đặc hơn không bị thiếu tia."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-chitren-1-ct.jpg", caption: "Tư thế 1 — AP toàn bộ chi trên (cố định băng dính, bao cát)" },
+      { src: "images/xq/xq-te-chitren-1-ct2.jpg", caption: "Tư thế 1 — AP cẳng tay trẻ 7 tuổi (bao cát)" },
+      { src: "images/xq/xq-te-chitren-2-ct.jpg", caption: "Tư thế 2 — Nghiêng cẳng tay (cha mẹ giữ)" },
+      { src: "images/xq/xq-te-chitren-1-phim.jpg", caption: "AP cẳng tay trẻ 7 tuổi" },
+      { src: "images/xq/xq-te-chitren-2-phim.jpg", caption: "Nghiêng cẳng tay trẻ 7 tuổi" },
+      { src: "images/xq/xq-te-chitren-1-phim2.jpg", caption: "AP khuỷu trẻ 7 tuổi" },
+      { src: "images/xq/xq-te-chitren-2-phim2.jpg", caption: "Nghiêng khuỷu trẻ 7 tuổi" },
+      { src: "images/xq/xq-te-chitren-3-phim.jpg", caption: "PA bàn tay trẻ 9 tuổi" },
+      { src: "images/xq/xq-te-chitren-3-phim2.jpg", caption: "Chếch bàn tay trẻ 9 tuổi (không kê xốp — che khớp liên đốt)" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-chi-duoi",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Chi dưới trẻ em (AP, nghiêng ếch, cẳng chân, bàn chân khoèo – Kite)",
+    tuKhoa: ["chi duoi tre em", "pediatric lower limb", "cang chan tre em", "ban chan tre em", "ban chan khoeo", "clubfoot", "talipes", "kite", "frog leg", "tu the ech"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Theo kích thước vùng chụp (chi dưới hai bên: đặt ngang/chéo)" },
+      { ten: "kV", giaTri: "Chi dưới 65–75 kV · Cẳng chân, bàn chân 60–75 kV" },
+      { ten: "Lưới", giaTri: "Không cần cho trẻ sơ sinh, trẻ nhỏ" },
+      { ten: "Che chắn", giaTri: "Che tuyến sinh dục nam/nữ đúng chỗ, không che háng và đầu trên xương đùi" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Chỉ định: gãy, trật khớp, dị tật bẩm sinh; bệnh Osgood-Schlatter, nhuyễn xương.",
+        "Trẻ sơ sinh, trẻ nhỏ: có thể chụp hai chân trên một phim (khảo sát xương hoặc so sánh).",
+        "Khảo sát riêng gối, cổ chân, bàn chân: chụp phim riêng, tia vào khớp cần khảo sát. Theo quy định của khoa theo tuổi và chỉ định."
+      ]},
+      { tieuDe: "Tư thế 1 — AP chi dưới (một hoặc hai bên)", items: [
+        "Tư thế bệnh nhân: nằm ngửa, cố định khi cần; tấm nhận ảnh dưới chi tổn thương, hoặc đặt chéo để lấy trọn hai chi từ háng đến bàn chân.",
+        "Tia trung tâm: vuông góc vào giữa chi.",
+        "Phim đạt: hai mỏm trên lồi cầu đầu dưới xương đùi cân xứng, thấy nghiêng; xương chày và mác cạnh nhau, chồng ít."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng chi dưới hai bên (tư thế ếch)", items: [
+        "Tư thế bệnh nhân: dạng hai chân về tư thế ếch (frog-leg).",
+        "Tia trung tâm: vuông góc vào giữa chi.",
+        "Phim đạt: hai lồi cầu và mỏm trên lồi cầu đầu dưới xương đùi chồng nhau; xương chày – mác chồng phần lớn."
+      ]},
+      { tieuDe: "Tư thế 3 — AP cẳng chân", items: [
+        "Tư thế bệnh nhân: nằm ngửa; cố định hai tay và chân không chụp nếu cần. Cha mẹ giữ: một tay ấn chắc lên khung chậu, tay kia giữ bàn chân.",
+        "Vùng chụp / định tâm: tấm nhận ảnh dưới cẳng chân, lấy cả gối và cổ chân; xoay trong nhẹ gối đến khi đường liên mỏm trên lồi cầu song song tấm nhận ảnh; bàn chân, cổ chân ở tư thế giải phẫu thật.",
+        "Tia trung tâm: vuông góc vào giữa cẳng chân."
+      ]},
+      { tieuDe: "Tư thế 4 — Nghiêng cẳng chân", items: [
+        "Tư thế bệnh nhân: xoay trẻ về bên tổn thương, chân tư thế ếch nghiêng, gối gấp khoảng 45°; cố định phần không chụp (cha mẹ giữ bàn chân và hông).",
+        "Tia trung tâm: vuông góc vào giữa cẳng chân; khu trú lấy cả gối và cổ chân."
+      ]},
+      { tieuDe: "Tư thế 5 — AP & nghiêng bàn chân (bàn chân khoèo — phương pháp Kite)", items: [
+        "Bàn chân khoèo: đặt bàn chân AP và nghiêng, KHÔNG cố nắn thẳng bàn chân khi đặt lên tấm nhận ảnh; khó có AP/nghiêng thật do biến dạng nhưng phải có 2 phim vuông góc 90°. Thường chụp riêng từng bàn chân để so sánh.",
+        "AP: cho trẻ ngồi trên bục kê, gối gấp, bàn chân đặt lên tấm nhận ảnh; tia vuông góc vào giữa bàn chân.",
+        "Nghiêng: trẻ nằm hoặc ngồi, xoay ngoài chân để bàn chân ở tư thế nghiêng, cố định bằng băng dính; tia vuông góc vào giữa bàn chân.",
+        "Khu trú sát 4 cạnh vùng bàn chân."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-chiduoi-1-ct.jpg", caption: "Tư thế 1 — AP hai chi dưới" },
+      { src: "images/xq/xq-te-chiduoi-2-ct.jpg", caption: "Tư thế 2 — Nghiêng hai chi dưới tư thế ếch" },
+      { src: "images/xq/xq-te-chiduoi-1-phim.jpg", caption: "AP hai chi dưới" },
+      { src: "images/xq/xq-te-chiduoi-2-phim.jpg", caption: "Nghiêng hai chi dưới tư thế ếch" },
+      { src: "images/xq/xq-te-chiduoi-3-ct.jpg", caption: "Tư thế 3 — AP cẳng chân" },
+      { src: "images/xq/xq-te-chiduoi-4-ct.jpg", caption: "Tư thế 4 — Nghiêng cẳng chân" },
+      { src: "images/xq/xq-te-chiduoi-5-ct.jpg", caption: "Tư thế 5 — AP bàn chân" },
+      { src: "images/xq/xq-te-chiduoi-5-ct2.jpg", caption: "Tư thế 5 — Nghiêng bàn chân" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-chau-hang",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Khung chậu & khớp háng trẻ em (AP, nghiêng ếch hai bên)",
+    tuKhoa: ["khung chau tre em", "khop hang tre em", "pediatric pelvis", "pediatric hip", "frog leg", "tu the ech", "loan san khop hang", "hip dysplasia", "legg calve perthes", "che tuyen sinh duc tre em"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Theo kích thước trẻ, đặt ngang" },
+      { ten: "kV", giaTri: "65–75 kV" },
+      { ten: "Lưới", giaTri: "Khi dày > 10 cm" },
+      { ten: "Thời gian", giaTri: "Ngắn nhất có thể" }
+    ],
+    noiDung: [
+      { tieuDe: "Cảnh báo", items: [
+        "Trẻ chấn thương: KHÔNG chụp tư thế ếch cho đến khi đã loại trừ gãy xương trên phim AP khung chậu."
+      ]},
+      { tieuDe: "Che chắn tuyến sinh dục", items: [
+        "Trao đổi với bác sĩ CĐHA trước khi chụp — bệnh sử có thể yêu cầu không che nếu tấm che lấp vùng cần khảo sát.",
+        "Bé gái: đặt tấm che nữ dưới rốn và trên xương mu, không che khớp háng.",
+        "Bé trai: bờ trên tấm che nam ngang khớp mu.",
+        "Phim phải thấy tấm che đặt đúng ở cả trẻ nam và nữ mà không che khớp háng (trừ khi bác sĩ chống chỉ định)."
+      ]},
+      { tieuDe: "Tư thế 1 — AP khung chậu – háng", items: [
+        "Chỉ định: gãy, trật khớp, dị tật bẩm sinh; Legg-Calvé-Perthes, loạn sản khớp háng.",
+        "Tư thế bệnh nhân: nằm ngửa giữa bàn và tấm nhận ảnh, cố định để khung chậu không xoay; xoay trong gối và bàn chân đến khi mũi hai bàn chân bắt chéo nhau.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, ngang mức khớp háng.",
+        "Hô hấp / thuốc: trẻ nhỏ — theo dõi nhịp thở, phát tia khi bụng yên; trẻ khóc — phát tia khi bụng căng hết.",
+        "Phim đạt: lấy trọn khung chậu và đầu trên xương đùi; không xoay (cánh chậu và lỗ bịt hai bên cân xứng); xoay trong đúng — thấy cổ xương đùi và vùng mấu chuyển lớn, không thấy mấu chuyển bé."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng háng hai bên (tư thế ếch)", items: [
+        "Tư thế bệnh nhân: dạng hai chân, áp hai lòng bàn chân vào nhau, gối gấp và dạng ra; buộc hai bàn chân với nhau nếu cần.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, ngang mức khớp háng.",
+        "Phim đạt: nghiêng đúng đầu trên xương đùi — mấu chuyển lớn và cổ xương đùi chồng nhau, mấu chuyển bé thấy ở phía dưới. Bè xương, bờ xương sắc nét; thấy cả mô mềm và chi tiết xương; thấy bờ chỏm xương đùi qua một phần ổ cối và xương ngồi."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-chau-1-ct.jpg", caption: "Tư thế 1 — AP khung chậu (tấm che nữ dán cố định)" },
+      { src: "images/xq/xq-te-chau-2-ct.jpg", caption: "Tư thế 2 — Nghiêng háng hai bên tư thế ếch" },
+      { src: "images/xq/xq-te-chau-1-phim.jpg", caption: "AP háng – đầu trên xương đùi (bé trai; tấm che lẽ ra phải cao hơn)" },
+      { src: "images/xq/xq-te-chau-2-phim.jpg", caption: "Nghiêng ếch hai háng (bé trai; tấm che hơi cao)" },
+      { src: "images/xq/xq-te-chau-1-phim2.jpg", caption: "Loạn sản khớp háng" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-so",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Sọ trẻ em (AP, Caldwell đảo, Towne, nghiêng)",
+    tuKhoa: ["so tre em", "pediatric skull", "khop so", "thop", "dinh khop so som", "kiem tra shunt", "caldwell dao", "towne tre em", "nghieng so tre em"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Theo kích thước trẻ (AP: dọc)" },
+      { ten: "kV", giaTri: "70–80 kV" },
+      { ten: "Lưới", giaTri: "Khi dày > 10 cm" },
+      { ten: "Thời gian", giaTri: "Ngắn nhất có thể" }
+    ],
+    noiDung: [
+      { tieuDe: "Lưu ý", items: [
+        "Chỉ định: gãy xương, dị tật bẩm sinh hộp sọ (khớp sọ, thóp), kích thước đầu, kiểm tra van dẫn lưu (shunt), u xương, bệnh lý khác của sọ.",
+        "Thường không cần cha mẹ giữ nếu dùng dụng cụ cố định (quấn khăn + kẹp đầu)."
+      ]},
+      { tieuDe: "Tư thế 1 — AP 0°, AP Caldwell đảo 15°, AP Towne 30°", items: [
+        "Tư thế bệnh nhân: nằm ngửa, thẳng đường giữa bàn/lưới; cố định khi cần; đầu không xoay; chỉnh cằm cho đường ổ mắt – lỗ tai (OML) vuông góc tấm nhận ảnh.",
+        "Tia trung tâm: vào ấn đường (glabella); AP — song song OML; Caldwell đảo — chếch 15° lên đầu so với OML; Towne — chếch 30° xuống chân so với OML. Tấm nhận ảnh định tâm theo tia.",
+        "Khu trú sát 4 cạnh đến bờ ngoài hộp sọ.",
+        "Phim đạt: thấy trọn hộp sọ và xương mặt; không xoay (hai ổ mắt cân xứng, cách đều bờ sọ). AP 0°: bờ xương đá chồng bờ trên ổ mắt. AP 15°: tháp đá và ống tai trong chiếu vào 1/2–1/3 dưới ổ mắt. Towne 30°: tháp đá chiếu dưới bờ dưới ổ mắt; lưng yên và mỏm yên sau chiếu vào lỗ chẩm. Bờ xương sắc nét; thấy xương trán và tháp đá qua ổ mắt."
+      ]},
+      { tieuDe: "Tư thế 2 — Nghiêng sọ", items: [
+        "Tư thế bệnh nhân: nằm nửa sấp, giữa bàn; xoay đầu về nghiêng thật, giữ bằng miếng xốp hoặc khăn gấp kê dưới hàm. Có thể chụp tia ngang với Tam-em board.",
+        "Tia trung tâm: vuông góc tấm nhận ảnh, vào điểm giữa ấn đường và ụ chẩm ngoài, trên lỗ tai ngoài 5 cm; tấm nhận ảnh định tâm theo tia.",
+        "Phim đạt: thấy trọn hộp sọ và CS cổ cao; không xoay (ngành hàm dưới, trần ổ mắt, cánh lớn – cánh bé xương bướm chồng nhau); hố yên và dốc nền thấy rõ; thấy vùng xương đỉnh và đường viền hố yên mà không cháy bờ sọ."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-so-1-ct.jpg", caption: "Tư thế 1 — Trẻ quấn khăn, dùng kẹp đầu" },
+      { src: "images/xq/xq-te-so-1-phim.jpg", caption: "AP sọ (tia < 10° lên đầu so với OML)" },
+      { src: "images/xq/xq-te-so-2-ct.jpg", caption: "Tư thế 2 — Nghiêng sọ" },
+      { src: "images/xq/xq-te-so-2-ct2.jpg", caption: "Tư thế 2 — Nghiêng sọ tia ngang với Tam-em board" },
+      { src: "images/xq/xq-te-so-2-phim.jpg", caption: "Nghiêng sọ" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-bung",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Bụng trẻ em (AP nằm – KUB, AP đứng, nằm nghiêng & nằm ngửa tia ngang)",
+    tuKhoa: ["bung tre em", "pediatric abdomen", "kub tre em", "bung dung tre em", "decubitus tre em", "tac ruot tre em", "viem ruot hoai tu", "nec", "hoi tu do tre em"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "Cỡ tấm nhận ảnh", giaTri: "Theo kích thước trẻ, đặt dọc" },
+      { ten: "kV", giaTri: "70–80 kV (sơ sinh đến 18 tuổi)" },
+      { ten: "Lưới", giaTri: "Khi dày ≥ 10 cm" },
+      { ten: "Che chắn", giaTri: "Mọi bé trai: tấm che sinh dục cỡ theo tuổi (dán cố định) · Bé gái: không che" },
+      { ten: "Định tâm", giaTri: "Trẻ nhỏ: trên rốn 2,5 cm · Trẻ lớn: ngang mào chậu (đứng/tia ngang: trên mào chậu 2,5–5 cm)" }
+    ],
+    noiDung: [
+      { tieuDe: "Đặc điểm bụng trẻ em", items: [
+        "Sơ sinh: chu vi ngực và bụng gần bằng nhau; khung chậu nhỏ, phần lớn là sụn; bụng nhô, tạng ở cao hơn trẻ lớn. Mào chậu, gai chậu trước trên gần như không dùng làm mốc được ở trẻ nhỏ.",
+        "Khó phân biệt ruột non – đại tràng (nếp ngang đại tràng chưa rõ); ít mỡ nên bờ thận không rõ. Hơi trong ống tiêu hóa là \"thuốc cản quang\" tốt nhất.",
+        "Phim bụng trẻ thường \"phẳng\", ít tương phản — chọn điều kiện để không \"cháy\" các thay đổi mô mềm tinh tế do kV quá cao.",
+        "Khu trú chính xác: phim nằm phải lấy được cơ hoành, khớp mu và bờ ngoài bụng."
+      ]},
+      { tieuDe: "Tư thế 1 — AP bụng nằm ngửa (KUB)", items: [
+        "Chỉ định: đánh giá hình hơi, mô mềm, vôi hóa; bất thường khác của bụng.",
+        "Tư thế bệnh nhân: nằm ngửa thẳng đường giữa bàn/tấm nhận ảnh; cố định khi cần (bao cát dưới và trên chi dưới). Sơ sinh: thường nằm yên khi được ủ ấm, quấn chặt; trẻ khóc có thể cho ngậm núm vú giả. Cha mẹ hỗ trợ: mặc áo chì, đeo găng chì; chỉnh bóng, tấm nhận ảnh và điều kiện trước; thường chỉ cần cha mẹ giữ hai tay trẻ.",
+        "Tia trung tâm: trẻ nhỏ — tia và tấm nhận ảnh vào điểm trên rốn 2,5 cm; trẻ lớn, vị thành niên — ngang mào chậu.",
+        "Hô hấp / thuốc: trẻ nhỏ — theo dõi nhịp thở, phát tia khi bụng yên; trẻ khóc — phát tia khi trẻ hít vào để khóc. Trẻ > 5 tuổi thường nín thở được sau khi tập.",
+        "Phim đạt: thấy bờ mô mềm, dạ dày – ruột chứa hơi, vôi hóa (nếu có), xương mờ nhạt; cột sống ở giữa phim; không xoay (chậu, háng, sườn dưới cân xứng); cơ hoành và hình hơi sắc nét; thấy sườn, đốt sống qua tạng bụng mà không cháy vùng chứa hơi."
+      ]},
+      { tieuDe: "Tư thế 2 — AP bụng đứng", items: [
+        "Chỉ định: tắc ruột (mức nước – hơi), hơi tự do trong ổ bụng; thường là một phần bộ phim bụng cấp (nằm, đứng, nằm nghiêng).",
+        "Tư thế bệnh nhân: ngồi hoặc đứng, lưng tựa tấm nhận ảnh đứng. Trẻ nhỏ: ngồi trên khối xốp lớn, hai chân hơi dạng (cố định nếu cần), cha mẹ giữ hai tay dang ra hoặc giơ lên đầu, đầu trẻ kẹp giữa hai tay; có thể dùng Pigg-O-Stat. Trẻ ≥ 4 tuổi (trừ khi quá yếu) có thể đứng có hỗ trợ.",
+        "Tia trung tâm: trẻ nhỏ — vào điểm trên rốn 2,5 cm; trẻ lớn — trên mào chậu 2,5–5 cm (tùy chiều cao), sao cho bờ trên trường chiếu và tấm nhận ảnh ngang nách để lấy cơ hoành.",
+        "Hô hấp / thuốc: như AP nằm.",
+        "Phim đạt: thấy toàn bộ ổ bụng gồm hình hơi, mức nước – hơi, mô mềm; cột sống giữa phim, không xoay; cơ hoành sắc nét; thấy khung chậu, thân đốt sống mà không cháy vùng chứa hơi."
+      ]},
+      { tieuDe: "Tư thế 3 — Nằm nghiêng (lateral decubitus), tia ngang", items: [
+        "Chỉ định: mức nước – hơi, hơi tự do trong ổ bụng.",
+        "Tư thế bệnh nhân: nằm nghiêng trên khối xốp thấu xạ, lưng áp tấm nhận ảnh.",
+        "Tia trung tâm: tia ngang vào điểm trên rốn 2,5 cm."
+      ]},
+      { tieuDe: "Tư thế 4 — Nằm ngửa / nằm sấp tia ngang (dorsal / ventral decubitus)", items: [
+        "Chỉ định: có thể thay cho phim nằm nghiêng khi có chỉ định lâm sàng; nằm ngửa tia ngang thấy vùng trước cột sống (vôi hóa, khối, bất thường khác); nằm sấp tia ngang thấy vùng trực tràng – đại tràng sigma.",
+        "Tư thế bệnh nhân: nằm ngửa (dorsal) hoặc nằm sấp (ventral) trên khối xốp thấu xạ chữ nhật; nhẹ nhàng kéo hai tay lên đầu (cha mẹ giữ tay và đầu ở trẻ sơ sinh); tấm nhận ảnh dọc, song song mặt phẳng dọc giữa, áp bên thân (giá đỡ hoặc bao cát).",
+        "Tia trung tâm: tia ngang vào mặt phẳng trán giữa — trẻ nhỏ: trên rốn 2,5 cm; trẻ lớn: trên mào chậu 2,5–5 cm.",
+        "Phim đạt: thấy vùng trước cột sống và mức nước – hơi; lấy cơ hoành ở trên, khung chậu – háng ở dưới; không xoay (sườn sau chồng nhau); thấy bờ khu trú 4 cạnh, tia vào mặt phẳng trán giữa ở giữa cơ hoành và khớp mu; mô mềm rõ mà không cháy vùng chứa hơi."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-bung-1-ct.jpg", caption: "Tư thế 1 — AP bụng nằm, cố định bằng bao cát" },
+      { src: "images/xq/xq-te-bung-1-phim.jpg", caption: "AP bụng nằm (dạ dày căng hơi)" },
+      { src: "images/xq/xq-te-bung-2-ct.jpg", caption: "Tư thế 2 — AP bụng đứng (cha mẹ giữ, mặc áo chì)" },
+      { src: "images/xq/xq-te-bung-2-ct2.jpg", caption: "Tư thế 2 — AP bụng đứng với Pigg-O-Stat, bờ trên ngang nách" },
+      { src: "images/xq/xq-te-bung-2-phim.jpg", caption: "AP bụng đứng (mức nước – hơi, đại tràng căng hơi)" },
+      { src: "images/xq/xq-te-bung-3-ct.jpg", caption: "Tư thế 3 — Nằm nghiêng trái tia ngang" },
+      { src: "images/xq/xq-te-bung-4-ct.jpg", caption: "Tư thế 4 — Nằm ngửa tia ngang" },
+      { src: "images/xq/xq-te-bung-4-phim.jpg", caption: "Nằm ngửa tia ngang — viêm ruột hoại tử ở trẻ sơ sinh" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-thuc-quan-da-day",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Chụp thực quản – dạ dày – ruột non cản quang trẻ em",
+    tuKhoa: ["thuc quan da day tre em", "upper gi tre em", "barium swallow tre em", "ruot non tre em", "small bowel follow through", "xoay ruot", "malrotation", "nhin an tre em", "baryt tre em"],
+    thongSo: [
+      { ten: "Thuốc cản quang", giaTri: "Baryt lỏng (pha loãng cho trẻ nhỏ khi bú bình)" },
+      { ten: "Lượng baryt", giaTri: "< 1 tuổi 60–120 mL · 1–3 tuổi 120–180 mL · 3–10 tuổi 180–360 mL · > 10 tuổi 360–480 mL" },
+      { ten: "Nhịn ăn uống", giaTri: "< 3 tháng: 3 giờ · 3 tháng – 5 tuổi: 4 giờ · ≥ 5 tuổi: 6 giờ" },
+      { ten: "Ruột non", giaTri: "Chụp AP/PA bụng mỗi 20–30 phút; trẻ nhỏ baryt có thể đến hồi manh tràng sau 1 giờ" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Bệnh lý ống tiêu hóa trẻ em (xem bảng chỉ định bụng ở mục Nguyên tắc chụp X-quang trẻ em): teo tịt, hẹp môn vị, tắc ruột, xoay ruột bất thường…"
+      ]},
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Bệnh sử quan trọng — giúp bác sĩ CĐHA quyết định thứ tự, loại khám nghiệm.",
+        "Cần dạ dày rỗng: vừa để chẩn đoán tốt, vừa vì trẻ đói dễ uống baryt hơn. Xếp lịch sáng sớm khi phải nhịn ăn (trẻ đói dễ quấy).",
+        "Thời gian nhịn tùy tuổi (trẻ càng lớn dạ dày tống thức ăn càng chậm): trẻ < 3 tháng nhịn ăn uống 3 giờ — vd bú lúc 6 giờ, chụp lúc 10 giờ sáng. Phát hướng dẫn bằng văn bản cho cha mẹ, nhấn mạnh \"tuyệt đối không ăn uống gì\" và giải thích lý do."
+      ]},
+      { tieuDe: "Chuẩn bị phòng", items: [
+        "Bàn nằm ngang, cài sẵn chế độ chiếu; trải ga vải hoặc ga dùng một lần.",
+        "Sẵn baryt/thuốc cản quang phù hợp, bình bú, núm vú, ống hút, ống thông dạ dày, bơm tiêm.",
+        "Sẵn máy hút và oxy phòng cấp cứu.",
+        "Che chắn: có thể đặt tấm chì vinyl 1 mm dưới mông trẻ để che tuyến sinh dục khỏi tia tán xạ khi bóng chiếu nằm dưới bàn.",
+        "Baryt: pha theo hướng dẫn nhà sản xuất, pha loãng cho trẻ nhỏ khi bú bình; có thể nới rộng lỗ núm vú bằng kim/dao vô khuẩn để trẻ bú dễ."
+      ]},
+      { tieuDe: "Chuẩn bị trẻ & cha mẹ", items: [
+        "Cho cha mẹ vào phòng cùng trẻ; dành vài phút giải thích khám nghiệm và cách máy hoạt động — máy lớn, tiếng động lạ rất đáng sợ với trẻ; cho trẻ xem bộ tăng sáng hạ xuống mà không đè, cho xem \"sữa lắc\" chảy xuống dạ dày trên màn hình.",
+        "Trẻ thường chụp tư thế nằm. Cha mẹ (không mang thai) mặc áo chì, đeo găng chì để ở lại phòng, nắm tay trẻ, giúp cho trẻ uống; liên tục động viên."
+      ]},
+      { tieuDe: "Quy trình thực hiện", items: [
+        "Uống baryt: trẻ nhỏ bú bình; trẻ lớn uống bằng ống hút (tránh đổ); trẻ đòi uống bằng cốc thì ngồi dậy uống rồi nằm xuống chiếu.",
+        "Cần thấy rõ thực quản: phết baryt đặc lên vòm miệng/lưỡi bằng thìa, hoặc bơm vào miệng bằng bơm tiêm 10 mL đồng thời nhẹ nhàng bịt mũi. Trẻ từ chối nuốt: bác sĩ đặt ống thông mũi – dạ dày.",
+        "Trình tự tư thế khi chiếu (bắt đầu nằm ngửa): nghiêng trái → chếch sau trái (LPO) → chếch trước phải (RAO) → nghiêng phải (dạ dày tống nhanh ở tư thế này) — kiểm tra vị trí góc tá – hỗng tràng để loại trừ xoay ruột bất thường TRƯỚC khi hỗng tràng đầy thuốc → cuối cùng nằm sấp. Đây là quy trình chuẩn kể cả khi không nghi xoay ruột.",
+        "Ảnh được ghi trong khi chiếu, xử lý trên màn hình rồi gửi PACS.",
+        "Chụp ruột non (small bowel follow-through): chụp AP hoặc PA bụng mỗi 20–30 phút, nằm ngửa hoặc sấp tùy tuổi và tình trạng."
+      ]},
+      { tieuDe: "Sau thủ thuật", items: [
+        "Kiểm tra ảnh xong, trẻ ăn uống bình thường nếu chế độ ăn cho phép; khuyến khích uống nhiều nước, nước hoa quả.",
+        "Đảm bảo ảnh đã xử lý và lưu PACS; ghi số ảnh và thời gian chiếu vào phiếu chỉ định và hệ thống RIS."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-ugi-giai-thich-ct.jpg", caption: "Giải thích rõ cho cha mẹ và trẻ" },
+      { src: "images/xq/xq-te-ugi-uong-ct.jpg", caption: "Uống baryt ngay trước khi chiếu" },
+      { src: "images/xq/xq-te-ugi-chech-ct.jpg", caption: "Đặt trẻ tư thế chếch chuẩn bị chiếu" },
+      { src: "images/xq/xq-te-ugi-ruot-non-phim.jpg", caption: "Ruột non 45 phút sau uống baryt" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-dai-trang",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Chụp đại tràng cản quang trẻ em & tháo lồng ruột bằng hơi",
+    tuKhoa: ["dai trang tre em", "barium enema tre em", "thut baryt tre em", "air enema", "thao long ruot bang hoi", "long ruot", "intussusception", "pneumatic reduction", "hirschsprung"],
+    thongSo: [
+      { ten: "Thuốc cản quang", giaTri: "Baryt sulfat (đơn/đối quang kép) hoặc hơi (tháo lồng ruột)" },
+      { ten: "Ống thụt", giaTri: "Đầu thụt mềm dành cho trẻ em; sơ sinh: ống silicone mềm 10F + bơm tiêm 60 mL, bơm tay chậm" },
+      { ten: "Độ cao túi baryt", giaTri: "61 cm trên mặt bàn, chảy theo trọng lực (trừ khi bác sĩ chỉ định khác)" },
+      { ten: "Che chắn", giaTri: "Không che được tuyến sinh dục khi chiếu đại tràng" }
+    ],
+    noiDung: [
+      { tieuDe: "Cảnh báo", items: [
+        "KHÔNG dùng đầu thụt bằng latex (nguy cơ dị ứng đe dọa tính mạng).",
+        "KHÔNG dùng đầu thụt có bóng chèn — có thể gây thủng trực tràng."
+      ]},
+      { tieuDe: "Chống chỉ định thuốc nhuận tràng / thụt tháo", items: [
+        "Không cho thuốc nhuận tràng hoặc thụt tháo khi: bệnh Hirschsprung, tiêu chảy nhiều, viêm ruột thừa, tắc ruột, trẻ không chịu được mất dịch."
+      ]},
+      { tieuDe: "Chuẩn bị bệnh nhân", items: [
+        "Bệnh sử quyết định cách chuẩn bị; ở trẻ em thường là thụt baryt đơn quang. Đối quang kép ít làm hơn người lớn, chủ yếu để tìm polyp.",
+        "Một số khoa nhi không còn yêu cầu làm sạch ruột trước chụp đại tràng. Khi có áp dụng:",
+        "Sơ sinh – 2 tuổi: không cần chuẩn bị.",
+        "2–10 tuổi: tối trước ăn bữa ít chất xơ; uống nguyên viên 1 viên bisacodyl (hoặc thuốc nhuận tràng tương tự) với nước trước khi ngủ; sáng chưa đi ngoài thì có thể thụt tháo nhi (Pedi-Fleet) theo chỉ định bác sĩ.",
+        "> 10 tuổi – người lớn: như trên nhưng 2 viên bisacodyl."
+      ]},
+      { tieuDe: "Dụng cụ", items: [
+        "Đơn quang (trẻ > 1 tuổi): túi thụt dùng một lần với baryt, dây, kẹp; pha nước ấm (không lạnh) theo hướng dẫn nhà sản xuất; đầu thụt mềm trẻ em (một số loại thiết kế không đưa quá trực tràng được); dán băng dính cố định ống để tránh rò.",
+        "Sơ sinh (0–1 tuổi): ống silicone mềm 10F và bơm tiêm 60 mL, bơm baryt bằng tay, chậm.",
+        "Đối quang kép: bộ thụt baryt đặc – hơi hoặc túi thụt có đầu 2 nòng (một nòng bơm hơi), dụng cụ bơm hơi; còn lại như đơn quang.",
+        "Mọi trường hợp: gel bôi trơn tan trong nước, băng dính không gây dị ứng, găng, khăn lau.",
+        "Tháo lồng bằng hơi: dụng cụ bơm hơi, đồng hồ đo áp lực, dây dùng một lần với khóa 3 chạc, đầu thụt mềm, băng dính không gây dị ứng, găng, khăn."
+      ]},
+      { tieuDe: "Tháo lồng ruột bằng hơi (air enema)", items: [
+        "Thực hiện dưới màn huỳnh quang để tháo lồng (một đoạn ruột lồng vào đoạn kế cận; hay gặp nhất ở đại tràng ngang).",
+        "Thường làm cấp cứu vì trẻ đau bụng dữ dội; là thủ thuật chuyên biệt, phải làm cẩn thận để tránh thủng ruột.",
+        "Thành công: trẻ hết đau nhanh, nhiều trường hợp tránh được phẫu thuật. Cũng có thể tháo lồng bằng baryt tùy bác sĩ."
+      ]},
+      { tieuDe: "Chuẩn bị phòng & trẻ", items: [
+        "Bàn nằm ngang, trải ga, cài chế độ chiếu; lắp sẵn túi baryt, dây, cây treo, kẹp, đầu thụt.",
+        "Giải thích rõ, đơn giản cho trẻ và cha mẹ — đặc biệt vì sao phải đặt ống vào hậu môn và baryt giúp thấy ruột trên màn hình. Trẻ nhỏ dễ sợ khi bị chạm vào mông, vùng sinh dục: trấn an, giải thích khám không đau, có thể buồn đi ngoài khi baryt vào ruột. Cha mẹ ở cạnh trẻ suốt quá trình."
+      ]},
+      { tieuDe: "Quy trình & phim chụp", items: [
+        "Ghi ảnh số trong khi chiếu (cỡ ảnh tùy tuổi và thiết bị).",
+        "Kết thúc chiếu: AP nằm ngửa hoặc PA nằm sấp bụng.",
+        "Đối quang kép: thêm nằm nghiêng phải và trái tia ngang.",
+        "Sau thải baryt: AP bụng nằm ngửa.",
+        "Trẻ em chụp ít phim hơn người lớn sau khi chiếu (đôi khi không chụp thêm).",
+        "Sau tháo lồng (hơi hoặc baryt): AP bụng nằm ngửa — chứng minh hơi/baryt đã qua van hồi manh tràng vào hồi tràng, tức đã tháo được lồng."
+      ]},
+      { tieuDe: "Sau thủ thuật", items: [
+        "Khuyến khích trẻ uống nhiều nước, nước hoa quả nếu chế độ ăn cho phép.",
+        "Gắn nhãn, gửi ảnh lên PACS; ghi số ảnh và thời gian chiếu vào phiếu chỉ định và RIS."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-be-dung-cu-ct.jpg", caption: "Dụng cụ thụt baryt (túi dùng một lần, dây, đầu thụt mềm trẻ em)" },
+      { src: "images/xq/xq-te-be-giai-thich-ct.jpg", caption: "Giải thích rõ cho trẻ và cha mẹ" },
+      { src: "images/xq/xq-te-be-long-phim.jpg", caption: "Tháo lồng bằng hơi — hơi trong đại tràng ngang (vị trí lồng hay gặp)" },
+      { src: "images/xq/xq-te-be-long-phim2.jpg", caption: "Hơi đẩy đoạn ruột lồng ra" },
+      { src: "images/xq/xq-te-be-sau-thao-phim.jpg", caption: "Sau tháo lồng — hơi vào hồi tràng" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+  },
+  {
+    id: "xq-te-vcug",
+    phanHe: "xquang", modality: "X-quang", nhom: "XQ trẻ em",
+    ten: "Chụp bàng quang – niệu đạo khi đi tiểu trẻ em (VCUG)",
+    tuKhoa: ["vcug", "voiding cystourethrogram", "chup bang quang nieu dao khi di tieu", "trao nguoc bang quang nieu quan", "vesicoureteral reflux", "nhiem khuan tiet nieu tre em", "bang quang tre em"],
+    thongSo: [
+      { ten: "SID", giaTri: "Tối thiểu 102 cm" },
+      { ten: "kV", giaTri: "70–80 kV (sơ sinh đến 18 tuổi)" },
+      { ten: "Lưới", giaTri: "Khi dày ≥ 10 cm" },
+      { ten: "Thuốc cản quang", giaTri: "I-ốt dùng cho chụp bàng quang, làm ấm nhẹ, treo cây truyền, chảy theo trọng lực" },
+      { ten: "Ống thông", giaTri: "Ống nuôi ăn 8F — KHÔNG dùng ống thông có bóng chèn cho trẻ em" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định lâm sàng", items: [
+        "Nhiễm khuẩn tiết niệu ở trẻ nhỏ (rất thường gặp): đánh giá trào ngược bàng quang – niệu quản — nguyên nhân hay gặp của nhiễm khuẩn tiết niệu.",
+        "VCUG có thể làm trước UIV hoặc siêu âm thận."
+      ]},
+      { tieuDe: "Che chắn tuyến sinh dục", items: [
+        "Bé trai: luôn che khi chụp phim bụng thường và UIV, TRỪ các phim lúc đi tiểu. Không che trong VCUG.",
+        "Bé gái: không che được (buồng trứng trẻ nhỏ ở cao, vị trí thay đổi), trừ khi chỉ chụp vùng thận; phim thận đầu tiên của UIV có thể che bụng dưới nếu không che vùng cần chẩn đoán."
+      ]},
+      { tieuDe: "Chuẩn bị", items: [
+        "VCUG không cần chuẩn bị đặc biệt; nếu làm tiếp UIV thì chuẩn bị như UIV (không ăn đặc 4 giờ trước để giảm nguy cơ sặc khi nôn; khuyến khích uống nhiều nước trong đến 1 giờ trước khám).",
+        "Giải thích trước cho trẻ; tùy tuổi, để cha mẹ quyết định thời điểm nói với trẻ. Phát hướng dẫn đơn giản bằng văn bản cho cha mẹ."
+      ]},
+      { tieuDe: "Dụng cụ & thuốc", items: [
+        "Thuốc cản quang i-ốt cho chụp bàng quang; cây truyền, dây, kẹp.",
+        "Khay vô khuẩn với bát nhỏ, gạc vô khuẩn, găng; lọ lấy nước tiểu.",
+        "Ống nuôi ăn 8F (không dùng ống có bóng chèn); gel bôi trơn có lidocaine; dung dịch sát khuẩn da, khăn.",
+        "Bơm tiêm 10 mL và đầu bơm (fistula tip) cho bé trai; bô hứng nước tiểu."
+      ]},
+      { tieuDe: "Chuẩn bị phòng", items: [
+        "Bàn nằm ngang, trải ga, cài chế độ chiếu.",
+        "Làm ấm nhẹ chai thuốc cản quang, treo cây truyền, lắp dây và kẹp; đổ dung dịch sát khuẩn đã làm ấm vào bát vô khuẩn; đậy khay cho đến khi trẻ lên bàn."
+      ]},
+      { tieuDe: "Chuẩn bị trẻ & cha mẹ", items: [
+        "Giải thích lại đơn giản, rõ ràng; cho trẻ xem máy, trấn an bộ tăng sáng không làm đau. Dùng từ trẻ hiểu (hỏi cha mẹ ở nhà gọi đi tiểu là gì).",
+        "VCUG ngại ngùng với trẻ như với người lớn — trẻ mới tập đi vệ sinh khó hiểu vì sao được tiểu khi nằm trên bàn. Bảo đảm riêng tư tối đa: chỉ nhân viên tham gia ở trong phòng; nếu được, người đặt ống thông cùng giới với trẻ."
+      ]},
+      { tieuDe: "Quy trình thực hiện", items: [
+        "Trẻ lớn: đi tiểu hết trước khi vào phòng. Trẻ nhỏ: dẫn lưu bàng quang khi đặt ống thông.",
+        "Sát khuẩn tầng sinh môn, đặt ống thông vào bàng quang, lấy mẫu nước tiểu.",
+        "Cho thuốc chảy để đuổi hết khí trong dây, nối ống thông với dây và chai thuốc, bơm đầy bàng quang chậm.",
+        "Chụp khi bàng quang đầy và khi đang đi tiểu — lúc dễ có trào ngược nhất. Thường chụp AP và chếch trong thì đi tiểu.",
+        "Chụp phim bàng quang và thận sau đi tiểu. Có trào ngược: có thể chụp bụng muộn để xem thận đã thải hết thuốc chưa.",
+        "Theo dõi trào ngược hoặc sau mổ: có thể làm VCUG bằng y học hạt nhân với liều thấp hơn thay cho chiếu huỳnh quang."
+      ]},
+      { tieuDe: "Sau thủ thuật", items: [
+        "Báo cha mẹ và trẻ: lần đi tiểu đầu sau thủ thuật có thể hơi buốt, nước tiểu hơi hồng; uống nhiều nước trong giúp giảm nhanh.",
+        "Xử lý ảnh, gửi PACS; ghi lượng và loại thuốc cản quang, số ảnh, thời gian chiếu. Gửi mẫu nước tiểu cấy."
+      ]}
+    ],
+    hinhAnh: [
+      { src: "images/xq/xq-te-vcug-giai-thich-ct.jpg", caption: "Trò chuyện với trẻ và cha mẹ" },
+      { src: "images/xq/xq-te-vcug-phim.jpg", caption: "VCUG AP và chếch — trào ngược hai thận (bé trai 16 ngày tuổi)" },
+      { src: "images/xq/xq-te-vcug-phim2.jpg", caption: "VCUG nhiều tư thế — trào ngược hai thận, rõ nhất thì đi tiểu" }
+    ],
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
   },
 
   /* ============================================================ */

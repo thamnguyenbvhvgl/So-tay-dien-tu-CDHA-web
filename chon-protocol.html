@@ -7,7 +7,7 @@
 <script src="assets/gate.js"></script>
 <script src="assets/log.js"></script>
 <title>Chọn Protocol Chụp – Sổ tay điện tử CĐHA</title>
-<link rel="stylesheet" href="assets/style.css?v=20261116">
+<link rel="stylesheet" href="assets/style.css?v=20261202">
 <style>
   /* ---- layout 3 cột cho màn hình chọn protocol ---- */
   .pb-wrap { max-width: 1480px; margin: 0 auto; padding: 0 14px 30px; }
@@ -302,6 +302,8 @@
     ];
     var EXTRAS = {
       "X-quang": [
+        { id:10, ten:"XQ chấn thương & tại giường", en:"Trauma & Mobile", icon:"🚑", color:"#b2403a" },
+        { id:11, ten:"XQ trẻ em", en:"Pediatric", icon:"🧸", color:"#e0661b" },
         { id:9, ten:"XQ đặc biệt (cản quang)", en:"Special / Contrast", icon:"💧", color:"#2b8a9e" },
         { id:8, ten:"Thông số & Kỹ thuật", en:"Technique & Physics", icon:"⚙️", color:"#5a6679" }
       ],
@@ -360,6 +362,8 @@
       if (n === "Cột sống" && rx(/ngực/, t) && !rx(/xương cùng|xương cụt|cùng – cụt|cùng cụt/, t)) return 3;
       if (n === "Lồng ngực - Bụng" && rx(/ổ bụng|bụng|tiết niệu|thận|niệu/, t)) return 4;
       if (n === "XQ đặc biệt") return 9;
+      if (n === "XQ chấn thương") return 10;
+      if (n === "XQ trẻ em") return 11;
       if (n === "Cột sống" && rx(/thắt lưng|L5|S1|cùng cụt|cùng – cụt|xương cùng|xương cụt/, t)) return 5;
       if (n === "Chi dưới" && rx(/chậu|háng|khớp mu/, t)) return 5;
       if (n === "Chi trên" || n === "Vai - Đòn") return 6;
@@ -511,7 +515,7 @@
           imgs.forEach(function (im) {
             var sl = (im.src || "").toLowerCase(), cl = (im.caption || "").toLowerCase();
             var isPhim = /-phim\d*\.(png|jpe?g|webp|gif)$/.test(sl) ||
-                         (/\bphim\b|film/.test(cl) && !/chiều thế|hướng tia/.test(cl));
+                         (!/-ct\d*\.(png|jpe?g|webp|gif)$/.test(sl) && /\bphim\b|film/.test(cl) && !/chiều thế|hướng tia/.test(cl));  // file "-ct" luôn là ảnh chiều thế
             (isPhim ? gPH : gCT).push(im);
           });
           // hai hàng riêng: Chiều thế / Phim đạt yêu cầu (mỗi hàng có nhãn); chỉ 1 nhóm thì một hàng không nhãn
@@ -527,7 +531,8 @@
       }
 
       // bảng thông số: nổi bật kV/mAs thành khối đọc số lớn
-      var kvEntry = ts.filter(function (e) { return /k\s*v|mas|kvp/i.test(e.ten); })[0];
+      // khối số lớn "Điều kiện phát tia" chỉ dùng khi giá trị ngắn (vd "40 kVp · 2,5 mAs"); giá trị dài (nhiều mức kV) hiện như dòng thường
+      var kvEntry = ts.filter(function (e) { return /k\s*v|mas|kvp/i.test(e.ten) && (e.giaTri || "").length <= 32; })[0];
       var paramsHtml = "";
       if (ts.length) {
         paramsHtml = '<div class="pd-params">';
