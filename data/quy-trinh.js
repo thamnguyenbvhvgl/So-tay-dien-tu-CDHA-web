@@ -6836,6 +6836,13 @@ window.SOTAY_QUYTRINH = [
         "Dị vật kim loại vùng đầu gây xảo ảnh nặng.",
         "Phụ nữ có thai."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Nhập tên, tuổi người bệnh vào máy; đặt người bệnh nằm ngửa, di chuyển bàn vào máy theo đèn định vị vùng thăm khám.",
+        "Bước 2 — Chụp định vị; đặt các lớp cắt ngang liên tục song song đường nối bờ ngoài hốc mắt – lỗ tai ngoài (OML), phủ từ nền sọ đến đỉnh sọ.",
+        "Bước 3 — Chụp không tiêm: cắt thường 2 trình (trên lều 7–8 mm, dưới lều 2–3 mm) HOẶC cắt xoắn ốc 5 mm toàn bộ sọ não, tái tạo 3 mm; tái tạo mỏng hơn nếu nghi tổn thương xương, tầng trước nền sọ hoặc khối vùng lều tiểu não.",
+        "Bước 4 — Phát tia, xử lý hình ảnh trên trạm làm việc; chuyển ảnh lên PACS hoặc in phim, bác sĩ đọc kết quả.",
+        "Nhánh dựng hình 3D (BYT 184) — Từ dữ liệu xoắn ốc, dựng MIP, MPR, VRT để bộc lộ bệnh lý; 3D có thể dựng theo hộp sọ, nhu mô não hoặc mạch máu (dựng mạch máu cần tiêm thuốc — làm theo quy trình CLVT mạch máu não)."
+      ]},
       { tieuDe: "Tư thế & định vị", items: [
         "Nằm ngửa, đầu hướng vào gantry trước (Head First), cố định đầu cân xứng hai bên.",
         "Chỉnh cổ gập nhẹ để đường OML (hốc mắt – lỗ tai) hoặc SML vuông góc mặt bàn.",
@@ -6868,7 +6875,7 @@ window.SOTAY_QUYTRINH = [
       { ten: "Phạm vi quét", giaTri: "Từ nền sọ (lỗ chẩm) đến hết vòm sọ (vertex)" },
       { ten: "Điện thế / Dòng", giaTri: "120 kVp · 135–350 mAs" },
       { ten: "Độ dày tái tạo", giaTri: "Nhu mô 3–5 mm · xương 1.25–2.5 mm" },
-      { ten: "Tiêm thuốc", giaTri: "I-ốt 300–400 mgI/mL · 80–100 mL (1–2 mL/kg) · 1.5–3.0 mL/s" },
+      { ten: "Tiêm thuốc", giaTri: "I-ốt 300–400 mgI/mL · 80–100 mL (1–1.5 mL/kg) · 1.5–3.0 mL/s" },
       { ten: "Thời gian trễ", giaTri: "Thì muộn ~ 5 phút (u/áp xe/viêm màng não); Bolus tracking khi CTA" }
     ],
     noiDung: [
@@ -6879,8 +6886,16 @@ window.SOTAY_QUYTRINH = [
         "Tụ máu dưới màng cứng đồng đậm độ.",
         "Đánh giá & theo dõi sau phẫu thuật/điều trị u não, dị dạng mạch."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Nhập tên, tuổi người bệnh vào máy; đặt đường truyền tĩnh mạch.",
+        "Bước 2 — Chụp định vị; đặt các lớp cắt ngang liên tục song song đường bờ ngoài hốc mắt – lỗ tai ngoài (OML), phủ từ nền sọ đến đỉnh sọ.",
+        "Bước 3 — Chụp trước tiêm: cắt thường 2 trình (trên lều 7–8 mm, dưới lều 2–3 mm) hoặc xoắn ốc 5 mm, tái tạo 3 mm (mỏng hơn nếu nghi tổn thương xương, tầng trước nền sọ, khối vùng lều tiểu não); xem ảnh trước tiêm để quyết định tiêm thuốc.",
+        "Bước 4 — Tiêm thuốc cản quang tĩnh mạch bằng tay hoặc bằng máy, liều thông thường 1–1,5 mL/kg cân nặng.",
+        "Bước 5 — Chụp sau tiêm cùng chương trình; phát tia, xử lý ảnh trên trạm làm việc, chuyển PACS hoặc in phim, bác sĩ đọc kết quả.",
+        "Bước 6 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Quy trình tiêm thuốc", items: [
-        "Thuốc cản quang I-ốt 300–400 mgI/mL; liều 80–100 mL (1–2 mL/kg); tốc độ 1.5–3.0 mL/s.",
+        "Thuốc cản quang I-ốt 300–400 mgI/mL; liều 80–100 mL (1–1.5 mL/kg, theo QĐ 622); tốc độ 1.5–3.0 mL/s; tiêm bằng tay hoặc bằng máy.",
         "Quét thì muộn ~ 5 phút sau tiêm để đánh giá ngấm thuốc u não, áp xe, viêm màng não.",
         "Dùng Bolus tracking khi khảo sát mạch máu não (CTA)."
       ]},
@@ -6900,7 +6915,7 @@ window.SOTAY_QUYTRINH = [
       { ten: "Điện thế / Dòng", giaTri: "120 kVp · 20–200 mAs (xoang liều thấp); 180–250 mAs (chấn thương)" },
       { ten: "Độ dày thu nhận", giaTri: "0.625–1.25 mm" },
       { ten: "Lát tái tạo", giaTri: "Axial < 3 mm · Coronal & Sagittal < 2 mm (0.5–1 mm để xem ngách xoang)" },
-      { ten: "Hướng cắt", giaTri: "Axial song song khẩu cái cứng; Coronal trực tiếp hoặc tái tạo (MSCT ≥ 16 dãy)" }
+      { ten: "Hướng cắt", giaTri: "Axial song song khẩu cái cứng; Coronal tái tạo từ dữ liệu cắt ngang (máy 64–128 dãy)" }
     ],
     noiDung: [
       { tieuDe: "Chỉ định", items: [
@@ -6908,6 +6923,16 @@ window.SOTAY_QUYTRINH = [
         "Viêm mũi xoang mạn tính hoặc tái phát; polyp mũi xoang.",
         "Đánh giá bản đồ giải phẫu trước phẫu thuật nội soi xoang (FESS).",
         "U lành/ác vùng mũi họng, hàm mặt."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Nguyên tắc — Máy 64–128 dãy của khoa: chỉ cắt ngang xoắn ốc, rồi tái tạo đứng ngang và các hướng khác.",
+        "Bước 1 — Người bệnh nằm ngửa, chụp định vị. Hướng cắt ngang: song song khẩu cái cứng, từ nền sọ tới xương móng; lớp ≤ 3 mm, bước nhảy bằng độ dày lớp, nên cắt xoắn ốc.",
+        "Bước 2 — Hướng cắt đứng ngang (nếu cắt trực tiếp): vuông góc mặt phẳng cắt ngang, từ chóp mũi tới gai sau cột sống cổ; lớp ≤ 3 mm, bước nhảy bằng độ dày lớp.",
+        "Bước 3 — Chuyển ảnh lên PACS hoặc in phim, bác sĩ đọc kết quả.",
+        "Nhánh dựng hình 3D (BYT 192) — Cắt ngang xoắn ốc song song khẩu cái cứng, từ bờ dưới xương hàm dưới tới bờ trên ổ mắt, lớp ≤ 3 mm; tái tạo nhiều ảnh liên tục rồi dựng 3D.",
+        "Nhánh phần mềm nha khoa (BYT 187) — Không tiêm; lát 1 mm, khoảng cách 1 mm, ~50 mAs (hàm trên) / ~150 mAs (hàm dưới). Hàm trên: song song vòm miệng cứng, từ răng hàm trên đến khoảng giữa xoang hàm trên hai bên. Hàm dưới: song song bờ nền xương hàm dưới (vuông góc trục răng), từ bờ nền xương hàm dưới đến hết thân răng.",
+        "Nhánh nha khoa — tái tạo: vẽ đường cong qua giữa cung răng trên hoặc dưới; lát tái tạo dày 1 mm cách 1 mm; cửa sổ WL 750 HU / WW 3500 HU; phần mềm tự tạo lát panoscan (song song) và cross-cut (vuông góc); có thể dựng 3D mô mềm, xương hoặc răng tùy mục đích.",
+        "Nhánh hốc mắt không tiêm (BYT 190) — Nằm ngửa, định vị. Cắt ngang song song khẩu cái cứng, từ bờ dưới tới bờ trên hốc mắt, lớp ≤ 3 mm, xoắn ốc nếu được. Cắt đứng ngang (nếu trực tiếp): nằm ngửa hoặc sấp, đầu ngửa tối đa, vuông góc mặt phẳng cắt ngang, từ chóp trước nhãn cầu tới bờ sau hốc mắt, lớp ≤ 3 mm; chọn ảnh bộc lộ bệnh lý, chuyển PACS."
       ]},
       { tieuDe: "Tư thế & hướng cắt", items: [
         "Axial: nằm ngửa, mặt phẳng giữa trùng trục bàn, lớp cắt song song khẩu cái cứng. Khảo sát xoang: từ chân răng hàm trên đến hết bờ trên xoang trán; hàm mặt: từ xương móng đến hết xoang trán.",
@@ -6942,6 +6967,15 @@ window.SOTAY_QUYTRINH = [
         "Nghi u, áp xe mô mềm vùng hàm mặt – xoang.",
         "Tổn thương nghi xâm lấn (u ngách mũi họng, u khối xương mặt)."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Nguyên tắc — Máy 64–128 dãy của khoa: chỉ cắt ngang xoắn ốc, rồi tái tạo đứng ngang và các hướng khác.",
+        "Bước 1 — Nằm ngửa, chụp định vị. Cắt ngang trước tiêm: song song khẩu cái cứng, từ nền sọ tới xương móng; lớp ≤ 3 mm, bước nhảy bằng độ dày lớp, nên xoắn ốc.",
+        "Bước 2 — Cắt đứng ngang (nếu trực tiếp): vuông góc mặt phẳng cắt ngang, từ chóp mũi tới gai sau cột sống cổ; lớp ≤ 3 mm.",
+        "Bước 3 — Tiêm thuốc cản quang có i-ốt, chụp cắt ngang sau tiêm cùng chương trình như trước tiêm.",
+        "Bước 4 — Chuyển ảnh lên PACS hoặc in phim, bác sĩ đọc kết quả.",
+        "Bước 5 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang.",
+        "Nhánh hốc mắt có tiêm (BYT 191) — Cắt ngang song song khẩu cái cứng từ bờ dưới tới bờ trên hốc mắt, lớp ≤ 3 mm; đứng ngang (đầu ngửa tối đa, nằm ngửa hoặc sấp) từ chóp trước nhãn cầu tới bờ sau hốc mắt, lớp ≤ 3 mm. Khảo sát u hoặc tổn thương mạch: tiêm tĩnh mạch 1–1,5 mL/kg, tốc độ 2–3 mL/giây, rồi chụp lại sau tiêm."
+      ]},
       { tieuDe: "Quy trình tiêm & cửa sổ", items: [
         "Tiêm 100 mL, tốc độ 2.0 mL/s, thì sau tiêm 50–70 giây.",
         "Cửa sổ mô mềm (WL 40–50 / WW 350–400) đánh giá ngấm thuốc; kết hợp cửa sổ xương (WL 300–400 / WW 1600–4000)."
@@ -6974,6 +7008,12 @@ window.SOTAY_QUYTRINH = [
         "Trước/sau phẫu thuật cấy ghép ốc tai điện tử.",
         "U dây thần kinh VIII (Acoustic Neuroma), u cuộn mạch (Glomus tumor)."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Người bệnh nằm ngửa. Máy 64–128 dãy: chỉ cắt ngang xoắn ốc, rồi tái tạo đứng ngang và các hướng khác.",
+        "Bước 2 — Cắt ngang: chụp định vị; mặt phẳng song song khẩu cái cứng, từ mỏm trâm tới bờ trên xương thái dương; lớp ≤ 1 mm, bước nhảy bằng độ dày lớp, nên cắt xoắn ốc.",
+        "Bước 3 — Cắt đứng ngang (nếu trực tiếp): nằm ngửa hoặc nằm sấp, đầu ngửa tối đa; chụp định vị; mặt phẳng vuông góc mặt phẳng cắt ngang, từ bờ trước tới bờ sau xương đá; lớp ≤ 1 mm, bước nhảy bằng độ dày lớp.",
+        "Bước 4 — Phát tia, xử lý ảnh trên trạm làm việc; chuyển ảnh lên PACS hoặc in phim, bác sĩ đọc kết quả."
+      ]},
       { tieuDe: "Tư thế & phạm vi quét", items: [
         "Nằm ngửa cân xứng, đầu cố định chắc trong giá đỡ.",
         "Axial: mặt phẳng song song OML / nhân trung, từ dưới mỏm chũm đến hết đỉnh / trần hòm tai (Tegmen tympani).",
@@ -6996,10 +7036,10 @@ window.SOTAY_QUYTRINH = [
     tuKhoa: ["ct mach mau nao", "cta nao", "ctv", "tinh mach nao", "phinh dong mach", "avm", "boc tach dong mach", "da giac willis", "cow", "bolus tracking", "huyet khoi xoang tinh mach"],
     thongSo: [
       { ten: "Đường truyền", giaTri: "Kim 18–20G tĩnh mạch khuỷu (chịu áp lực 300 PSI)" },
-      { ten: "Thuốc cản quang", giaTri: "I-ốt 350–370 mgI/mL · 60–80 mL · 4.0–5.0 mL/s + đuổi NaCl 30–40 mL" },
+      { ten: "Thuốc cản quang", giaTri: "I-ốt 350–370 mgI/mL · 1.0–1.5 mL/kg (thường 80–100 mL) · 4.0–5.0 mL/s + đuổi NaCl 30–50 mL" },
       { ten: "Định thì", giaTri: "Bolus tracking — ROI ĐM cảnh chung (C4) hoặc ĐM chủ lên, ngưỡng 100–120 HU" },
       { ten: "Điện thế / Dòng", giaTri: "120 kVp · Auto mA (150–800 mA)" },
-      { ten: "Độ dày", giaTri: "Thu nhận 0.625 mm (64 dãy) / 1.25 mm (16 dãy); tái tạo 0.625–1.25 mm" }
+      { ten: "Độ dày", giaTri: "Thu nhận 0.625 mm; tái tạo 0.625–1.25 mm" }
     ],
     noiDung: [
       { tieuDe: "Chỉ định — động mạch (CTA)", items: [
@@ -7014,15 +7054,25 @@ window.SOTAY_QUYTRINH = [
       ]},
       { tieuDe: "Chuẩn bị & đường truyền", items: [
         "Kim 18–20G tĩnh mạch khuỷu / nền tay phải (chịu 300 PSI).",
-        "Thuốc I-ốt nồng độ cao 350–370 mgI/mL, 60–80 mL, 4.0–5.0 mL/s; đuổi ngay 30–40 mL NaCl cùng tốc độ.",
+        "Thuốc I-ốt nồng độ cao 350–370 mgI/mL, 1.0–1.5 mL/kg (thường 80–100 mL), 4.0–5.0 mL/s; đuổi ngay 30–50 mL NaCl cùng tốc độ.",
         "Bolus tracking: ROI tại ĐM cảnh chung (ngang C4) hoặc ĐM chủ lên, ngưỡng kích hoạt 100–120 HU."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Đặt người bệnh, đặt tĩnh mạch kim 18G, nối bơm tiêm điện 2 nòng (1 nòng thuốc, 1 nòng nước muối sinh lý); thiết lập thông số chụp.",
+        "Bước 2 — Chụp định vị; phạm vi: ĐM cảnh – não (BYT 181) từ quai ĐMC đến đỉnh sọ; mạch máu não (BYT 183) từ C4 đến đỉnh sọ.",
+        "Bước 3 — Chụp không tiêm thuốc (ảnh nền để trừ nền/trừ xương).",
+        "Bước 4 — Định thì: test bolus 10 mL tại ĐM cảnh chung ngang C4 (hoặc ước lượng theo thời gian tuần hoàn) HOẶC bolus tracking: ROI quai ĐMC hoặc ĐM cảnh gốc, bắt đầu chụp khi đạt 100–150 HU.",
+        "Bước 5 — Bơm thuốc và chụp thì động mạch: liều 1,0–1,5 mL/kg (thường 80–100 mL), tốc độ 4,0–5,0 mL/giây, đuổi ngay 30–50 mL nước muối sinh lý; ghi hình toàn bộ vùng khảo sát trong 5–7 giây.",
+        "Bước 6 — Dựng hình MIP, MPR, VRT bộc lộ hệ động mạch cảnh – đốt sống và động mạch não.",
+        "Bước 7 — Chuyển ảnh lên PACS hoặc in phim, bác sĩ đọc kết quả.",
+        "Bước 8 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
       ]},
       { tieuDe: "Protocol quét", bang: {
         cols: ["Thông số", "CTA Đa giác Willis (CoW)", "CTA ĐM cảnh & não"],
         rows: [
           ["Phạm vi quét", "Trên xoang trán → dưới nền sọ 1 cm", "Bờ dưới quai ĐMC → đỉnh đầu (vertex)"],
           ["Chế độ quét", "Helical (xoắn ốc)", "Helical (xoắn ốc)"],
-          ["Collimation", "0.625 mm (64 dãy) / 1.25 mm (16 dãy)", "0.625 mm / 1.25 mm"],
+          ["Collimation", "0.625 mm", "0.625 mm"],
           ["Lát tái tạo", "0.625 mm / bước 0.625 mm", "1.25 mm / bước 0.625 mm"],
           ["kVp / mA", "120 kVp · 250–500 mA (Auto)", "120 kVp · Auto mA 150–800"],
           ["DFOV", "25 cm (chi tiết ~18 cm)", "25 cm (chi tiết ~20 cm)"]
@@ -7046,11 +7096,11 @@ window.SOTAY_QUYTRINH = [
     ten: "Chụp CLVT mạch máu chi dưới (CTA mạch máu chi dưới)",
     tuKhoa: ["cta chi duoi", "run-off", "mach mau chi duoi", "tac dong mach", "xo vua", "dau cach hoi", "test bolus", "dm khoeo", "da pha"],
     thongSo: [
-      { ten: "Phạm vi quét", giaTri: "Từ rốn thận (ngang ĐM chậu chung) đến đầu ngón chân (> 1 m); Pitch cao > 1.0" },
+      { ten: "Phạm vi quét", giaTri: "Từ đoạn cuối ĐM chủ bụng – chạc ba chủ chậu (ngang L4) đến đầu ngón chân (> 1 m); Pitch cao > 1.0" },
       { ten: "Thuốc cản quang", giaTri: "I-ốt 350–370 mgI/mL · 100–120 mL · 4.0 mL/s + đuổi NaCl 40 mL" },
-      { ten: "Định thì", giaTri: "Test Bolus (ROI ĐM khoeo) — khuyên dùng; hoặc Bolus tracking (ROI ĐMC bụng rốn thận, ngưỡng 100–150 HU)" },
+      { ten: "Định thì", giaTri: "Test Bolus (ROI ĐM khoeo) — khuyên dùng; hoặc Bolus tracking (ROI đoạn cuối ĐM chủ bụng, trên chạc ba chủ chậu; ngưỡng 100–150 HU)" },
       { ten: "Điện thế / Dòng", giaTri: "120 kVp · 200–400 mA" },
-      { ten: "Độ dày", giaTri: "Thu nhận 0.625 mm (64 dãy) / 1.25 mm (16 dãy); tái tạo 0.625–1.25 mm" }
+      { ten: "Độ dày", giaTri: "Thu nhận 0.625 mm; tái tạo 0.625–1.25 mm" }
     ],
     noiDung: [
       { tieuDe: "Chỉ định", items: [
@@ -7059,19 +7109,27 @@ window.SOTAY_QUYTRINH = [
         "Chấn thương gãy xương phức tạp gây đứt / dập rách mạch máu.",
         "Khảo sát bản đồ mạch máu chuẩn bị phẫu thuật ghép vạt da."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Nhịn ăn, uống 4 giờ (có thể uống không quá 50 ml nước); bảng kiểm an toàn điện quang; nằm ngửa, chân hướng về khung máy, tay đưa lên phía đầu, 2 chân duỗi thẳng tự nhiên, buộc hai ngón chân cái để cố định.",
+        "Bước 1 — Thiết lập: nhập đầy đủ thông tin người bệnh; đặt kim luồn tĩnh mạch chi trên (một số trường hợp đặt TM cảnh, TM dưới đòn); cắt xoắn ốc lát 0,5 hoặc 0,625 mm tùy máy; 120 kV, 150–250 mAs, pitch 0,6–1,375; vòng quay bóng 0,33–0,5 giây; FOV càng nhỏ càng tốt.",
+        "Bước 2 — Chụp định vị hai mặt phẳng đứng dọc và đứng ngang; cắt 5 mm trước tiêm xác định đoạn cuối ĐM chủ bụng để đặt điểm đo tỷ trọng (Bolus timing); cắt sau tiêm từ ngã ba chủ–chậu đến hết ngón chân.",
+        "Bước 3 — Tái tạo ảnh theo mặt phẳng đứng dọc và đứng ngang, dày 1,5–3 mm; dựng MPR, MIP, VRT hệ động mạch chi dưới theo các hướng, ưu tiên bộc lộ vị trí tổn thương.",
+        "Bước 4 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 5 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Kỹ thuật định thì (quan trọng)", items: [
         "Test Bolus (khuyên dùng nhất): tiêm nháp 15–20 mL, ROI tại ĐM khoeo (Popliteal) để tính chính xác thời điểm thuốc đạt đỉnh — tránh máy quét vượt mặt dòng thuốc, nhất là bệnh nhân hẹp tắc mạn / tiểu đường dòng chậm.",
-        "Bolus tracking: ROI ĐMC bụng ngang rốn thận, ngưỡng 100–150 HU, cài scan delay kéo dài cho thuốc kịp xuống ngón chân.",
+        "Bolus tracking: ROI đoạn cuối ĐM chủ bụng (trên chạc ba chủ chậu), ngưỡng 100–150 HU, cài scan delay kéo dài cho thuốc kịp xuống ngón chân.",
         "Quét đa pha: trường hợp hẹp tắc nặng dòng đến muộn — quét lặp 2–3 lần vùng cẳng – bàn chân (cách nhau 10–15 giây) để đánh giá tuần hoàn bàng hệ."
       ]},
       { tieuDe: "Protocol kỹ thuật", bang: {
-        cols: ["Thông số", "MSCT 16 dãy", "MSCT 64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Phạm vi quét", "Rốn thận → ngón chân", "Rốn thận → ngón chân"],
-          ["Collimation", "1.25 mm × 16", "0.625 mm × 64"],
-          ["Lát tái tạo", "1.25 mm / 0.8 mm", "0.625 mm / 0.625 mm"],
-          ["kVp / mA", "120 kVp · 200–300 mA", "120 kVp · 250–400 mA"],
-          ["Thể tích / tốc độ", "100–120 mL (4.0 mL/s)", "100–120 mL (4.0 mL/s)"]
+          ["Phạm vi quét", "Chạc ba chủ chậu → ngón chân"],
+          ["Collimation", "0.625 mm × 64"],
+          ["Lát tái tạo", "0.625 mm / 0.625 mm"],
+          ["kVp / mA", "120 kVp · 250–400 mA"],
+          ["Thể tích / tốc độ", "100–120 mL (4.0 mL/s)"]
         ]
       }},
       { tieuDe: "Dựng hình hậu kỳ", items: [
@@ -7101,6 +7159,14 @@ window.SOTAY_QUYTRINH = [
         "Dị dạng động – tĩnh mạch (AVM); chấn thương đứt rách mạch.",
         "Lập bản đồ mạch trước phẫu thuật tạo cầu nối động – tĩnh mạch (AVF) lọc máu chu kỳ."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Nhịn ăn, uống 4 giờ (có thể uống không quá 50 ml nước); bảng kiểm an toàn điện quang; nằm ngửa giơ tay lên cao (hạn chế vùng nhiễm xạ); khi cần đánh giá đúng tư thế giải phẫu thì để xuôi tay theo thân, trường cắt từ ĐM dưới đòn đến hết ngón tay.",
+        "Bước 1 — Thiết lập: nhập đầy đủ thông tin người bệnh; đặt kim luồn tĩnh mạch chi trên bên đối diện (một số trường hợp đặt TM cảnh, TM dưới đòn, TM chi dưới); cắt xoắn ốc lát 0,5 hoặc 0,625 mm tùy máy; 120 kV, 150–250 mAs, pitch 0,6–1,375; vòng quay bóng 0,33–0,5 giây; FOV nhỏ phù hợp vùng thăm khám.",
+        "Bước 2 — Chụp định vị hai mặt phẳng đứng dọc và đứng ngang; cắt 5 mm trước tiêm xác định ĐM chủ ngực để đặt điểm đo tỷ trọng (Bolus timing); cắt sau tiêm từ quai ĐM chủ đến hết ngón tay.",
+        "Bước 3 — Tái tạo ảnh theo mặt phẳng đứng dọc và đứng ngang, dày 1,5–3 mm; dựng MPR, MIP, VRT hệ động mạch chi trên theo các hướng, ưu tiên bộc lộ vị trí tổn thương.",
+        "Bước 4 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 5 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Quy tắc đặt đường truyền (rất quan trọng)", items: [
         "BẮT BUỘC tiêm thuốc ở tay ĐỐI DIỆN với chi cần khảo sát.",
         "Nếu tiêm cùng bên tổn thương: thuốc đậm độ cao trong tĩnh mạch nông gây xảo ảnh cứng hóa chùm tia (Beam Hardening) đè lấp ĐM dưới đòn và ĐM nách → sai lệch chẩn đoán."
@@ -7125,10 +7191,11 @@ window.SOTAY_QUYTRINH = [
     ten: "Chụp CLVT cột sống cổ không tiêm thuốc",
     tuKhoa: ["ct cot song co", "clvt cot song co", "c-spine", "jefferson", "hangman", "mom nha", "odontoid", "khoa dien khop", "chan thuong cot song co"],
     thongSo: [
-      { ten: "Chế độ quét", giaTri: "Helical xoắn ốc liên tục (KHÔNG nghiêng gantry)" },
+      { ten: "Chế độ quét", giaTri: "Helical xoắn ốc liên tục (ưu tiên, không nghiêng gantry)" },
       { ten: "Phạm vi quét", giaTri: "Nền sọ / clivus (khớp đội–chẩm, C1–C2) → hết đốt D1 (bản lề cổ–ngực)" },
       { ten: "Điện thế / Dòng", giaTri: "140 kVp · Auto mA 125–325" },
       { ten: "DFOV", giaTri: "13–16 cm (tập trung riêng cột sống cổ)" },
+      { ten: "Tái tạo mỏng (QĐ 622)", giaTri: "Cắt 5 mm, tái tạo 1–1,5 mm để dựng ảnh" },
       { ten: "Tái tạo", giaTri: "Nhu mô 2.5 mm/bước 1.25 (Standard) · Xương & MPR 2.0–2.5 mm/bước 1.25 (Bone)" },
       { ten: "Tư thế", giaTri: "Nằm ngửa, kéo hạ thấp 2 vai tối đa (Shoulder Pull-Down)" }
     ],
@@ -7139,6 +7206,14 @@ window.SOTAY_QUYTRINH = [
         "U nguyên phát / di căn cột sống; viêm thân sống – đĩa đệm, lao, áp xe ngoài màng cứng.",
         "Định vị bắt vít cuống sống, đo ống sống trước mổ, kiểm tra độ vững dụng cụ hậu phẫu."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang; nằm ngửa, vai hạ thấp tối đa, hai tay xuôi dọc thân.",
+        "Bước 1 — Chụp định khu toàn bộ cột sống cổ.",
+        "Bước 2 — Lấy hình định vị hướng nghiêng (sagittal) từ khớp thái dương hàm tới bờ dưới D1.",
+        "Bước 3 — Đặt chương trình chụp theo yêu cầu lâm sàng: cắt theo hướng các đĩa đệm (đánh giá thoát vị đĩa đệm) hoặc chụp toàn bộ cột sống cổ rồi xử lý ảnh sau chụp; cắt 5 mm, tái tạo 1–1,5 mm.",
+        "Bước 4 — Chọn ảnh trên cửa sổ xương và cửa sổ đĩa đệm.",
+        "Bước 5 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả."
+      ]},
       { tieuDe: "Tư thế & hạ thấp bóng vai", items: [
         "Nằm ngửa, đầu trong giá đỡ thẳng trục dọc đường giữa.",
         "Kéo 2 vai xuôi xuống tối đa (dặn bệnh nhân hạ vai / dùng đai hỗ trợ) để tách xương vai khỏi tầng C7–T1, triệt xảo ảnh cứng hóa chùm tia vùng chuyển tiếp cổ – ngực.",
@@ -7146,16 +7221,16 @@ window.SOTAY_QUYTRINH = [
       ]},
       { tieuDe: "Nguyên tắc quét", items: [
         "Quét xoắn ốc liên tục không tạo khoảng trống (gaps), lát mỏng thể tích để dựng MPR.",
-        "KHÔNG nghiêng gantry theo từng khe đĩa đệm (phương pháp cũ dễ bỏ sót mảnh đĩa di trú hoặc khuyết eo)."
+        "Ưu tiên quét toàn bộ cột sống cổ rồi dựng MPR; cắt nghiêng gantry theo từng khe đĩa đệm (QĐ 622 vẫn cho phép khi đánh giá thoát vị) dễ bỏ sót mảnh đĩa di trú hoặc khuyết eo."
       ]},
       { tieuDe: "Thông số protocol", bang: {
-        cols: ["Thông số", "16 dãy (16-MDCT)", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Thu nhận (Acquisition)", "0.625 mm × 16 = 10 mm", "0.625 mm × 32–64 = 20–40 mm"],
-          ["Vòng quay / Pitch", "0.8 s / Pitch 0.562", "0.8 s / Pitch 0.531"],
-          ["kVp / mA", "140 kVp · Auto mA 125–325", "140 kVp · Auto mA 125–325"],
-          ["DFOV", "13–16 cm", "13–16 cm"],
-          ["Tái tạo xương & MPR", "2.0–2.5 mm/bước 1.25 (Bone)", "2.0–2.5 mm/bước 1.25 (Bone)"]
+          ["Thu nhận (Acquisition)", "0.625 mm × 32–64 = 20–40 mm"],
+          ["Vòng quay / Pitch", "0.8 s / Pitch 0.531"],
+          ["kVp / mA", "140 kVp · Auto mA 125–325"],
+          ["DFOV", "13–16 cm"],
+          ["Tái tạo xương & MPR", "2.0–2.5 mm/bước 1.25 (Bone)"]
         ]
       }},
       { tieuDe: "Cài đặt cửa sổ", bang: {
@@ -7189,6 +7264,16 @@ window.SOTAY_QUYTRINH = [
         "Viêm thân đốt sống – đĩa đệm nhiễm khuẩn, áp xe ngoài màng cứng (ngấm thuốc dạng viền).",
         "Hậu phẫu: phân biệt xơ sẹo sau mổ (ngấm thuốc đồng nhất sớm) với thoát vị đĩa đệm tái phát (không ngấm bên trong)."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Nhịn ăn, uống 4 giờ (có thể uống không quá 50 ml nước); kiểm tra đúng người bệnh, đúng chỉ định; bảng kiểm an toàn điện quang; nằm ngửa, vai hạ thấp tối đa, hai tay xuôi dọc thân; đặt kim tĩnh mạch.",
+        "Bước 1 — Chụp định khu toàn bộ cột sống cổ.",
+        "Bước 2 — Lấy hình định vị hướng nghiêng (sagittal) từ khớp thái dương hàm tới bờ dưới D1.",
+        "Bước 3 — Đặt chương trình chụp theo yêu cầu lâm sàng (cắt theo hướng đĩa đệm hoặc toàn bộ cột sống cổ); cắt 5 mm, tái tạo 1–1,5 mm.",
+        "Bước 4 — Cắt lại cùng chương trình sau tiêm thuốc cản quang tĩnh mạch.",
+        "Bước 5 — Chọn ảnh trên cửa sổ xương và cửa sổ đĩa đệm (trước và sau tiêm).",
+        "Bước 6 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Lưu ý", items: [
         "Phần lớn chấn thương / thoái hóa cổ đơn thuần KHÔNG cần tiêm thuốc.",
         "Tổn thương mạch máu tủy (rò màng cứng, AVM) → xem mục 'Chụp CLVT mạch máu tủy sống (Spinal CTA)'."
@@ -7203,9 +7288,10 @@ window.SOTAY_QUYTRINH = [
     tuKhoa: ["ct cot song nguc", "t-spine", "chance", "gay lun", "di can cot song nguc", "loang xuong"],
     thongSo: [
       { ten: "Chế độ quét", giaTri: "Helical xoắn ốc liên tục toàn ngực" },
-      { ten: "Phạm vi quét", giaTri: "Bờ trên D1 → bờ dưới D12 (trọn 12 đốt ngực + khớp sườn–sống 2 bên)" },
+      { ten: "Phạm vi quét", giaTri: "Bờ trên C7 → bờ dưới L1 (trọn 12 đốt ngực + 2 bản lề cổ–ngực, ngực–thắt lưng; khớp sườn–sống 2 bên)" },
       { ten: "Điện thế / Dòng", giaTri: "140 kVp · Auto mA 100–350" },
       { ten: "DFOV", giaTri: "14–18 cm (riêng trục cột sống)" },
+      { ten: "Tái tạo mỏng (QĐ 622)", giaTri: "Cắt 5 mm, tái tạo 1–1,5 mm để dựng ảnh" },
       { ten: "Tái tạo", giaTri: "Nhu mô 2.5 mm/bước 1.25 (Standard) · Xương & MPR 2.0–2.5 mm/bước 1.25 (Bone)" },
       { ten: "Tư thế", giaTri: "Nằm ngửa, 2 tay giơ cao qua đầu; nín thở nông sau hít vào nhẹ" }
     ],
@@ -7215,19 +7301,26 @@ window.SOTAY_QUYTRINH = [
         "U di căn (ưa thích ở cột sống ngực — từ ung thư vú, phổi, tiền liệt tuyến).",
         "Viêm thân sống – đĩa đệm, lao; đánh giá hậu phẫu."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang.",
+        "Bước 1 — Chụp định khu toàn bộ cột sống ngực ở hai bình diện, từ bờ trên C7 tới bờ dưới L1.",
+        "Bước 2 — Đặt chương trình chụp theo yêu cầu lâm sàng: cắt theo hướng các đĩa đệm (đánh giá thoát vị) hoặc chụp toàn bộ cột sống ngực rồi xử lý ảnh sau chụp; cắt 5 mm, tái tạo 1–1,5 mm.",
+        "Bước 3 — Chọn ảnh trên cửa sổ xương và cửa sổ đĩa đệm.",
+        "Bước 4 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả."
+      ]},
       { tieuDe: "Tư thế & phạm vi", items: [
         "2 tay giơ cao qua đầu đưa khối cơ – xương cánh tay ra khỏi lồng ngực, giảm xảo ảnh vệt ngang.",
         "Hướng dẫn nín thở nông để tránh rung động lồng ngực / vòm hoành ở đoạn ngực thấp.",
-        "Phạm vi bờ trên D1 → bờ dưới D12; scout AP + Lateral."
+        "Phạm vi bờ trên C7 → bờ dưới L1; scout AP + Lateral."
       ]},
       { tieuDe: "Thông số protocol", bang: {
-        cols: ["Thông số", "16 dãy", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Thu nhận", "0.625 mm × 16 = 10 mm", "0.625 mm × 32–64 = 20–40 mm"],
-          ["Vòng quay / Pitch", "0.8 s / Pitch 0.562", "0.8 s / Pitch 0.531"],
-          ["kVp / mA", "140 kVp · Auto mA 100–350", "140 kVp · Auto mA 100–350"],
-          ["DFOV", "14–18 cm", "14–18 cm"],
-          ["Tái tạo xương & MPR", "2.0–2.5 mm/bước 1.25 (Bone)", "2.0–2.5 mm/bước 1.25 (Bone)"]
+          ["Thu nhận", "0.625 mm × 32–64 = 20–40 mm"],
+          ["Vòng quay / Pitch", "0.8 s / Pitch 0.531"],
+          ["kVp / mA", "140 kVp · Auto mA 100–350"],
+          ["DFOV", "14–18 cm"],
+          ["Tái tạo xương & MPR", "2.0–2.5 mm/bước 1.25 (Bone)"]
         ]
       }},
       { tieuDe: "Cài đặt cửa sổ", bang: {
@@ -7260,6 +7353,16 @@ window.SOTAY_QUYTRINH = [
         "Viêm thân đốt sống – đĩa đệm, áp xe ngoài màng cứng / cạnh sống.",
         "Theo dõi sau điều trị u, sau phẫu thuật."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Nhịn ăn, uống 4 giờ (có thể uống không quá 50 ml nước); kiểm tra đúng người bệnh, đúng chỉ định; bảng kiểm an toàn điện quang; đặt kim tĩnh mạch.",
+        "Bước 1 — Chụp định khu toàn bộ cột sống ngực ở hai bình diện.",
+        "Bước 2 — Lấy hình định vị hướng nghiêng (sagittal) từ bờ trên C7 tới bờ dưới L1.",
+        "Bước 3 — Đặt chương trình chụp theo yêu cầu lâm sàng (cắt theo hướng đĩa đệm hoặc toàn bộ cột sống ngực); cắt 5 mm, tái tạo 1–1,5 mm.",
+        "Bước 4 — Cắt lại cùng chương trình sau tiêm thuốc cản quang tĩnh mạch.",
+        "Bước 5 — Chọn ảnh trên cửa sổ xương và cửa sổ đĩa đệm (trước và sau tiêm).",
+        "Bước 6 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Lưu ý", items: [
         "Chấn thương / thoái hóa ngực đơn thuần không cần tiêm.",
         "Tổn thương mạch máu tủy → xem mục 'Chụp CLVT mạch máu tủy sống (Spinal CTA)'."
@@ -7274,9 +7377,10 @@ window.SOTAY_QUYTRINH = [
     tuKhoa: ["ct cot song that lung", "l-spine", "khuyet eo", "pars defect", "scottie dog", "thoat vi dia dem", "hep ong song", "dot chuyen tiep", "truot dot song"],
     thongSo: [
       { ten: "Chế độ quét", giaTri: "Helical xoắn ốc liên tục (không khoảng trống)" },
-      { ten: "Phạm vi quét", giaTri: "Bờ trên L1 → bờ trên S1 / qua khớp cùng chậu" },
+      { ten: "Phạm vi quét", giaTri: "Bờ trên D12 → hết S1 (bờ dưới S1) / qua khớp cùng chậu" },
       { ten: "Điện thế / Dòng", giaTri: "140 kVp · Auto mA 150–380" },
       { ten: "DFOV", giaTri: "14–16 cm (tập trung trục cột sống)" },
+      { ten: "Tái tạo mỏng (QĐ 622)", giaTri: "Cắt 5 mm, tái tạo 1–1,5 mm để dựng ảnh" },
       { ten: "Tái tạo", giaTri: "Nhu mô 2.5 mm/bước 1.25 (Standard) · Xương & MPR 2.0–2.5 mm/bước 1.25 (Bone)" },
       { ten: "Tư thế", giaTri: "Nằm ngửa, 2 tay giơ cao qua đầu; kê đệm tam giác dưới khoeo (knee flexion) làm phẳng ưỡn thắt lưng" }
     ],
@@ -7286,19 +7390,26 @@ window.SOTAY_QUYTRINH = [
         "Hẹp ống sống trung tâm, hẹp lỗ ghép, đau thần kinh tọa kháng trị; thoát vị đĩa đệm (khi chống chỉ định MRI).",
         "U nguyên phát / di căn; viêm thân sống – đĩa đệm, áp xe cơ thắt lưng chậu; định vị bắt vít, hậu phẫu."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang.",
+        "Bước 1 — Chụp định khu toàn bộ cột sống thắt lưng; lấy hình định vị hướng đứng dọc (sagittal) từ bờ trên D12 tới hết S1.",
+        "Bước 2 — Đặt chương trình chụp theo yêu cầu lâm sàng: cắt theo hướng các đĩa đệm (đánh giá thoát vị) hoặc chụp toàn bộ cột sống thắt lưng rồi xử lý ảnh sau chụp; cắt 5 mm, tái tạo 1–1,5 mm.",
+        "Bước 3 — Chọn ảnh trên cửa sổ xương và cửa sổ đĩa đệm.",
+        "Bước 4 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả."
+      ]},
       { tieuDe: "Tư thế & đếm đốt chuyển tiếp", items: [
         "Nằm ngửa, 2 tay giơ cao; đệm tam giác dưới khoeo giúp gập nhẹ gối – háng, làm phẳng ưỡn thắt lưng, mở rộng lỗ liên hợp, giữ bất động.",
         "Scout AP CỰC KỲ quan trọng để đếm chính xác số đốt, nhận diện đốt chuyển tiếp (cùng hóa L5 / thắt lưng hóa S1, xương sườn cụt 13) — ngăn mổ nhầm tầng.",
-        "Phạm vi bờ trên L1 → bờ trên S1 / qua khớp cùng chậu."
+        "Phạm vi bờ trên D12 → hết S1 (bờ dưới S1) / qua khớp cùng chậu."
       ]},
       { tieuDe: "Thông số protocol", bang: {
-        cols: ["Thông số", "16 dãy", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Thu nhận", "0.625 mm × 16 = 10 mm", "0.625 mm × 32–64 = 20–40 mm"],
-          ["Vòng quay / Pitch", "0.8 s / Pitch 0.562", "0.8 s / Pitch 0.531"],
-          ["kVp / mA", "140 kVp · Auto mA 150–380", "140 kVp · Auto mA 150–380"],
-          ["DFOV", "14–16 cm", "14–16 cm"],
-          ["Tái tạo xương & MPR", "2.0–2.5 mm/bước 1.25 (Bone)", "2.0–2.5 mm/bước 1.25 (Bone)"]
+          ["Thu nhận", "0.625 mm × 32–64 = 20–40 mm"],
+          ["Vòng quay / Pitch", "0.8 s / Pitch 0.531"],
+          ["kVp / mA", "140 kVp · Auto mA 150–380"],
+          ["DFOV", "14–16 cm"],
+          ["Tái tạo xương & MPR", "2.0–2.5 mm/bước 1.25 (Bone)"]
         ]
       }},
       { tieuDe: "Cài đặt cửa sổ", bang: {
@@ -7330,6 +7441,16 @@ window.SOTAY_QUYTRINH = [
         "U nguyên phát / di căn ngoài màng cứng — cấp máu & xâm lấn mô mềm.",
         "Viêm đĩa đệm – thân sống, áp xe ngoài màng cứng, áp xe cơ thắt lưng chậu (Psoas) ngấm thuốc dạng viền.",
         "Hậu phẫu: phân biệt xơ sẹo (ngấm đồng nhất sớm) vs thoát vị tái phát (không ngấm bên trong)."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Nhịn ăn, uống 4 giờ (có thể uống không quá 50 ml nước); kiểm tra đúng người bệnh, đúng chỉ định; bảng kiểm an toàn điện quang; đặt kim tĩnh mạch.",
+        "Bước 1 — Chụp định khu toàn bộ cột sống thắt lưng ở hai bình diện.",
+        "Bước 2 — Lấy hình định vị hướng nghiêng (sagittal) từ bờ trên D12 tới bờ dưới S1.",
+        "Bước 3 — Đặt chương trình chụp theo yêu cầu lâm sàng (cắt theo hướng đĩa đệm hoặc toàn bộ cột sống thắt lưng); cắt 5 mm, tái tạo 1–1,5 mm.",
+        "Bước 4 — Cắt lại cùng chương trình sau tiêm thuốc cản quang tĩnh mạch.",
+        "Bước 5 — Chọn ảnh trên cửa sổ xương và cửa sổ đĩa đệm (trước và sau tiêm).",
+        "Bước 6 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
       ]},
       { tieuDe: "Lưu ý", items: [
         "Chấn thương / thoái hóa đơn thuần không cần tiêm.",
@@ -7389,18 +7510,27 @@ window.SOTAY_QUYTRINH = [
         "Nhịn ăn ≥ 4 giờ; kim 18G tĩnh mạch khuỷu phải (300 PSI); kiểm tra dị ứng I-ốt, eGFR.",
         "Hít vào nhẹ và nín thở — TUYỆT ĐỐI không rặn / Valsalva (làm dội ngược & loãng thuốc)."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Đặt đường truyền tĩnh mạch đủ lớn (kim 18G), nối bơm tiêm điện; điện tâm đồ (ECG) có thể lắp hoặc không (QĐ 622: thường không lắp; khoa: khuyến cáo lắp — xem Thông số).",
+        "Bước 2 — Chụp định vị: trường chụp ĐMC ngực từ cổ tới ngang vòm hoành, lấy hết gốc và đoạn gần các mạch lớn xuất phát từ quai ĐMC; máy đa lát (32, 64 lát hoặc hơn) thường khảo sát toàn bộ ĐMC ngực – bụng và các nhánh lớn từ cổ tới tiểu khung.",
+        "Bước 3 — Chụp trước tiêm: thường chỉ lấy đoạn ngực, đánh giá máu tụ trong thành (tăng tỷ trọng tự nhiên).",
+        "Bước 4 — Chụp có tiêm: ưu tiên bolus tracking hơn test bolus để bắt thời điểm thuốc đạt nồng độ cao nhất tại gốc ĐMC; lượng thuốc thường 100–120 mL tùy hàm lượng i-ốt và BMI, tốc độ 4–5 mL/giây; phối hợp nước muối sinh lý để giảm tổng liều thuốc, mạch ngấm tốt hơn, giảm nhiễu ảnh từ tim phải; độ dày lớp cắt theo máy 64–128 dãy của khoa.",
+        "Bước 5 — Xử lý hình ảnh tại trạm làm việc: tái tạo đa bình diện (MPR), tái tạo tỷ trọng tối đa (MIP), tái tạo thể tích (VRT).",
+        "Bước 6 — Chuyển ảnh lên PACS hoặc in phim để bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Thì chụp & hướng quét", items: [
         "Thì không tiêm (phát hiện máu tụ trong thành ngấm vôi, tổn thương tăng đậm độ tự nhiên) + thì động mạch.",
         "Hướng quét chân → đầu (Caudocranial) bắt đáy tim & quai ĐMC lúc thuốc đậm nhất, tránh xảo ảnh thở đáy phổi."
       ]},
       { tieuDe: "Thông số protocol", bang: {
-        cols: ["Thông số", "16 dãy", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Thu nhận", "16 × 1.25 mm = 20 mm", "64 × 0.625 mm = 40 mm"],
-          ["Tái tạo", "1.0–1.25 mm / bước 0.8 mm", "0.625 mm / bước 0.4–0.5 mm"],
-          ["Pitch", "0.9–1.0 (theo ECG)", "0.9–1.2 (Flash tới 3.2)"],
-          ["kVp / mAs", "120 kVp · 150–350 mAs", "100–120 kVp · 150–400 mAs"],
-          ["Thuốc / tốc độ", "80–120 mL · 4.0 mL/s", "80–100 mL · 4.0–5.0 mL/s"]
+          ["Thu nhận", "64 × 0.625 mm = 40 mm"],
+          ["Tái tạo", "0.625 mm / bước 0.4–0.5 mm"],
+          ["Pitch", "0.9–1.2 (Flash tới 3.2)"],
+          ["kVp / mAs", "100–120 kVp · 150–400 mAs"],
+          ["Thuốc / tốc độ", "80–100 mL · 4.0–5.0 mL/s"]
         ]
       }},
       { tieuDe: "Cửa sổ & dựng hình", items: [
@@ -7421,7 +7551,7 @@ window.SOTAY_QUYTRINH = [
     thongSo: [
       { ten: "Phạm vi & chiều quét", giaTri: "Từ đáy phổi (vòm hoành) → đỉnh phổi; chiều quét BẮT BUỘC dưới → trên (Caudocranial)" },
       { ten: "Điện thế / Dòng", giaTri: "100–120 kVp (80–100 kVp ở 64 dãy để tăng đậm độ I-ốt) · Auto mA 150–350" },
-      { ten: "Thuốc cản quang", giaTri: "50–75 mL (350–370 mgI/mL) · 4.5–5.0 mL/s + đuổi 30–40 mL NaCl" },
+      { ten: "Thuốc cản quang", giaTri: "50–75 mL (350–370 mgI/mL) · 4.5–5.0 mL/s + đuổi 30–40 mL NaCl (QĐ 622: thường 100–120 mL, 4–5 mL/s, tùy hàm lượng i-ốt & BMI)" },
       { ten: "Định thì", giaTri: "Bolus tracking — ROI THÂN ĐM phổi chính, ngưỡng 90–100 HU, delay 3–4 giây (đạt đỉnh nhanh 8–12 giây)" },
       { ten: "Tái tạo & cửa sổ", giaTri: "0.625–1.25 mm; cửa sổ mạch máu WL 150–180 / WW 700" }
     ],
@@ -7431,18 +7561,27 @@ window.SOTAY_QUYTRINH = [
         "Yếu tố nguy cơ huyết khối tĩnh mạch sâu chi dưới (DVT).",
         "Dị dạng thông động – tĩnh mạch phổi; tăng áp ĐM phổi vô căn hoặc mạn do huyết khối (CTEPH)."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Đặt đường truyền tĩnh mạch đủ lớn (kim 18G), nối bơm tiêm điện; điện tâm đồ (ECG) có thể lắp hoặc không, thường không lắp.",
+        "Bước 2 — Chụp định vị: lấy toàn bộ lồng ngực, khảo sát được toàn bộ thân chung và các nhánh ĐM phổi (phải, trái, nhánh thùy, phân thùy và nhánh xa).",
+        "Bước 3 — Chụp trước tiêm thuốc cản quang: đánh giá huyết khối lòng mạch, vôi hóa thành mạch.",
+        "Bước 4 — Chụp có tiêm: ưu tiên bolus tracking hơn test bolus để bắt thời điểm thuốc đạt nồng độ cao nhất tại gốc ĐM phổi (ngưỡng & trễ: theo mục Định thì của khoa); QĐ 622 ghi lượng thuốc thường 100–120 mL tùy hàm lượng i-ốt và BMI, tốc độ 4–5 mL/giây; phối hợp nước muối sinh lý để giảm tổng liều thuốc, mạch ngấm tốt hơn, giảm nhiễu ảnh từ tim phải; độ dày lớp cắt theo máy 64–128 dãy của khoa.",
+        "Bước 5 — Dựng hình hệ động mạch phổi bằng MIP, VRT, MPR để bộc lộ bệnh lý.",
+        "Bước 6 — Chuyển ảnh lên PACS hoặc in phim để bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Chiều quét đảo chiều (sống còn)", items: [
         "Bắt đầu từ ĐÁY phổi (dưới vòm hoành) quét ngược lên đỉnh phổi.",
         "Lý do: > 70% huyết khối tập trung nhánh thùy dưới / đáy phổi — quét đáy ngay khi thuốc đậm nhất; nếu bệnh nhân thở dốc cuối ca thì chỉ đỉnh phổi bị ảnh hưởng (vùng ít bệnh lý)."
       ]},
       { tieuDe: "Thông số protocol", bang: {
-        cols: ["Thông số", "16 dãy", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Thu nhận", "16 × 0.625–1.25 mm = 10–20 mm", "64 × 0.625 mm = 40 mm"],
-          ["Tái tạo", "1.0–1.25 mm / bước 0.6 mm", "0.625 mm / bước 0.4 mm"],
-          ["Thời gian quét ngực", "5–8 giây", "1–3 giây (triệt xảo ảnh thở)"],
-          ["kVp / mA", "100–120 kVp · Auto 150–350 mA", "80–100 kVp · Auto mA"],
-          ["Thuốc / tốc độ", "60–75 mL · 4.0–4.5 mL/s", "50–60 mL · 4.5–5.0 mL/s"]
+          ["Thu nhận", "64 × 0.625 mm = 40 mm"],
+          ["Tái tạo", "0.625 mm / bước 0.4 mm"],
+          ["Thời gian quét ngực", "1–3 giây (triệt xảo ảnh thở)"],
+          ["kVp / mA", "80–100 kVp · Auto mA"],
+          ["Thuốc / tốc độ", "50–60 mL · 4.5–5.0 mL/s"]
         ]
       }},
       { tieuDe: "Tiêm thuốc & định thì", items: [
@@ -7477,6 +7616,13 @@ window.SOTAY_QUYTRINH = [
       { tieuDe: "Nguyên lý & mục đích", items: [
         "Chuỗi quét CT ngực ngắt quãng đồng bộ ECG, KHÔNG tiêm thuốc.",
         "Mức vôi hóa tương quan thuận với xơ vữa động mạch vành và dự báo nguy cơ biến cố tim mạch."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Lắp điện tâm đồ (ECG); kiểm tra nhịp tim trên màn hình tại máy chụp. Không tiêm thuốc cản quang.",
+        "Bước 2 — Chụp định vị.",
+        "Bước 3 — Chụp đánh giá điểm vôi hóa: trường chụp từ chạc ba khí phế quản tới hết mỏm tim; độ dày lớp cắt 3 mm.",
+        "Bước 4 — Tái tạo mỏng hơn với lớp cắt chồng để đánh giá tốt hơn mức độ vôi hóa; tính điểm vôi hóa tại trạm làm việc hoặc trên máy chụp; thuật toán tùy hãng máy, có ba loại thang điểm, phổ biến nhất là Agatston.",
+        "Bước 5 — Chuyển ảnh lên PACS hoặc in phim để bác sĩ đọc kết quả."
       ]},
       { tieuDe: "Thang điểm Agatston & phân tầng nguy cơ", bang: {
         cols: ["Điểm Agatston (CCS)", "Mức vôi hóa", "Phân tầng nguy cơ"],
@@ -7529,6 +7675,16 @@ window.SOTAY_QUYTRINH = [
         "Nitroglycerin dưới lưỡi giãn tối đa mạch vành trước tiêm.",
         "Đường truyền tĩnh mạch khuỷu phải; luyện bệnh nhân nín thở sâu, đều theo câu lệnh."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Đặt đường truyền tĩnh mạch đủ lớn (kim 18G), nối bơm tiêm điện; lắp điện tâm đồ (ECG); kiểm tra nhịp tim trên màn hình tại máy chụp.",
+        "Bước 2 — Chụp định vị: mạch vành thông thường từ chạc ba khí phế quản tới hết đáy tim; có cầu nối (bypass graft) từ đỉnh phổi tới hết đáy tim.",
+        "Bước 3 — Chụp trước tiêm thuốc và tính điểm vôi hóa.",
+        "Bước 4 — Tiêm thuốc cản quang dùng test bolus hoặc bolus tracking để bắt thời điểm thuốc đạt nồng độ cao nhất tại gốc ĐMC; lượng thuốc thường 70–100 mL tùy hàm lượng i-ốt và BMI, tốc độ 4–5 mL/giây; phối hợp nước muối sinh lý để giảm tổng liều thuốc, mạch ngấm tốt hơn, giảm nhiễu ảnh từ tim phải.",
+        "Bước 5 — Tái tạo hình ảnh: thường độ dày/khoảng tái tạo 0.75/0.4 mm, có thể 0.6/0.3 mm (càng mỏng ảnh càng nhiễu); nhịp tim thấp thường tái tạo ở khoảng 65–70% chu chuyển tim (khoảng R-R).",
+        "Bước 6 — Xử lý hình ảnh tại trạm làm việc: tái tạo đa bình diện (MPR), tái tạo tỷ trọng tối đa (MIP), tái tạo thể tích (VRT).",
+        "Bước 7 — Chuyển ảnh lên PACS hoặc in phim để bác sĩ đọc kết quả.",
+        "Bước 8 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Phương pháp đồng bộ ECG", bang: {
         cols: ["Kỹ thuật", "Cơ chế", "Ưu điểm", "Hạn chế / liều"],
         rows: [
@@ -7557,6 +7713,7 @@ window.SOTAY_QUYTRINH = [
       { ten: "Mục đích", giaTri: "CT sỏi / KUB không thuốc — độ nhạy 98%, đặc hiệu 96–98% phát hiện sỏi tiết niệu" },
       { ten: "Phạm vi quét", giaTri: "Cực trên 2 thận (ngang D11–D12) → hết bờ dưới khớp mu (trọn đáy bàng quang)" },
       { ten: "Liều thấp", giaTri: "mAs 50–100 (hoặc AEC); liều hiệu dụng ~1.5–3.0 mSv" },
+      { ten: "Chuẩn bị", giaTri: "Nhịn ăn, uống 4 giờ; có thể uống không quá 50 mL nước (QĐ 622)" },
       { ten: "Lưu ý", giaTri: "TUYỆT ĐỐI KHÔNG uống thuốc cản quang đường tiêu hóa (che lấp niệu quản)" },
       { ten: "Điện thế", giaTri: "120 kVp" }
     ],
@@ -7566,6 +7723,12 @@ window.SOTAY_QUYTRINH = [
         "Theo dõi kích thước, vị trí sỏi & đo đậm độ HU để chọn phương pháp can thiệp (ESWL / PCNL / nội soi ngược dòng).",
         "Chống chỉ định tuyệt đối với I-ốt (suy thận nặng, tiền sử sốc phản vệ).",
         "Vôi hóa thận (nephrocalcinosis), máu tụ tự nhiên quanh thận."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT — quy trình 205 và thì không tiêm của 208)", items: [
+        "Bước 1 — Chụp định vị (scout) hướng trước sau, trường nhìn từ cơ hoành đến hết khớp mu.",
+        "Bước 2 — Chụp không tiêm, xoắn ốc, lấy toàn bộ hệ tiết niệu; lát cắt 5 mm, tái tạo 1 mm hoặc 0,5 mm (theo 205: lát 5–7 mm, pitch 0,7–1,3, tái tạo 1,0–2,5 mm, bộ lọc chuẩn); máy tự động hô nín thở (không nín thở được: tăng pitch để rút ngắn thời gian chụp); cửa sổ WL 30–80 HU / WW 200–400 HU.",
+        "Bước 3 — Tái tạo ảnh trên 3 mặt phẳng, lớp 2,5–5 mm liên tiếp để phát hiện tổn thương.",
+        "Bước 4 — Xử lý ảnh trên trạm làm việc; chuyển ảnh sang PACS hoặc in phim để bác sĩ đọc kết quả."
       ]},
       { tieuDe: "Dự đoán bản chất sỏi theo đậm độ HU", bang: {
         cols: ["Thành phần sỏi", "Đậm độ (HU)", "Chiến lược can thiệp"],
@@ -7590,7 +7753,7 @@ window.SOTAY_QUYTRINH = [
     ten: "Chụp CLVT hệ tiết niệu có tiêm thuốc cản quang (CTU)",
     tuKhoa: ["ct tiet nieu tiem", "ctu", "ct urography", "u than", "rcc", "bosniak", "angiomyolipoma", "tcc", "nieu do", "split bolus", "da mau", "dai mau"],
     thongSo: [
-      { ten: "Chuẩn bị", giaTri: "Uống 500–1000 mL nước lọc + nhịn tiểu; KHÔNG cản quang đường tiêu hóa; Furosemide 5–10 mg IV (tùy chọn, làm căng đều niệu quản)" },
+      { ten: "Chuẩn bị", giaTri: "Nhịn ăn, uống 4 giờ; có thể uống không quá 50 mL nước (QĐ 622); KHÔNG cản quang đường tiêu hóa; Furosemide 5–10 mg IV (tùy chọn, làm căng đều niệu quản)" },
       { ten: "Thuốc cản quang", giaTri: "100–120 mL (300–370 mgI/mL) · 3.0–4.0 mL/s" },
       { ten: "Đa pha khối u thận", giaTri: "NECT · Vỏ tủy (30–40s) · Thận đồ (90–100s) · Bài tiết (5–10 phút)" },
       { ten: "Cảnh báo thận", giaTri: "Kiểm tra Creatinine/eGFR; eGFR < 30 → hội chẩn / phương pháp thay thế (PC-AKI)" }
@@ -7601,6 +7764,17 @@ window.SOTAY_QUYTRINH = [
         "U nhu mô thận: phân biệt u lành (AML, Oncocytoma) với ung thư tế bào thận (RCC).",
         "U biểu mô đường niệu (TCC) đài bể thận, niệu quản, bàng quang.",
         "Nhiễm trùng phức tạp (viêm đài bể thận, áp xe thận/quanh thận, lao); chấn thương hệ niệu; đánh giá người hiến thận."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Chụp định vị (scout) hướng trước sau, trường nhìn từ cơ hoành đến hết khớp mu.",
+        "Bước 2 — Chụp không tiêm: xoắn ốc lấy toàn bộ hệ tiết niệu; lát cắt 5 mm, tái tạo 1 mm hoặc 0,5 mm; máy tự động hô nín thở (người bệnh không nín thở được: tăng tốc độ bàn – pitch để rút ngắn thời gian chụp, giảm nhiễu do thở); cửa sổ WL 30–80 HU / WW 200–400 HU.",
+        "Bước 3 — Tiêm thuốc cản quang tĩnh mạch > 300 mgI/ml; chưa rõ chức năng thận thì tổng liều không quá 2 ml/kg; tốc độ 2–5 ml/giây tùy người bệnh; xác định thời điểm thuốc đạt đỉnh bằng bolus tracking (ưu tiên) hoặc test bolus.",
+        "Bước 4 — Thì động mạch (vỏ thận): trễ 25–30 giây (> 30 giây nếu phân suất tống máu thấp: suy tim, bệnh van tim…); máy chụp và máy bơm khởi động đồng bộ, hết thời gian trễ máy tự hô nín thở và chụp; phạm vi trên vòm hoành → hết khớp mu, tập trung vùng thận.",
+        "Bước 5 — Thì tĩnh mạch (nhu mô thận): trễ khoảng 60 giây từ lúc bắt đầu tiêm, tập trung vùng thận; phạm vi trên vòm hoành → hết khớp mu; máy tự hô nín thở và chụp khi đủ thời gian trễ.",
+        "Bước 6 — Thì muộn (bài xuất): sau tiêm 5–7 phút, lấy toàn bộ đường tiết niệu; có thể muộn hơn tùy chức năng thận.",
+        "Bước 7 — Xử lý ảnh: tái tạo lát 0,75–1,5 mm; trên trạm làm việc dựng MPR, MIP, VRT, dựng hình đa hướng, dựng hình đường bài xuất và bất thường nếu có; ảnh/phim phải thể hiện được bệnh lý.",
+        "Bước 8 — Chuyển ảnh sang PACS hoặc in phim để bác sĩ đọc kết quả.",
+        "Bước 9 — Theo dõi sau chụp: băng ép chặt chỗ rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
       ]},
       { tieuDe: "Protocol đa pha khối u thận", bang: {
         cols: ["Pha", "Delay", "Đặc điểm & ý nghĩa"],
@@ -7658,14 +7832,22 @@ window.SOTAY_QUYTRINH = [
         "Nốt phổi đơn độc / theo dõi kích thước nốt theo khuyến cáo Fleischner; tầm soát (LDCT — mục riêng).",
         "Tràn khí / tràn dịch màng phổi đơn thuần; chấn thương đụng dập, gãy xương sườn / xương ức."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Tư thế: nằm ngửa, hai tay giơ cao qua đầu; hướng dẫn hít vào – nín thở nhiều lần với mức độ giống nhau để các lớp cắt liên tiếp, đúng vị trí.",
+        "Bước 2 — Chụp định vị (scout view): lấy toàn bộ lồng ngực từ nền cổ đến hết cơ hoành.",
+        "Bước 3 — Thường quy (QT 196): chụp xoắn ốc các lớp cắt liên tiếp từ đỉnh phổi đến hết góc sườn hoành; độ dày lớp cắt 3–10 mm tùy kích thước tổn thương; ung thư phế quản phổi: cắt xuống hết tuyến thượng thận để tìm di căn.",
+        "Bước 3 — Nhánh HRCT phổi độ phân giải cao (QT 198): chụp không xoắn ốc hoặc xoắn ốc từ đỉnh phổi đến hết góc sườn hoành; độ dày lớp cắt 1–2 mm, bước chuyển bàn 10–15 mm; không tiêm thuốc cản quang.",
+        "Thông số chung: FOV 32–40 cm tùy kích thước, độ dày người bệnh; cửa sổ trung thất WL 35 / WW 400; cửa sổ nhu mô WL −600 đến −800 / WW 1200 (HRCT: WW 900–1200).",
+        "Bước 4 — Phát tia X, xử lý hình ảnh trên trạm làm việc; chuyển ảnh lên PACS hoặc in phim để bác sĩ đọc kết quả."
+      ]},
       { tieuDe: "Thông số protocol thường quy", bang: {
-        cols: ["Thông số", "16 dãy", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Collimation", "16 × 1.25 mm = 20 mm", "64 × 0.625 mm = 40 mm"],
-          ["Pitch", "1.2–1.375", "1.375–1.5"],
-          ["kVp / mA", "120 kVp · AEC 100–150", "120 kVp (100–120) · AEC"],
-          ["Nhu mô", "2.5–5 mm / bước 1.25–2.5", "2.5 mm / bước 1.25"],
-          ["Lát mỏng", "1.25 mm / bước 0.625", "0.625–1.0 mm / bước 0.5"]
+          ["Collimation", "64 × 0.625 mm = 40 mm"],
+          ["Pitch", "1.375–1.5"],
+          ["kVp / mA", "120 kVp (100–120) · AEC"],
+          ["Nhu mô", "2.5 mm / bước 1.25"],
+          ["Lát mỏng", "0.625–1.0 mm / bước 0.5"]
         ]
       }},
       { tieuDe: "HRCT (độ phân giải cao) — mô kẽ", items: [
@@ -7691,8 +7873,8 @@ window.SOTAY_QUYTRINH = [
     ten: "Chụp CLVT lồng ngực có tiêm thuốc",
     tuKhoa: ["ct long nguc tiem", "cect nguc", "ung thu phoi", "tnm", "hach trung that", "u trung that", "ap xe phoi", "mu mang phoi", "di can thuong than"],
     thongSo: [
-      { ten: "Thuốc cản quang", giaTri: "70–100 mL (1.5 mL/kg · 300–370 mgI/mL) · 2.5–3.0 mL/s + đuổi 30–50 mL NaCl" },
-      { ten: "Thời gian trễ", giaTri: "35–50 giây (thì tĩnh mạch / trung thất)" },
+      { ten: "Thuốc cản quang", giaTri: "70–100 mL (1.5–2 mL/kg · 300–370 mgI/mL) · 3.0–5.0 mL/s + đuổi 30–50 mL NaCl" },
+      { ten: "Thời gian trễ", giaTri: "30–50 giây (thì tĩnh mạch / trung thất)" },
       { ten: "Đường truyền", giaTri: "Kim 18–20G tĩnh mạch khuỷu" },
       { ten: "Phạm vi (ung thư phổi)", giaTri: "Mở rộng xuống qua hết 2 tuyến thượng thận (ngang L2) tầm soát di căn" }
     ],
@@ -7703,9 +7885,19 @@ window.SOTAY_QUYTRINH = [
         "Nhiễm trùng phổi nặng, viêm mủ màng phổi, áp xe phổi, tổn thương hoại tử.",
         "Nghi thuyên tắc ĐM phổi (CTPA — mục riêng); bóc tách / phình / vỡ ĐMC ngực; AVM phổi; chấn thương rách mạch cuống tim."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Tư thế: nằm ngửa, hai tay giơ cao qua đầu; hướng dẫn hít vào – nín thở nhiều lần với mức độ giống nhau để các lớp cắt liên tiếp, đúng vị trí.",
+        "Bước 2 — Đặt đường truyền kim 20G hoặc 18G vào tĩnh mạch đủ lớn, chịu được áp lực cao và tốc độ tiêm nhanh; lắp vào máy bơm thuốc cản quang.",
+        "Bước 3 — Chụp định vị (scout view): toàn bộ lồng ngực từ nền cổ đến hết cơ hoành.",
+        "Bước 4 — Chụp trước tiêm: xoắn ốc các lớp cắt liên tiếp từ đỉnh phổi đến hết góc sườn hoành; độ dày lớp cắt 3–10 mm tùy kích thước tổn thương.",
+        "Bước 5 — Chụp sau tiêm: lặp lại toàn bộ trường phổi; thuốc cản quang 1.5–2 mL/kg, tốc độ 3–5 mL/giây, bắt đầu chụp khoảng 30 giây sau tiêm; ung thư phế quản phổi: cắt xuống hết tuyến thượng thận tìm di căn.",
+        "Thông số: FOV 32–40 cm tùy kích thước, độ dày người bệnh; cửa sổ trung thất WL 35 / WW 400; cửa sổ nhu mô WL −600 đến −800 / WW 1200.",
+        "Bước 6 — Phát tia X, xử lý hình ảnh trên trạm làm việc; chuyển ảnh lên PACS hoặc in phim để bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Tiêm & định thì", items: [
-        "70–100 mL (1.5 mL/kg), 2.5–3.0 mL/s, bơm đuổi 30–50 mL NaCl (rửa sạch TM dưới đòn / chủ trên, giảm beam hardening che đỉnh phổi phải & trung thất trên).",
-        "Scan delay 35–50 giây (thì trung thất) — ngấm đồng nhất hạch, u & phân biệt mạch máu trung thất."
+        "70–100 mL (1.5–2 mL/kg), 3.0–5.0 mL/s, bơm đuổi 30–50 mL NaCl (rửa sạch TM dưới đòn / chủ trên, giảm beam hardening che đỉnh phổi phải & trung thất trên).",
+        "Scan delay 30–50 giây (thì trung thất) — ngấm đồng nhất hạch, u & phân biệt mạch máu trung thất."
       ]},
       { tieuDe: "Cửa sổ & xảo ảnh", items: [
         "Cửa sổ: phổi (WL −600…−700 / WW 1200–1700), trung thất (WL 40–50 / WW 350–400), xương, mạch máu/PE (WL 150–180 / WW 700–800).",
@@ -7721,7 +7913,7 @@ window.SOTAY_QUYTRINH = [
     tuKhoa: ["ldct", "tam soat ung thu phoi", "lung screening", "low dose ct", "nlst", "goi-nam", "pack-years", "uspstf", "acr", "iterative reconstruction", "not mo phoi"],
     thongSo: [
       { ten: "Tiêm thuốc", giaTri: "TUYỆT ĐỐI KHÔNG TIÊM" },
-      { ten: "Điện thế / Dòng", giaTri: "100–120 kVp · 20–40 mAs (gầy < 20; béo 50–60)" },
+      { ten: "Điện thế / Dòng", giaTri: "Khoa (ACR): 100–120 kVp · 20–40 mAs (gầy < 20; béo 50–60) — QĐ 622: theo cân nặng < 50 kg 90 kVp · 50–80 kg 120 kVp · > 80 kg 140 kVp; 40–80 mA (có thể < 40)" },
       { ten: "Liều", giaTri: "CTDIvol ≤ 3.0 mGy (mục tiêu ≤ 1.5); liều hiệu dụng 1.0–1.5 mSv (~1/5 CT ngực thường)" },
       { ten: "Lát cắt", giaTri: "Thu nhận ≤ 1.0 mm (0.625 mm máy 64 dãy); tái tạo 1.0–1.5 mm" },
       { ten: "Tái tạo", giaTri: "Bắt buộc tái tạo lặp (IR / ASiR / SAFIRE / AIDR / Deep Learning); MIP mỏng 3–5 mm" }
@@ -7736,6 +7928,13 @@ window.SOTAY_QUYTRINH = [
         "Hút thuốc nặng ≥ 20 gói-năm (số gói/ngày × số năm).",
         "Đang hút hoặc đã cai trong vòng 15 năm.",
         "Tiền sử phơi nhiễm nghề (amiăng, bụi phóng xạ) / tiền sử gia đình ung thư phổi."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Thiết lập thông số máy theo chương trình chụp; FOV thay đổi theo từng người bệnh. Không tiêm thuốc cản quang.",
+        "Bước 2 — Tư thế: nằm ngửa, hai tay giơ cao qua đầu; hướng dẫn hít vào – nín thở nhiều lần với mức độ giống nhau. Chụp định vị (scout view) toàn bộ lồng ngực từ nền cổ đến hết cơ hoành; chụp xoắn ốc các lớp cắt liên tiếp từ đỉnh phổi đến hết góc sườn hoành.",
+        "Bước 2 (thông số) — Điện thế theo cân nặng: < 50 kg: 90 kVp; 50–80 kg: 120 kVp; > 80 kg: 140 kVp. Dòng theo thể trạng (BMI): 40–80 mA, có thể < 40 mA.",
+        "Bước 3 — Dựng ảnh: dùng phần mềm tái tạo hình ảnh phổi, trung thất, thành ngực để bộc lộ tổn thương; chọn ảnh trên cửa sổ mô mềm, cửa sổ xương (kèm cửa sổ nhu mô phổi).",
+        "Bước 4 — Chuyển ảnh lên PACS hoặc in phim để bác sĩ đọc kết quả."
       ]},
       { tieuDe: "Thông số LDCT (chuẩn ACR)", bang: {
         cols: ["Thông số", "Thể trạng chuẩn (BMI 20–30)", "Gầy / béo phì"],
@@ -7765,7 +7964,7 @@ window.SOTAY_QUYTRINH = [
       { ten: "Phạm vi quét", giaTri: "Trên vòm hoành 2 cm → hết khớp mu" },
       { ten: "Điện thế / Dòng", giaTri: "120 kVp (140 nếu > 90 kg) · Auto mA 250–400" },
       { ten: "Độ dày tái tạo", giaTri: "Nhu mô 2.5–5 mm; sỏi hệ niệu tái tạo mỏng 1.25 mm (không bỏ sót sỏi đoạn chậu, lỗ niệu quản)" },
-      { ten: "Chuẩn bị", giaTri: "Nhịn ăn 4–6 giờ; đường uống nước/trung tính 800–1000 mL chia 3 đợt" },
+      { ten: "Chuẩn bị", giaTri: "Nhịn ăn chất đặc; chỉ uống sữa hoặc ít nước hoa quả, không quá 100 mL trước chụp — nhịn ăn hoàn toàn là tốt nhất (QĐ 622)" },
       { ten: "Tư thế", giaTri: "Nằm ngửa, 2 tay giơ cao qua đầu" }
     ],
     noiDung: [
@@ -7776,9 +7975,14 @@ window.SOTAY_QUYTRINH = [
         "Máu tụ tự nhiên / xuất huyết nội ổ bụng."
       ]},
       { tieuDe: "Chuẩn bị bệnh nhân", items: [
-        "Nhịn ăn 4–6 giờ; kiểm tra dị ứng I-ốt & chức năng thận (nếu dự kiến tiêm thì sau).",
-        "Đường uống: nước lọc / dung dịch trung tính 800–1000 mL, chia 3 đợt (450 mL trước 45–60 phút tới đại tràng; 250 mL trước 20 phút căng hồi tràng; 200 mL tại bàn chụp căng dạ dày – tá tràng).",
+        "Nhịn ăn chất đặc; chỉ uống sữa hoặc ít nước hoa quả, không quá 100 mL trước chụp — nhịn ăn hoàn toàn là tốt nhất (QĐ 622); kiểm tra dị ứng I-ốt & chức năng thận (nếu dự kiến tiêm thì sau).",
         "Bơm trực tràng (khi nghi rò tiêu hóa, vỡ đại tràng, u trực tràng): 500–1000 mL nước ấm hoặc I-ốt pha loãng 2–3% (tránh Barium đậm đặc gây xảo ảnh vệt sáng)."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Chụp định vị (scout) hướng trước sau, trường nhìn từ cơ hoành đến hết khớp mu.",
+        "Bước 2 — Chụp không tiêm: xoắn ốc, từ sát trên vòm hoành tới khớp mu (dài 40–50 cm); độ dày lát cắt 5–7 mm (tùy máy); bước chuyển bàn (pitch) 0,7–1,3; tái tạo 1,0–2,5 mm tùy máy và số dãy đầu thu, tái tạo mỏng hơn nếu cần dựng 3D/MPR; bộ lọc tái tạo chuẩn; cửa sổ WL 30–80 HU / WW 200–400 HU.",
+        "Bước 3 — Tái tạo ảnh trên 3 mặt phẳng, lớp 2,5–5 mm liên tiếp để phát hiện tổn thương.",
+        "Bước 4 — Phát tia, xử lý ảnh trên trạm làm việc; chuyển ảnh sang PACS hoặc in phim để bác sĩ đọc kết quả."
       ]},
       { tieuDe: "Cài đặt cửa sổ", bang: {
         cols: ["Cửa sổ", "WL (HU)", "WW (HU)", "Mục đích"],
@@ -7798,12 +8002,20 @@ window.SOTAY_QUYTRINH = [
     ten: "Chụp CLVT ổ bụng – tiểu khung có tiêm thuốc cản quang",
     tuKhoa: ["ct o bung tiem", "da pha", "multiphasic", "u gan", "hcc", "hemangioma", "chan thuong bung", "vo tang", "u tuy", "viem tuy", "u than", "viem ruot thua", "u dai trang", "thi tinh mach cua"],
     thongSo: [
+      { ten: "Chuẩn bị", giaTri: "Nhịn ăn chất đặc; chỉ uống sữa hoặc ít nước hoa quả, không quá 100 mL trước chụp — nhịn ăn hoàn toàn là tốt nhất (QĐ 622)" },
       { ten: "Đường truyền", giaTri: "Kim 18–20G tĩnh mạch khuỷu (300 PSI); thử bơm 20 mL NaCl kiểm tra thông suốt trước tiêm" },
       { ten: "Thuốc cản quang", giaTri: "100–150 mL (1.5–2 mL/kg · 350 mgI/mL) · 3.0–4.0 mL/s (5 mL/s nếu CTA) + đuổi 30–50 mL NaCl" },
       { ten: "Các thì quét", giaTri: "NECT · ĐM sớm 15–22s · ĐM muộn 35–40s · TM cửa 65–75s · thận đồ 90–100s · trễ 3–15 phút" },
       { ten: "Phạm vi", giaTri: "Trên vòm hoành → hết khớp mu" }
     ],
     noiDung: [
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Chụp định vị (scout) hướng trước sau, trường nhìn từ cơ hoành đến hết khớp mu.",
+        "Bước 2 — Chụp không tiêm: xoắn ốc, từ sát trên vòm hoành tới khớp mu (dài 40–50 cm); độ dày lát cắt 5–7 mm; pitch 0,7–1,3; tái tạo 1,0–2,5 mm (mỏng hơn nếu dựng 3D/MPR); bộ lọc chuẩn; cửa sổ WL 30–80 HU / WW 200–400 HU; tái tạo 3 mặt phẳng lớp 2,5–5 mm liên tiếp.",
+        "Bước 3 — Tiêm thuốc cản quang tĩnh mạch tan trong nước 300–350 mgI/ml, liều 2 ml/kg, tốc độ 2,5–3 ml/giây; chụp thì động mạch 25–45 giây và thì tĩnh mạch 70–80 giây tính từ lúc bắt đầu tiêm; nghi tổn thương đường bài xuất tiết niệu thì chụp thêm thì muộn.",
+        "Bước 4 — Chuyển ảnh sang PACS hoặc in phim để bác sĩ đọc kết quả.",
+        "Bước 5 — Theo dõi sau chụp: băng ép chặt chỗ rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Các thì quét đa pha (Multiphasic CT)", bang: {
         cols: ["Pha (thì)", "Delay", "Mục đích khảo sát chính"],
         rows: [
@@ -7828,7 +8040,7 @@ window.SOTAY_QUYTRINH = [
         "Thêm thì bài tiết chậm (5–10 phút) khi vỡ thận lan đài bể thận để xác định rò nước tiểu sau phúc mạc."
       ]},
       { tieuDe: "Protocol tụy (u & viêm tụy)", items: [
-        "Uống nước lọc làm căng tá tràng (tránh xảo ảnh vệt sáng che đầu tụy).",
+        "Chuẩn bị uống theo QĐ 622: không quá 100 mL (sữa hoặc nước hoa quả), không uống nhiều nước làm căng tá tràng.",
         "Thì nhu mô tụy (40–50s): nhu mô ngấm tối đa; ung thư biểu mô tuyến tụy nghèo mạch → ổ giảm đậm độ trên nền tụy sáng.",
         "Thì TM cửa (65–75s): đánh giá xâm lấn & huyết khối TM mạc treo tràng trên / TM cửa."
       ]},
@@ -7838,13 +8050,13 @@ window.SOTAY_QUYTRINH = [
         "U đại – trực tràng: làm sạch ruột + bơm hơi/nước căng thành; dấu hiệu dày thành không đều, hẹp lòng, thâm nhiễm mỡ mạc treo (thì TM cửa + MPR)."
       ]},
       { tieuDe: "Thông số protocol", bang: {
-        cols: ["Thông số", "16 dãy", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Collimation", "16 × 1.25 mm = 20 mm", "64 × 0.625 mm = 40 mm"],
-          ["Pitch", "1.375", "1.2–1.375"],
-          ["kVp / mA", "120 kVp (140 > 90kg) · Auto 250–400", "120 kVp (100–120) · Auto (NI 12–14)"],
-          ["Tái tạo mỏng (MPR)", "2.0–2.5 mm / bước 1.25", "1.0–1.25 mm / bước 0.625"],
-          ["Thuốc / tốc độ", "100–150 mL · 3.0 mL/s", "100–125 mL · 3.5–4.0 mL/s (5 nếu CTA)"]
+          ["Collimation", "64 × 0.625 mm = 40 mm"],
+          ["Pitch", "1.2–1.375"],
+          ["kVp / mA", "120 kVp (100–120) · Auto (NI 12–14)"],
+          ["Tái tạo mỏng (MPR)", "1.0–1.25 mm / bước 0.625"],
+          ["Thuốc / tốc độ", "100–125 mL · 3.5–4.0 mL/s (5 nếu CTA)"]
         ]
       }},
       { tieuDe: "Dựng hình, cửa sổ & cảnh báo", items: [
@@ -7854,6 +8066,134 @@ window.SOTAY_QUYTRINH = [
       ]}
     ],
     nguon: "Cẩm nang CLVT ổ bụng – tiểu khung — Khoa CĐHA BVHVGL"
+  },
+  {
+    id: "ct-ruot-non-entero",
+    phanHe: "ct-mri", modality: "CT", nhom: "Bụng - chậu",
+    ten: "Chụp CLVT ruột non (Entero-scan) không / có dùng sonde, không / có tiêm thuốc cản quang",
+    tuKhoa: ["entero scan", "ct ruot non", "enterography", "sonde hong trang", "enteroclysis", "tac ruot khong hoan toan", "crohn", "u ruot non", "chay mau tieu hoa", "nacl 9 phan nghin"],
+    thongSo: [
+      { ten: "Phạm vi", giaTri: "Từ sát trên vòm hoành đến khớp mu / hết tiểu khung (khoảng 40–50 cm)" },
+      { ten: "Làm giãn ruột", giaTri: "Không sonde: uống NaCl 9‰ tổng 2000 mL · Có sonde: bơm nước qua ống thông 1500 mL, tối đa 2000 mL" },
+      { ten: "Thuốc cản quang tiêm", giaTri: "Không sonde: 350 mgI/mL, 2 mL/kg, 3,5–5 mL/giây, thì động mạch 25–30 giây + tĩnh mạch cửa 65–70 giây · Có sonde: 120 mL, 2,5–3 mL/giây, chụp khoảng 60 giây (chảy máu tiêu hóa: thêm thì động mạch 25 giây)" },
+      { ten: "kV / mAs", giaTri: "120 kV (100 kV với người bệnh gầy) · 90–200 mAs tùy cân nặng; trường nhìn 22,4–35 cm" },
+      { ten: "Độ dày / tái tạo", giaTri: "Xoắn ốc 5 mm; tái tạo 0,6–1 mm để dựng MPR, MIP, VR; cửa sổ bụng WL 50 / WW 400" },
+      { ten: "Máy", giaTri: "CLVT 64–128 dãy" },
+      { ten: "Thời gian", giaTri: "Không tiêm: khoảng 5–20 phút · Có tiêm: khoảng 10–30 phút" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Tắc ruột không hoàn toàn, hoặc tắc ruột thấp do dây chằng hay nguyên nhân khác (chiếu xạ, viêm nhiễm, nhiễm trùng…) — chỉ định chung cho cả nhánh không tiêm.",
+        "Có tiêm thuốc: phát hiện khối u ruột non trong bệnh cảnh chảy máu tiêu hóa, thiếu máu mạn tính mà nội soi tiêu hóa không phát hiện được.",
+        "Có tiêm thuốc: bệnh Crohn — phát hiện đường rò tiêu hóa, tắc ruột thấp.",
+        "Có tiêm thuốc: bệnh lý co kéo mạc treo — tìm nguyên nhân u (lymphoma, carcinoma ruột non) hoặc tổn thương tiền ung thư như viêm loét ruột non.",
+        "Một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Không sonde, không tiêm: không có chống chỉ định.",
+        "Có tiêm thuốc cản quang: dị ứng thuốc cản quang đường tĩnh mạch; tắc ruột hoàn toàn.",
+        "Có dùng sonde: không đặt được ống thông vào ruột non; rối loạn cơ thắt thực quản; hẹp nặng (hẹp ác tính, rò thực quản – khí phế quản); bất thường chỗ nối thực quản (thoát vị hoành, trào ngược dạ dày – thực quản nặng); bất thường đường tiêu hóa cao (nối dạ dày – ruột); tắc ruột hoàn toàn.",
+        "Thận trọng: phụ nữ có thai; người bệnh có chống chỉ định dùng thuốc cản quang i-ốt (nhánh có tiêm)."
+      ]},
+      { tieuDe: "Chuẩn bị", items: [
+        "Người thực hiện: bác sĩ CĐHA, kỹ thuật viên hình ảnh, điều dưỡng; bác sĩ / KTV gây mê khi người bệnh không hợp tác (đặc biệt trẻ em).",
+        "Người bệnh: giải thích kỹ để phối hợp; không làm thăm khám có thuốc đối quang barium đường tiêu hóa trong 2 tuần trước; nhịn ăn 6 giờ; tháo bỏ vật dụng cản quang vùng chụp; quá kích thích, không nằm yên: cho thuốc an thần.",
+        "Thuốc, dịch: NaCl 9‰ (đối quang trung tính); thuốc chống co thắt, giảm nhu động ruột; nhánh có tiêm: thuốc cản quang i-ốt tan trong nước, máy bơm điện, kim 18–20G, hộp thuốc cấp cứu tai biến thuốc cản quang.",
+        "Nhánh có sonde: ống thông hỗng tràng 8F, gel Xylocain / dầu bôi trơn, nước muối sinh lý 1000 mL; máy X-quang tăng sáng truyền hình để đặt ống thông.",
+        "Hồ sơ: phiếu chỉ định chụp CLVT; hồ sơ bệnh án (nội trú) hoặc kết quả thăm khám lần trước (ngoại trú). Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang. Trẻ em: che chắn bộ phận sinh dục.",
+        "Tư thế: nằm ngửa trên bàn chụp, hai tay để trên đầu."
+      ]},
+      { tieuDe: "Nhánh không sonde (uống) — QT 211 / 212", items: [
+        "Bước 1 — Giảm nhu động: 10–15 phút trước khi uống dịch, cho uống hoặc tiêm một thuốc chống co thắt, giảm nhu động ruột (glucagon, tiemonium – visceralgine).",
+        "Bước 2 — Làm giãn ruột: uống NaCl 9‰ khoảng 1800–2000 mL, chia 4 lần, mỗi lần 400–450 mL, cách nhau 15–20 phút; uống tiếp 200 mL ngay trước khi chụp. Tổng thể tích mỗi lần chụp: 2000 mL.",
+        "Bước 3 — Chụp định vị mặt phẳng trán; chụp xoắn ốc không tiêm từ sát trên vòm hoành tới khớp mu, lát 5 mm, pitch 0,75, 120 kV (100 kV nếu gầy), 90–200 mAs, trường nhìn 22,4–35 cm, lọc tái tạo chuẩn.",
+        "Bước 4 (QT 212, có tiêm) — Tiêm bằng máy bơm tự động thuốc cản quang 350 mgI/mL, 2 mL/kg, 3,5–5 mL/giây; chụp thì động mạch (25–30 giây) và thì tĩnh mạch cửa (65–70 giây). Bác sĩ kiểm tra ảnh trước khi người bệnh rời bàn chụp."
+      ]},
+      { tieuDe: "Nhánh có sonde — QT 213 / 214", items: [
+        "Bước 1 — Đặt ống thông: ống thông ruột non bôi gel Xylocain ở đầu, đặt qua đường mũi dưới hướng dẫn X-quang tăng sáng đến góc Treitz, cố định trên da.",
+        "Bước 2 — Bơm nước: người bệnh nằm ngửa, tay để trên đầu; bơm nước qua ống thông làm đầy ruột non tổng 1500 mL, tốc độ khoảng 100–200 mL/phút; nghi tắc ruột thấp hoặc ruột ngắn: không quá 100 mL/phút.",
+        "Bước 3 — Chụp định vị hướng trước sau từ vòm hoành đến hết tiểu khung; chụp các lớp kiểm tra (từ gan đến bàng quang) để đánh giá mức giãn ruột: lát 10 mm, pitch 1,5, tái tạo 10 mm. Giãn chưa đủ: bơm thêm nước, tổng không quá 2000 mL. Khi các quai ruột cuối đã giãn: rút ống thông nếu có khả năng gây nhiễu ảnh.",
+        "Bước 4 — Tiêm tĩnh mạch thuốc giảm trương lực ruột (visceralgine…).",
+        "Bước 5 — Không tiêm (QT 214): chụp xoắn ốc toàn bộ ổ bụng, lát 5 mm, pitch 1.",
+        "Bước 5 — Có tiêm (QT 213): tiêm tĩnh mạch 120 mL thuốc cản quang, 2,5–3 mL/giây; chụp xoắn ốc toàn bộ ổ bụng khoảng 60 giây sau tiêm, lát 5 mm, pitch 1. Có chảy máu tiêu hóa: chụp thêm thì động mạch 25 giây sau tiêm."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Làm giãn ruột non: theo nhánh không sonde (uống NaCl 9‰) hoặc nhánh có sonde (bơm nước qua ống thông) ở trên.",
+        "Bước 2 — Chụp CLVT không tiêm thuốc từ vòm hoành đến tiểu khung; có chỉ định tiêm thì chụp tiếp các thì sau tiêm theo nhánh tương ứng.",
+        "Bước 3 — Tái tạo cửa sổ bụng WL 50 / WW 400, lát 0,6–1 mm; dựng MPR, MIP, VR, 3D trên máy trạm. Phân tích ruột non trên 3 mặt phẳng ngang, đứng ngang, đứng dọc (lớp 2,5–5 mm liên tiếp); có bệnh lý: tái tạo theo trục quai ruột tổn thương.",
+        "Bước 4 — Nhánh có tiêm: tái tạo lớp 1,5 mm thuật toán mô mềm; MIP, VRT đánh giá hệ mạch mạc treo.",
+        "Bước 5 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 6 — Nhánh có tiêm: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
+      { tieuDe: "Theo dõi & xử trí tai biến", items: [
+        "Lưu người bệnh tại phòng chờ 30 phút sau chụp để theo dõi triệu chứng mới xuất hiện.",
+        "Rối loạn tiêu hóa, tiêu chảy do lượng nước lớn: chỉ cần điều trị nội khoa.",
+        "Người bệnh không giữ bất động, hình ảnh không rõ nét: có thể phải chụp lại.",
+        "Tai biến thuốc cản quang: xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
+      ]}
+    ],
+    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 211, 212, 213, 214 (Entero-scan không / có dùng sonde, không / có tiêm thuốc cản quang)"
+  },
+  {
+    id: "ct-dai-trang-colo",
+    phanHe: "ct-mri", modality: "CT", nhom: "Bụng - chậu",
+    ten: "Chụp CLVT đại tràng (Colo-scan) dùng dịch hoặc hơi, nội soi ảo, không / có tiêm thuốc cản quang",
+    tuKhoa: ["colo scan", "ct dai trang", "noi soi ao", "ct colonography", "virtual colonoscopy", "bom hoi dai trang", "ong thong hau mon", "u dai trang", "nam sap nam ngua"],
+    thongSo: [
+      { ten: "Phạm vi", giaTri: "Toàn bộ khung đại tràng: từ vòm hoành đến trực tràng thấp" },
+      { ten: "Làm căng đại tràng", giaTri: "Bơm hơi hoặc nước qua ống thông hậu môn đến mức người bệnh chịu được; nước: 800–1200 mL qua ống thông hậu môn, hoặc uống 1400–1600 mL trong khoảng 30 phút" },
+      { ten: "Thuốc cản quang tiêm", giaTri: "Có tiêm: 2 mL/kg, 2–5 mL/giây, chụp tư thế nằm ngửa từ vòm hoành đến trực tràng thấp" },
+      { ten: "kV / mAs", giaTri: "120 kV · 80–100 mAs" },
+      { ten: "Độ dày / tái tạo", giaTri: "Lát 2,5 mm; tái tạo 0,6–1 mm; MPR 3 mặt phẳng 2,5–5 mm + nội soi ảo 3D" },
+      { ten: "Máy", giaTri: "CLVT 64–128 dãy" },
+      { ten: "Thời gian", giaTri: "Không tiêm: khoảng 5–20 phút · Có tiêm: khoảng 10–30 phút" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Thăm khám đại tràng đoạn gần khi nội soi không đi qua được do vướng u, hẹp, gập góc…",
+        "Người bệnh có chống chỉ định nội soi đại tràng: suy hô hấp, đang điều trị chống đông, dị ứng thuốc dùng trong nội soi…",
+        "Một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Không có chống chỉ định.",
+        "Thận trọng: phụ nữ có thai; người bệnh có chống chỉ định dùng thuốc cản quang i-ốt (nhánh có tiêm)."
+      ]},
+      { tieuDe: "Chuẩn bị", items: [
+        "Người thực hiện: bác sĩ CĐHA, kỹ thuật viên hình ảnh, điều dưỡng; bác sĩ / KTV gây mê khi người bệnh không hợp tác (đặc biệt trẻ em).",
+        "Chung: ngày trước chụp ăn ít chất xơ, ăn thức ăn loãng; không uống sữa, bia, rượu; quá kích thích, không nằm yên: cho thuốc an thần.",
+        "Không tiêm (QT 215): uống thuốc tẩy ruột, uống nhiều nước, nhịn ăn trước khi chụp.",
+        "Có tiêm (QT 216): nhịn ăn 12 giờ; dùng thuốc xổ trước 6 giờ và thụt tháo trước khi chụp.",
+        "Thuốc, vật tư: thuốc giãn cơ trơn / chống co thắt; ống thông hậu môn; nhánh có tiêm: thuốc cản quang i-ốt tan trong nước, máy bơm điện, kim 18–20G, hộp thuốc cấp cứu tai biến thuốc cản quang.",
+        "Hồ sơ: phiếu chỉ định chụp CLVT; hồ sơ bệnh án (nội trú) hoặc kết quả thăm khám lần trước (ngoại trú). Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang. Trẻ em: che chắn bộ phận sinh dục.",
+        "Tư thế: nằm ngửa, hai tay để trên đầu; sau đó chuyển nằm sấp."
+      ]},
+      { tieuDe: "Đường đưa dịch vào đại tràng", items: [
+        "Đường uống: 1400–1600 mL nước (hoặc thuốc cản quang pha loãng 1,5–2%) trong khoảng 30 phút; bắt đầu chụp 30 phút sau khi uống hết. Xem được cả ruột non và đại tràng.",
+        "Đường hậu môn: bơm 800–1200 mL nước (hoặc thuốc cản quang pha loãng 1,5–2%) qua ống thông hậu môn ngay trên bàn chụp, chụp ngay sau khi bơm hết. Thuận lợi cho khám đại tràng, nhất là trực tràng – sigma.",
+        "Có tiêm thuốc tĩnh mạch: có thể bơm 800 mL nước vào trực tràng rồi chụp sau tiêm."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Tiêm tĩnh mạch chậm thuốc giãn cơ trơn (Visceralgin hoặc Spasfon), có thể kèm thuốc chống co thắt (buscopan) tĩnh mạch. Làm căng đại tràng bằng bơm hơi hoặc bơm nước qua ống thông hậu môn đến mức người bệnh chịu được.",
+        "Bước 2 — Tư thế nằm ngửa: chụp không tiêm toàn ổ bụng để đánh giá đại tràng đã đủ căng chưa; chưa đủ căng thì bơm thêm hơi hoặc nước.",
+        "Bước 3 (QT 216, có tiêm) — Chụp từ vòm hoành đến trực tràng thấp sau tiêm thuốc cản quang tĩnh mạch 2 mL/kg, tốc độ 2–5 mL/giây.",
+        "Bước 4 — Chuyển người bệnh nằm sấp, tiếp tục bơm hơi vào đại tràng; chụp lại định vị nằm sấp để đánh giá mức căng.",
+        "Bước 5 — Chụp toàn bộ khung đại tràng tư thế nằm sấp: lát 2,5 mm, 120 kV, 80–100 mAs; tái tạo lát 0,6–1 mm.",
+        "Bước 6 — Chuyển dữ liệu sang máy trạm: 2D tái tạo MPR ngang, đứng ngang, đứng dọc (lớp 2,5–5 mm liên tiếp); 3D nội soi ảo.",
+        "Bước 7 — Sau chụp tháo nước / hơi ra khỏi đại tràng.",
+        "Bước 8 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả trên cả ảnh nằm ngửa và nằm sấp.",
+        "Bước 9 — Nhánh có tiêm: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
+      { tieuDe: "Yêu cầu hình ảnh", items: [
+        "Quan sát được toàn bộ đại tràng từ hậu môn đến van hồi manh tràng.",
+        "Đánh giá được độ dày thành đại tràng và mỡ quanh đại tràng; quan sát được các cấu trúc trong ổ bụng và tiểu khung."
+      ]},
+      { tieuDe: "Theo dõi & xử trí tai biến", items: [
+        "Không tiêm: kỹ thuật không có tai biến.",
+        "Người bệnh không giữ bất động, hình ảnh không rõ nét: có thể phải chụp lại.",
+        "Tai biến thuốc cản quang (nhánh có tiêm): xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
+      ]}
+    ],
+    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 215, 216 (Colo-scan dùng dịch hoặc hơi có nội soi ảo, không / có tiêm thuốc cản quang)"
   },
 
   /* CT — CÁC KHỚP & CHI (per-joint bone CT · xương chi · CT Arthrography) */
@@ -7877,6 +8217,13 @@ window.SOTAY_QUYTRINH = [
         "Thoái hóa khớp nặng (hẹp khe, gai xương, khuyết xương dưới sụn); hoại tử vô mạch chỏm đùi (AVN); viêm xương tủy mạn tìm mảnh xương mục (sequestrum); u xương.",
         "Hậu phẫu & khớp nhân tạo (lỏng, tiêu xương do hạt mòn, gãy quanh chuôi) — ưu thế hơn MRI (nhiễu kim loại)."
       ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; bảng kiểm an toàn điện quang; thường nằm ngửa, tư thế tùy khớp chụp.",
+        "Bước 1 — Chụp định vị theo hai mặt phẳng (đứng dọc và đứng ngang), vùng thăm khám bao phủ toàn bộ khớp và đầu trên, đầu dưới các xương tạo thành khớp.",
+        "Bước 2 — Thực hiện các lớp cắt ngang theo chương trình đã chọn; cắt 5 mm, tái tạo 1–1,5 mm.",
+        "Bước 3 — Dựng ảnh bằng phần mềm chuyên dụng theo các hướng, ưu tiên bộc lộ vị trí tổn thương; hiển thị cửa sổ xương và cửa sổ phần mềm.",
+        "Bước 4 — In phim cửa sổ xương, cửa sổ mô mềm tùy chỉ định; chuyển hình ảnh lên PACS; bác sĩ đọc kết quả."
+      ]},
       { tieuDe: "Nguyên tắc tư thế", items: [
         "Đưa vùng khảo sát vào đúng Isocenter, cố định bằng đệm mút & đai.",
         "Cổ tay / cẳng tay: tư thế 'Superman' (nằm sấp, tay giơ qua đầu vào giữa gantry) đưa thân ra khỏi tia, giảm beam hardening, liều cực thấp.",
@@ -7899,12 +8246,12 @@ window.SOTAY_QUYTRINH = [
         "Cổ chân: gãy xương gót phân loại Sanders I–IV trên Coronal Oblique vuông góc diện khớp dưới sên; tổn thương Lisfranc."
       ]},
       { tieuDe: "Thông số protocol", bang: {
-        cols: ["Thông số", "16 dãy", "64 dãy trở lên"],
+        cols: ["Thông số", "Máy 64–128 dãy"],
         rows: [
-          ["Collimation", "16 × 0.625 mm = 10 mm", "64 × 0.625 mm = 40 mm"],
-          ["Thu nhận / tái tạo", "0.625–1.25 mm / recon 1.0–1.5 mm", "0.625 mm isotropic / recon 0.5–0.625 mm"],
-          ["Pitch", "0.8–1.0", "0.6–0.9"],
-          ["kVp / mAs", "120 (140 nếu kim loại) · 100–250 mAs", "120 (DECT 80/140 tìm Gout) · Auto mA"]
+          ["Collimation", "64 × 0.625 mm = 40 mm"],
+          ["Thu nhận / tái tạo", "0.625 mm isotropic / recon 0.5–0.625 mm"],
+          ["Pitch", "0.6–0.9"],
+          ["kVp / mAs", "120 (DECT 80/140 tìm Gout) · Auto mA"]
         ]
       }},
       { tieuDe: "Cài đặt cửa sổ", bang: {
@@ -7925,6 +8272,53 @@ window.SOTAY_QUYTRINH = [
     nguon: "Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
   },
   {
+    id: "ct-khop-tiem",
+    phanHe: "ct-mri", modality: "CT", nhom: "Cơ xương khớp & chi",
+    ten: "Chụp CLVT khớp thường quy có tiêm thuốc cản quang tĩnh mạch",
+    tuKhoa: ["ct khop co tiem", "khop thuong quy tiem", "u xuong khop", "viem khop", "thoai hoa khop", "bat thuong bam sinh khop", "tiem tinh mach"],
+    thongSo: [
+      { ten: "Phạm vi", giaTri: "Toàn bộ khớp và đầu trên, đầu dưới các xương cấu tạo thành khớp" },
+      { ten: "kV / mAs / vòng quay", giaTri: "120 kV · 150–250 mAs · vòng quay bóng dưới 1 giây; FOV nhỏ phù hợp vùng thăm khám" },
+      { ten: "Thuốc cản quang", giaTri: "Tĩnh mạch 1–1,5 mL/kg · 2–3 mL/giây; chụp trước và sau tiêm" },
+      { ten: "Độ dày", giaTri: "Xoắn ốc, cắt 5 mm, tái tạo 1–1,5 mm" },
+      { ten: "Máy", giaTri: "CLVT 64–128 dãy" },
+      { ten: "Thời gian", giaTri: "Khoảng 10–30 phút" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Đánh giá tổn thương u xương khớp.",
+        "Viêm xương khớp, thoái hóa khớp.",
+        "Bất thường bẩm sinh các khớp.",
+        "Một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Không có chống chỉ định.",
+        "Thận trọng: người bệnh có thai; người bệnh có chống chỉ định dùng thuốc cản quang i-ốt."
+      ]},
+      { tieuDe: "Chuẩn bị", items: [
+        "Người thực hiện: bác sĩ CĐHA, kỹ thuật viên hình ảnh, điều dưỡng; bác sĩ / KTV gây mê khi người bệnh không hợp tác (đặc biệt trẻ em).",
+        "Người bệnh: giải thích kỹ để phối hợp; nhịn ăn, uống 4 giờ trước chụp (có thể uống không quá 50 mL nước); quá kích thích, không nằm yên: cho thuốc an thần.",
+        "Thuốc, vật tư: thuốc cản quang i-ốt tan trong nước, máy bơm điện, bơm tiêm máy bơm, kim 18–20G, hộp thuốc và dụng cụ cấp cứu tai biến thuốc cản quang.",
+        "Hồ sơ: phiếu chỉ định chụp CLVT; hồ sơ bệnh án (nội trú) hoặc kết quả thăm khám lần trước (ngoại trú). Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang. Trẻ em: che chắn bộ phận sinh dục.",
+        "Tư thế: thường nằm ngửa; tư thế cụ thể tùy vị trí khớp chụp."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Thiết lập: nhập đầy đủ thông tin người bệnh; chương trình xoắn ốc, cắt 5 mm, tái tạo 1–1,5 mm; 120 kV, 150–250 mAs; vòng quay bóng dưới 1 giây; FOV nhỏ phù hợp vùng thăm khám.",
+        "Bước 2 — Đặt tư thế: thường nằm ngửa, tùy vị trí khớp chụp; đặt kim tĩnh mạch.",
+        "Bước 3 — Chụp định vị hai mặt phẳng, vùng chụp bao phủ toàn bộ khớp và đầu trên, đầu dưới các xương cấu tạo thành khớp.",
+        "Bước 4 — Chụp các lớp cắt ngang không tiêm thuốc; lặp lại cùng chương trình sau tiêm thuốc cản quang tĩnh mạch 1–1,5 mL/kg, tốc độ 2–3 mL/giây.",
+        "Bước 5 — Dựng ảnh bằng phần mềm chuyên dụng theo các hướng (đứng dọc, đứng ngang, 3D), ưu tiên bộc lộ vị trí tổn thương; xem trên cửa sổ xương và cửa sổ phần mềm.",
+        "Bước 6 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
+      { tieuDe: "Theo dõi & xử trí tai biến", items: [
+        "Yêu cầu ảnh rõ nét, không rung, không nhiễu do cử động; người bệnh không giữ bất động hoặc ảnh không rõ nét: có thể phải chụp lại.",
+        "Tai biến thuốc cản quang: xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
+      ]}
+    ],
+    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 225 (khớp thường quy có tiêm thuốc cản quang)"
+  },
+  {
     id: "ct-xuong-chi-khong-tiem",
     phanHe: "ct-mri", modality: "CT", nhom: "Cơ xương khớp & chi",
     ten: "Chụp CLVT chi trên – chi dưới không tiêm thuốc",
@@ -7940,6 +8334,13 @@ window.SOTAY_QUYTRINH = [
         "Gãy xương dài phức tạp, gãy kín đáo dễ bỏ sót trên X-quang thường quy.",
         "Can xương chậm liền / khớp giả; dị vật; đánh giá trước & sau kết hợp xương.",
         "Khảo sát độ di lệch, số mảnh rời trên dựng hình 3D."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Thiết lập thông số: nhập đầy đủ thông tin người bệnh; cắt xoắn ốc, độ dày lớp cắt 1,25–2,5 mm; 120 kV, 150–250 mAs; tốc độ vòng quay bóng < 1 giây; FOV nhỏ, phù hợp vùng thăm khám.",
+        "Bước 2 — Tư thế: chi trên — nằm sấp tư thế Superman (tay giơ cao qua đầu vào giữa gantry); chi dưới — nằm ngửa, hai chân duỗi thẳng.",
+        "Bước 3 — Chụp định vị theo hai mặt phẳng đứng dọc và đứng ngang; thực hiện các lớp cắt ngang theo chương trình đã chọn.",
+        "Bước 4 — Dựng ảnh bằng phần mềm chuyên dụng theo các hướng, ưu tiên bộc lộ vị trí tổn thương.",
+        "Bước 5 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả."
       ]},
       { tieuDe: "Chi trên (cẳng tay – cổ tay)", items: [
         "Tư thế Superman (nằm sấp, tay giơ cao qua đầu vào giữa gantry).",
@@ -7957,13 +8358,65 @@ window.SOTAY_QUYTRINH = [
     nguon: "Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
   },
   {
+    id: "ct-xuong-chi-tiem",
+    phanHe: "ct-mri", modality: "CT", nhom: "Cơ xương khớp & chi",
+    ten: "Chụp CLVT xương chi có tiêm thuốc cản quang",
+    tuKhoa: ["ct xuong chi co tiem", "u xuong", "u phan mem", "viem xuong", "viem xuong tuy", "chi tren chi duoi", "thi dong mach tinh mach"],
+    thongSo: [
+      { ten: "Phạm vi", giaTri: "Vùng tổn thương, hoặc toàn bộ chiều dài xương / toàn bộ chi" },
+      { ten: "kV / mAs / pitch", giaTri: "120 kV · 150–250 mAs · pitch 0,6–1,375 · vòng quay bóng dưới 1 giây; FOV nhỏ phù hợp vùng thăm khám" },
+      { ten: "Thuốc cản quang", giaTri: "1,5 mL/kg · 3–4 mL/giây; kim tĩnh mạch chi trên bên đối diện tổn thương" },
+      { ten: "Thì chụp", giaTri: "Trước tiêm, thì động mạch và thì tĩnh mạch" },
+      { ten: "Độ dày", giaTri: "Xoắn ốc; trước tiêm 0,5 mm, sau tiêm 1,25–5 mm" },
+      { ten: "Máy", giaTri: "CLVT 64–128 dãy" },
+      { ten: "Thời gian", giaTri: "Khoảng 10–30 phút" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Bệnh lý u xương và phần mềm.",
+        "Viêm xương cấp, mạn tính.",
+        "Một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Không có chống chỉ định.",
+        "Thận trọng: phụ nữ có thai; trẻ nhỏ.",
+        "Thận trọng: tiền sử dị ứng thuốc cản quang (đặc biệt dị ứng thuốc cản quang i-ốt ở lần chụp trước), hen phế quản, suy gan, suy thận."
+      ]},
+      { tieuDe: "Chuẩn bị", items: [
+        "Người thực hiện: bác sĩ CĐHA, kỹ thuật viên hình ảnh, điều dưỡng; bác sĩ / KTV gây mê khi người bệnh không hợp tác (đặc biệt trẻ em).",
+        "Người bệnh: giải thích kỹ để phối hợp; nhịn ăn, uống 4 giờ trước chụp (có thể uống không quá 50 mL nước); quá kích thích, không nằm yên: cho thuốc an thần.",
+        "Thuốc, vật tư: thuốc cản quang i-ốt tan trong nước, máy bơm điện, bơm tiêm máy bơm, kim 18–20G, hộp thuốc và dụng cụ cấp cứu tai biến thuốc cản quang.",
+        "Đường tiêm: kim tĩnh mạch chi trên, bên đối diện tổn thương; một số trường hợp có thể đặt ở tĩnh mạch chi dưới, tĩnh mạch cảnh, tĩnh mạch dưới đòn.",
+        "Hồ sơ: phiếu chỉ định chụp CLVT; hồ sơ bệnh án (nội trú) hoặc kết quả thăm khám lần trước (ngoại trú). Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang. Trẻ em: che chắn bộ phận sinh dục.",
+        "Tư thế: thường nằm ngửa; tư thế chụp các chi giống tư thế chụp động mạch các chi."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Thiết lập: nhập đầy đủ thông tin người bệnh.",
+        "Bước 2 — Chương trình xoắn ốc: lát 0,5 mm trước tiêm, 1,25–5 mm sau tiêm; 120 kV, 150–250 mAs, pitch 0,6–1,375; vòng quay bóng dưới 1 giây; FOV nhỏ phù hợp vùng thăm khám. Thuốc cản quang 1,5 mL/kg, tốc độ 3–4 mL/giây.",
+        "Bước 3 — Chụp định vị hai mặt phẳng đứng dọc và đứng ngang; chụp các lớp cắt ngang trước tiêm, sau tiêm thì động mạch và thì tĩnh mạch.",
+        "Bước 4 — Dựng ảnh bằng phần mềm chuyên dụng (MPR, MIP, VR…) theo các hướng đứng dọc, đứng ngang, 3D; ưu tiên bộc lộ vị trí tổn thương, trên cửa sổ xương và phần mềm.",
+        "Bước 5 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 6 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
+      { tieuDe: "Yêu cầu hình ảnh", items: [
+        "Thấy được các cấu trúc giải phẫu của hệ thống xương chi.",
+        "Phát hiện được tổn thương và đánh giá được tính chất ngấm thuốc cản quang (nếu có)."
+      ]},
+      { tieuDe: "Theo dõi & xử trí tai biến", items: [
+        "Người bệnh không giữ bất động hoặc hình ảnh không rõ nét: có thể phải chụp lại.",
+        "Tai biến thuốc cản quang: xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
+      ]}
+    ],
+    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 228 (xương chi có tiêm thuốc cản quang)"
+  },
+  {
     id: "ct-khop-arthrography",
     phanHe: "ct-mri", modality: "CT", nhom: "Cơ xương khớp & chi",
     ten: "Chụp CLVT khớp có tiêm thuốc cản quang nội khớp (CT Arthrography)",
     tuKhoa: ["ct arthrography", "bom thuoc noi khop", "khop co tiem", "slap", "sun vien", "labral tear", "fai", "tfcc", "ocd", "chop xoay", "fluoroscopy"],
     thongSo: [
       { ten: "Kỹ thuật", giaTri: "Tiêm I-ốt pha loãng vào khoang bao hoạt dịch dưới hướng dẫn màn tăng sáng (Fluoroscopy) / siêu âm, vô trùng tuyệt đối" },
-      { ten: "Pha thuốc", giaTri: "I-ốt 300 mgI/mL pha NaCl / Lidocaine tỷ lệ 1:1–1:2 (tránh quá đậm gây chói mất chi tiết sụn)" },
+      { ten: "Pha thuốc", giaTri: "I-ốt 300 mgI/mL pha NaCl tỷ lệ 1:1–1:2; không cần gây tê (QĐ 622) (tránh quá đậm gây chói mất chi tiết sụn)" },
       { ten: "Thời gian vàng", giaTri: "Chụp CT trong 15–30 phút sau tiêm (sau 30–45 phút thuốc bị màng hoạt dịch hấp thu → mất giá trị chẩn đoán)" },
       { ten: "Cửa sổ", giaTri: "WL 250–350 / WW 1200–1600 (làm dịu chói thuốc, bộc lộ ranh giới sụn)" }
     ],
@@ -7973,6 +8426,14 @@ window.SOTAY_QUYTRINH = [
         "Rách sụn viền ổ cối khớp háng (labral tear), tổn thương va chạm háng – ổ cối (FAI – Cam/Pincer).",
         "Bong sụn khớp bóc tách (Osteochondritis Dissecans – OCD) khớp gối hoặc xương sên.",
         "Rách phức hợp sụn sợi tam giác cổ tay (TFCC), rách dây chằng thuyền – nguyệt."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Đặt người bệnh nằm trên bàn máy X-quang tăng sáng hoặc dưới hướng dẫn siêu âm; sát khuẩn da vùng khớp cần chọc; bác sĩ rửa tay, mặc áo, đi găng, trải toan vô khuẩn.",
+        "Bước 2 — Định vị khe khớp, chọc kim vào ổ khớp (QĐ 622: không cần gây tê).",
+        "Bước 3 — Pha thuốc cản quang với nước muối sinh lý theo tỉ lệ và thể tích phù hợp từng khớp; bơm vào ổ khớp, kiểm soát sự lưu thông của thuốc dưới màn tăng sáng; rút kim, băng vị trí chọc.",
+        "Bước 4 — Chuyển người bệnh sang phòng CT, chụp CLVT khớp theo quy trình chụp khớp thông thường.",
+        "Bước 5 — Xử lý hình ảnh, chuyển lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 6 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
       ]},
       { tieuDe: "Quy trình bơm thuốc & thể tích từng khớp", bang: {
         cols: ["Khớp", "Đường chọc & kim", "Thể tích", "Mục đích"],
@@ -8018,7 +8479,7 @@ window.SOTAY_QUYTRINH = [
     ten: "Chụp CLVT động mạch chủ chậu (CTA động mạch chủ chậu)",
     tuKhoa: ["dm chu chau", "cta chu chau", "phinh dm chu bung", "aaa"],
     thongSo: [
-      { ten: "Máy", giaTri: "CLVT đa dãy (≥ 8 dãy)" },
+      { ten: "Máy", giaTri: "CLVT 64–128 dãy" },
       { ten: "Thuốc đối quang", giaTri: "I-ốt 120 ml, tốc độ 3 ml/s" },
       { ten: "Thì chụp / độ dày", giaTri: "Thì ĐM sau tiêm 20 s; lát 3 mm; tái tạo 0,6–1 mm" },
       { ten: "Cửa sổ", giaTri: "WL +100/WW 350 (hoặc WL +80/WW 500)" }
@@ -8028,7 +8489,16 @@ window.SOTAY_QUYTRINH = [
         "Phình động mạch chủ bụng (kích thước, hình dạng, vị trí so ĐM thận/ngã ba chủ chậu, huyết khối/bóc tách).",
         "Bổ sung siêu âm Doppler; tổng kê trước phẫu thuật/can thiệp nội mạch; cấp cứu phình ĐM chủ đau bụng."
       ]},
-      { tieuDe: "⚠️ Chống chỉ định", items: [ "Suy thận, dị ứng i-ốt, có thai (cân nhắc)." ]},
+      { tieuDe: "⚠️ Thận trọng", items: [ "QĐ 622: không có chống chỉ định. Thận trọng: người bệnh có thai; người bệnh có chống chỉ định dùng thuốc cản quang i-ốt (suy thận, dị ứng i-ốt)." ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Đặt đường truyền tĩnh mạch kim 18G.",
+        "Bước 2 — Chụp định vị.",
+        "Bước 3 — Thì trước tiêm (không tiêm thuốc cản quang): từ D12 đến trần ổ cối, lát cắt 10 mm.",
+        "Bước 4 — Thì động mạch: chụp sau thời điểm bắt đầu tiêm 20 giây, lấy hết túi phình đến động mạch chậu gốc; độ dày lớp cắt 3 mm, khoảng cách lớp cắt bằng độ dày lớp cắt; tái tạo lát mỏng 0,6–1 mm theo hướng đầu – chân; cửa sổ WL +100 / WW 350 hoặc WL +80 / WW 500.",
+        "Bước 5 — Tái tạo hình ảnh động mạch chủ, túi phình, liên quan với động mạch thận và động mạch chậu bằng MPR, MIP, VR, 3D.",
+        "Bước 6 — Chuyển ảnh sang PACS hoặc in phim để bác sĩ đọc kết quả.",
+        "Bước 7 — Theo dõi sau chụp: băng ép chặt chỗ rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Kỹ thuật", items: [
         "Nằm ngửa, tay trên đầu; TM kim 18G; tiêm 120 ml i-ốt 3 ml/s (bơm điện).",
         "Thì trước tiêm: D12 → trần ổ cối, lát 10 mm; thì ĐM 20 s (túi phình → ĐM chậu gốc), lát 3 mm.",
@@ -8058,6 +8528,16 @@ window.SOTAY_QUYTRINH = [
         "Đa chấn thương nặng cần nhanh chóng chẩn đoán vị trí và phân loại tổn thương."
       ]},
       { tieuDe: "⚠️ Chống chỉ định (tương đối)", items: [ "Dị ứng i-ốt, hen; suy gan – thận." ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Chuẩn bị — Nhịn ăn, uống 4 giờ (có thể uống không quá 50 ml nước); bảng kiểm an toàn điện quang; nằm ngửa, đầu về phía khung máy; tầng ngực – bụng đưa tay lên đầu, tầng sọ xuôi tay (không bắt buộc với chấn thương).",
+        "Bước 1 — Thiết lập: nhập đầy đủ thông tin người bệnh; đặt kim luồn TM chi trên, ở chi đối bên nếu có tổn thương tầng ngực (vú, hố nách) để tránh nhiễu thuốc đậm độ cao; nếu đặt ở TM chi dưới, TM dưới đòn, TM cảnh thì phải dùng Bolus timing.",
+        "Bước 1 (thông số) — Thường 120 kV, 130–300 mAs, vòng quay 0,33–0,5 giây, FOV càng nhỏ càng tốt; xoắn ốc liên tục, độ dày bằng khoảng cắt: 5 mm trước tiêm, 1,25–2,5 mm thì động mạch, 2,5–5 mm thì tĩnh mạch cửa.",
+        "Bước 1 (tiêm thuốc) — Tốc độ 3–5 ml/giây, liều 1,5–2 ml/kg; Bolus timing đặt điểm đo tại ĐM chủ ngực, cắt thì động mạch khi đồ thị đạt ~200 HU; hoặc thì động mạch 25–27 giây, thì tĩnh mạch 60 giây sau tiêm.",
+        "Bước 2 — Chụp định vị hai mặt phẳng đứng dọc và đứng ngang; cắt liên tục tầng cổ, ngực, bụng, tiểu khung trước tiêm và sau tiêm 2 thì động mạch, tĩnh mạch (khi chụp tầng sọ hướng dẫn người bệnh xuôi tay).",
+        "Bước 3 — Tái tạo theo mặt phẳng đứng dọc và đứng ngang dày 1,5–3 mm; dựng MPR, MIP, VRT; dựng 3D tùy tổn thương và chỉ định.",
+        "Bước 4 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả.",
+        "Bước 5 — Theo dõi sau chụp: băng ép chặt vị trí rút kim tránh chảy máu; theo dõi phản ứng dị ứng muộn của thuốc cản quang."
+      ]},
       { tieuDe: "Kỹ thuật", items: [
         "Nằm ngửa; tầng ngực – bụng đưa tay lên đầu (tránh nhiễu); tầng sọ xuôi tay; đặt kim 18G (chi đối bên tổn thương ngực).",
         "Cắt liên tục cổ – ngực – bụng – tiểu khung trước tiêm và sau tiêm 2 thì ĐM/TM; dùng Bolus timing tại ĐM chủ ngực.",
@@ -8069,17 +8549,41 @@ window.SOTAY_QUYTRINH = [
   },
   {
     id: "ct-toan-than-da-chan-thuong-khong-tiem",
-    an: true, // ẨN khỏi giao diện cho tới khi có nội dung được duyệt
     phanHe: "ct-mri", modality: "CT", nhom: "Toàn thân",
-    ten: "Chụp CLVT toàn thân không tiêm thuốc",
-    tuKhoa: ["toan than da chan thuong", "pan scan khong tiem", "polytrauma"],
+    ten: "Chụp CLVT toàn thân không tiêm thuốc (tầm soát / đa chấn thương)",
+    tuKhoa: ["toan than khong tiem", "tam soat toan than", "da chan thuong", "polytrauma", "pan scan khong tiem", "whole body ct", "tim di can", "u nguyen phat"],
     thongSo: [
-      { ten: "Thông số", giaTri: "Chờ Trưởng khoa duyệt" }
+      { ten: "Phạm vi", giaTri: "Từ đỉnh sọ đến hết tiểu khung; có thể mở rộng xuống dưới tùy trường hợp" },
+      { ten: "kV / mAs / vòng quay", giaTri: "120 kV · 130–300 mAs · 0,33–0,5 s (tùy người bệnh); FOV càng nhỏ càng tốt" },
+      { ten: "Độ dày", giaTri: "Xoắn ốc liên tục, lát 5 mm (độ dày = khoảng cắt); tái tạo MPR 1,5–3 mm" },
+      { ten: "Máy", giaTri: "CLVT 64–128 dãy" },
+      { ten: "Thời gian", giaTri: "Khoảng 10–30 phút" }
     ],
     noiDung: [
-      { tieuDe: "Ghi chú", items: [ "Thì khảo sát nền không tiêm trong quy trình đa chấn thương. Nội dung kỹ thuật sẽ bổ sung sau khi duyệt." ]}
+      { tieuDe: "Chỉ định", items: [
+        "Tìm tổn thương di căn hoặc xác định tổn thương nguyên phát.",
+        "Đa chấn thương nặng cần nhanh chóng chẩn đoán vị trí và phân loại chính xác các tổn thương.",
+        "Một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Không có chống chỉ định.",
+        "Thận trọng: phụ nữ có thai."
+      ]},
+      { tieuDe: "Chuẩn bị", items: [
+        "Người thực hiện: bác sĩ CĐHA, kỹ thuật viên hình ảnh, điều dưỡng; bác sĩ / KTV gây mê khi người bệnh không hợp tác (đặc biệt trẻ em).",
+        "Người bệnh và người nhà được giải thích kỹ để phối hợp; người bệnh quá kích thích, không nằm yên: cho thuốc an thần.",
+        "Hồ sơ: phiếu chỉ định chụp CLVT; hồ sơ bệnh án (nội trú) hoặc kết quả thăm khám lần trước (ngoại trú).",
+        "Kiểm tra đúng người bệnh, đúng chẩn đoán, đúng vị trí; thực hiện bảng kiểm an toàn điện quang. Trẻ em: che chắn bộ phận sinh dục.",
+        "Tư thế: nằm ngửa, đầu về phía khung máy; tầng ngực – bụng đưa tay lên phía đầu (tránh nhiễu ảnh xương cánh tay), tầng sọ để tay xuôi theo thân (không bắt buộc với người bệnh chấn thương)."
+      ]},
+      { tieuDe: "Các bước tiến hành (theo QĐ 622/BYT)", items: [
+        "Bước 1 — Thiết lập: nhập đầy đủ thông tin người bệnh; kV, mAs, FOV, vòng quay bóng tùy người bệnh, thường 120 kV, 130–300 mAs, vòng quay 0,33–0,5 giây, FOV càng nhỏ càng tốt; cắt xoắn ốc liên tục, độ dày lớp cắt bằng khoảng cắt 5 mm.",
+        "Bước 2 — Chụp định vị hai mặt phẳng đứng dọc và đứng ngang; cắt liên tục tầng cổ, ngực, bụng và tiểu khung không tiêm thuốc; khi cắt đến tầng sọ hướng dẫn người bệnh xuôi tay xuống.",
+        "Bước 3 — Tái tạo ảnh theo mặt phẳng đứng dọc và đứng ngang, dày 1,5–3 mm; dựng MPR, MIP, VRT; dựng 3D tùy tổn thương và chỉ định.",
+        "Bước 4 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả."
+      ]}
     ],
-    nguon: "QUY TRÌNH CLVT KHOA CDHA BVHVGL.docx"
+    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 231 (tầm soát toàn thân không tiêm thuốc cản quang)"
   },
 
   /* ============================================================ */
