@@ -78,7 +78,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-co-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotsong-co-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 85, 88 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -131,7 +131,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-co-divat-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotsong-co-divat-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 86, 153 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -189,7 +189,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-dotsong-co-c1c2-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-dotsong-co-c1c2-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 91 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -245,7 +245,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-co-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotsong-co-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 86, 88 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -301,7 +301,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-co-chech-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-cotsong-co-chech-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 87, 89 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -361,7 +361,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-co-cuingua-ct2.png", caption: "Chiều thế — ngửa tối đa" },
       { src: "images/xq/xq-cotsong-co-cuingua-phim.png", caption: "Phim đạt yêu cầu (cúi & ngửa)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 90 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -413,7 +413,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-nguc-thang-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-cotsong-nguc-thang-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 92, 94 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -466,7 +466,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-nguc-nghieng-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-cotsong-nguc-nghieng-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 93, 94 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -522,7 +522,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-nguc-chech-ct2.png", caption: "Chiều thế — đứng chếch" },
       { src: "images/xq/xq-cotsong-nguc-chech-phim.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 95 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -576,7 +576,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-tl-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotsong-tl-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 96, 98 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -630,7 +630,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-tl-nghieng-ct2.png", caption: "Chiều thế — minh hoạ góc tia 5° về chân" },
       { src: "images/xq/xq-cotsong-tl-nghieng-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 97, 98 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -683,7 +683,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-tl-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotsong-tl-chech-phim2.png", caption: "Phim đạt yêu cầu (chú thích — “chó Scottie”)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 99, 100 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -737,7 +737,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotsong-tl-gapuon-ct.png", caption: "Chiều thế — gập & ưỡn" },
       { src: "images/xq/xq-cotsong-tl-gapuon-phim.png", caption: "Phim đạt yêu cầu (gập & ưỡn)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 101 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -788,7 +788,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-xuongcung-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-xuongcung-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 103 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -839,7 +839,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-xuongcut-thang-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-xuongcut-thang-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 103 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -891,7 +891,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cungcut-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cungcut-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương III: Kỹ thuật chụp cột sống · QĐ 622/QĐ-BYT, QT 103 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* ===================================================================== */
@@ -949,7 +949,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-suon-ap-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-suon-ap-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1000,7 +1000,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-suon-pa-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-suon-pa-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1058,7 +1058,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-suon-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-suon-chech-phim2.png", caption: "Phim đạt yêu cầu (dưới cơ hoành)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1108,7 +1108,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-xuonguc-chech-ct.png", caption: "Chiều thế & hướng tia (RAO)" },
       { src: "images/xq/xq-xuonguc-chech-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 146, 148 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1162,7 +1162,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-xuonguc-nghieng-ct2.png", caption: "Chiều thế — nằm nghiêng" },
       { src: "images/xq/xq-xuonguc-nghieng-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 147, 148 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1213,7 +1213,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-ucdon-pa-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-ucdon-pa-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 149, 151 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1262,7 +1262,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-ucdon-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-ucdon-chech-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 150, 151 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1318,7 +1318,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-nguc-pa-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-nguc-pa-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 143 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1368,7 +1368,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/xq/xq-nguc-ap-ct.png", caption: "Chiều thế & hướng tia (nằm ngửa)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 143, 157 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1421,7 +1421,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-nguc-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-nguc-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 144 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1475,7 +1475,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-nguc-dinhuon-ct2.png", caption: "Chiều thế — nằm" },
       { src: "images/xq/xq-nguc-dinhuon-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 152 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1530,7 +1530,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-nguc-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-nguc-chech-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực"
+    nguon: "Kỹ thuật chụp X-quang 2 — Chương IV: Kỹ thuật chụp lồng ngực · QĐ 622/QĐ-BYT, QT 145 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* ---------------------------------------------------------------- X-QUANG */
@@ -1563,7 +1563,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-so-moc2.png", caption: "Mốc giải phẫu — nhìn thẳng" },
       { src: "images/xq/xq-so-moc3.png", caption: "Đường định vị hộp sọ" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1618,7 +1618,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-so-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-so-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang · QĐ 622/QĐ-BYT, QT 62, 63 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1674,7 +1674,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-so-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-so-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang · QĐ 622/QĐ-BYT, QT 62, 64 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* ------------------------------------------------- X-QUANG CHI TRÊN --- */
@@ -1729,7 +1729,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-bantay-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-bantay-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 122, 124 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1779,7 +1779,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-bantay-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-bantay-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 123, 124 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1828,7 +1828,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-bantay-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-bantay-chech-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cotay-thang",
@@ -1879,7 +1879,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotay-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotay-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 121 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1928,7 +1928,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotay-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotay-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 121 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -1980,7 +1980,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotay-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotay-chech-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 121 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2037,7 +2037,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cotay-xuong-thuyen-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cotay-xuong-thuyen-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 121 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cangtay-thang",
@@ -2086,7 +2086,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cangtay-thang-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-cangtay-thang-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 118, 120 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2138,7 +2138,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cangtay-nghieng-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-cangtay-nghieng-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 119, 120 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2191,7 +2191,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-khuyu-truocsau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-khuyu-truocsau-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 115, 116 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2245,7 +2245,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-khuyu-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-khuyu-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 116 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-canhtay-truocsau",
@@ -2298,7 +2298,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-canhtay-truocsau-ct.jpg", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-canhtay-truocsau-phim.jpg", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 112, 114 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2347,7 +2347,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-canhtay-nghieng-ct.jpg", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-canhtay-nghieng-phim.jpg", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 113, 114 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-vai-truocsau-thang",
@@ -2397,7 +2397,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-vai-truocsau-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-vai-truocsau-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 108 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2451,7 +2451,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-vai-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-vai-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 109 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2506,7 +2506,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-vai-y-view-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" },
       { src: "images/xq/xq-vai-y-view-phim3.png", caption: "Phim đạt yêu cầu (3)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 109 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2553,7 +2553,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-xuong-don-ct2.png", caption: "Chiều thế (2)" },
       { src: "images/xq/xq-xuong-don-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 107 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2604,7 +2604,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-xuong-ba-vai-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-xuong-ba-vai-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương I: Kỹ thuật chụp chi trên · QĐ 622/QĐ-BYT, QT 111 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   /* ------------------------------------------------- X-QUANG CHI DƯỚI --- */
   {
@@ -2656,7 +2656,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-banchan-truocsau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-banchan-truocsau-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 136 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2709,7 +2709,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-banchan-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-banchan-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 136 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2761,7 +2761,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-banchan-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-banchan-chech-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 136 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2810,7 +2810,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-got-truocsau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-got-truocsau-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 137, 139 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2861,7 +2861,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-got-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-got-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 138, 139 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cochan-truocsau",
@@ -2910,7 +2910,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cochan-truocsau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cochan-truocsau-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 135 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -2961,7 +2961,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cochan-chech-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cochan-chech-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 135 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3012,7 +3012,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cochan-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cochan-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 135 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cangchan-truocsau",
@@ -3061,7 +3061,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cangchan-truocsau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-cangchan-truocsau-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 132, 134 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cangchan-nghieng",
@@ -3109,7 +3109,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cangchan-nghieng-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-cangchan-nghieng-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 133, 134 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-goi-truocsau",
@@ -3160,7 +3160,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-goi-truocsau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-goi-truocsau-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 130 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-goi-nghieng",
@@ -3215,7 +3215,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-goi-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-goi-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 130 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-goi-chiuluc",
@@ -3262,7 +3262,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-goi-chiuluc-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-goi-chiuluc-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 130 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-goi-settegast",
@@ -3311,7 +3311,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-goi-settegast-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-goi-settegast-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Chương II: Kỹ thuật chụp chi dưới · QĐ 622/QĐ-BYT, QT 131 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3366,7 +3366,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-dui-truocsau-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-dui-truocsau-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 5: Xương đùi"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 5: Xương đùi · QĐ 622/QĐ-BYT, QT 127, 129 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3421,7 +3421,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-dui-nghieng-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-dui-nghieng-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 5: Xương đùi"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 5: Xương đùi · QĐ 622/QĐ-BYT, QT 128, 129 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3475,7 +3475,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-dui-nghieng-gan-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-dui-nghieng-gan-phim2.png", caption: "Phim đạt yêu cầu (chú thích giải phẫu)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 5: Xương đùi"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 5: Xương đùi · QĐ 622/QĐ-BYT, QT 128, 129 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3532,7 +3532,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-khungchau-truocsau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-khungchau-truocsau-phim2.png", caption: "Phim đạt yêu cầu (chú thích giải phẫu)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng · QĐ 622/QĐ-BYT, QT 106, 125 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3587,7 +3587,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-hang-truocsau-phim.png", caption: "Phim đạt yêu cầu (có dụng cụ chỉnh hình)" },
       { src: "images/xq/xq-hang-truocsau-phim2.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng · QĐ 622/QĐ-BYT, QT 125 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3644,7 +3644,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-hang-chanech-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-hang-chanech-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng · QĐ 622/QĐ-BYT, QT 126 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3697,7 +3697,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-hang-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-hang-nghieng-phim2.png", caption: "Phim đạt yêu cầu (bên đối diện)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng"
+    nguon: "Kỹ thuật X-quang thông thường 1 — Bài 6: Khung chậu và khớp háng · QĐ 622/QĐ-BYT, QT 126 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* -------------------------------------------------- X-QUANG SỌ – MẶT --- */
@@ -3754,7 +3754,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-blondeau-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-blondeau-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang · QĐ 622/QĐ-BYT, QT 70 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3810,7 +3810,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-so-hirtz-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-so-hirtz-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang · QĐ 622/QĐ-BYT, QT 71 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3862,7 +3862,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-xuong-chinh-mui-ct.png", caption: "Chiều thế & hướng tia" },
       { src: "images/xq/xq-xuong-chinh-mui-phim.png", caption: "Phim đạt yêu cầu" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 5: Kỹ thuật chụp xương mũi, răng"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 5: Kỹ thuật chụp xương mũi, răng · QĐ 622/QĐ-BYT, QT 73 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -3917,7 +3917,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-khop-thai-duong-ham-phim.png", caption: "Phim đạt yêu cầu (ngậm & há)" },
       { src: "images/xq/xq-khop-thai-duong-ham-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 1: Kỹ thuật chụp sọ, mặt, xoang · QĐ 622/QĐ-BYT, QT 77 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* ------------------------------------------------------- X-QUANG RĂNG --- */
@@ -3976,7 +3976,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-rang-toan-canh-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-rang-toan-canh-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 5: Kỹ thuật chụp xương mũi, răng"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Bài 5: Kỹ thuật chụp xương mũi, răng · QĐ 622/QĐ-BYT, QT 82 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* -------------------------------------- X-QUANG LỒNG NGỰC – BỤNG ------- */
@@ -4032,7 +4032,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-o-bung-thang-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-o-bung-thang-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Chương II: Kỹ thuật chụp bụng không chuẩn bị"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Chương II: Kỹ thuật chụp bụng không chuẩn bị · QĐ 622/QĐ-BYT, QT 155 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -4087,7 +4087,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-o-bung-nam-nghieng-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-o-bung-nam-nghieng-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Chương II: Kỹ thuật chụp bụng không chuẩn bị"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Chương II: Kỹ thuật chụp bụng không chuẩn bị · QĐ 622/QĐ-BYT, QT 155 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   {
@@ -4138,7 +4138,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-he-tiet-nieu-phim.png", caption: "Phim đạt yêu cầu" },
       { src: "images/xq/xq-he-tiet-nieu-phim2.png", caption: "Phim đạt yêu cầu (chú thích)" }
     ],
-    nguon: "Kỹ thuật X-quang thông thường 3 — Chương II: Kỹ thuật chụp bụng không chuẩn bị"
+    nguon: "Kỹ thuật X-quang thông thường 3 — Chương II: Kỹ thuật chụp bụng không chuẩn bị · QĐ 622/QĐ-BYT, QT 155 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* ---- X-QUANG XƯƠNG SƯỜN – ỨC – ỨC ĐÒN (Tập 2) ---- */
@@ -4256,7 +4256,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-thuc-quan-4-ct.jpg", caption: "Tư thế 4 — LAO 35–40°" },
       { src: "images/xq/xq-thuc-quan-4-phim.jpg", caption: "Tư thế 4 — LAO 35–40°" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 12"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 12 · QĐ 622/QĐ-BYT, QT 162 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-da-day-ta-trang",
@@ -4376,7 +4376,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-da-day-5-ct.jpg", caption: "Tư thế 5 — AP nằm ngửa" },
       { src: "images/xq/xq-da-day-5-phim.jpg", caption: "Tư thế 5 — AP nằm ngửa" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 12"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 12 · QĐ 622/QĐ-BYT, QT 162 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ruot-non",
@@ -4469,7 +4469,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-ruot-non-1-phim2.jpg", caption: "Tư thế 1 — PA nằm sấp theo thời gian — 1 giờ" },
       { src: "images/xq/xq-ruot-non-2-phim.jpg", caption: "Tư thế 2 — Chụp khu trú hồi manh tràng (soi chiếu, thường kèm)" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13 · QĐ 622/QĐ-BYT, QT 163 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-dai-trang",
@@ -4660,7 +4660,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-dai-trang-10-ct.jpg", caption: "Tư thế 10 — PA chếch chân / RAO chếch chân butterfly" },
       { src: "images/xq/xq-dai-trang-10-phim.jpg", caption: "Tư thế 10 — PA chếch chân / RAO chếch chân butterfly" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 13 · QĐ 622/QĐ-BYT, QT 164 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-uiv",
@@ -4801,7 +4801,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-uiv-5-ct.jpg", caption: "Tư thế 5 — AP có ép niệu quản" },
       { src: "images/xq/xq-uiv-5-phim.jpg", caption: "Tư thế 5 — AP có ép niệu quản" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14 · QĐ 622/QĐ-BYT, QT 172 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-nieu-dao-bang-quang",
@@ -4912,7 +4912,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-bq-4-phim2.jpg", caption: "Tư thế 4 — Lúc đi tiểu (VCUG): RPO 30° (nam) / AP (nữ) — nữ" },
       { src: "images/xq/xq-bq-5-phim.jpg", caption: "Tư thế 5 — Niệu đạo ngược dòng ở nam (RPO 30°)" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14 · QĐ 622/QĐ-BYT, QT 175 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-nieu-quan-be-than-nguoc-dong",
@@ -4974,7 +4974,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-nieu-quan-nd-1-ct.jpg", caption: "Tư thế 1 — tư thế sản khoa cải tiến (phòng mổ)" },
       { src: "images/xq/xq-nieu-quan-nd-2-phim.jpg", caption: "Bể thận ngược dòng — ống thông trong niệu quản phải" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 14 · QĐ 622/QĐ-BYT, QT 174 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-tc-vtc",
@@ -5064,7 +5064,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-tc-vtc-phim-tu-cung.jpg", caption: "Thuốc làm đầy buồng tử cung" },
       { src: "images/xq/xq-tc-vtc-phim-trao.jpg", caption: "Thuốc qua vòi, tràn ổ phúc mạc" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 19"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 19 · QĐ 622/QĐ-BYT, QT 170 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-nguyen-tac",
@@ -5183,7 +5183,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-nt-4-ct.jpg", caption: "Nghi chấn thương cột sống: đặt tấm nhận ảnh thấp hơn mặt bàn" },
       { src: "images/xq/xq-cth-nt-5-ct.jpg", caption: "Kiểm tra sau nắn – bó bột: PA cẳng tay – cổ tay" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 157 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-nguc",
@@ -5232,7 +5232,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-nguc-2-ct.jpg", caption: "Tư thế 2 — AP nửa ngồi tại giường" },
       { src: "images/xq/xq-cth-nguc-3-ct.jpg", caption: "Tư thế 3 — Nằm nghiêng, tia ngang" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 143, 157 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-uc-suon",
@@ -5284,7 +5284,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-uc-3-ct2.jpg", caption: "Tư thế 3 — AP xương sườn dưới cơ hoành" },
       { src: "images/xq/xq-cth-uc-4-ct.jpg", caption: "Tư thế 4 — Thay thế: tia chếch 30–40° khi BN bất động" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 146, 147, 148 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-bung",
@@ -5328,7 +5328,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-bung-2-ct.jpg", caption: "Tư thế 2 — Nằm nghiêng trái, tia ngang" },
       { src: "images/xq/xq-cth-bung-3-ct.jpg", caption: "Tư thế 3 — Nằm ngửa tia ngang trước giá chụp đứng" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 155, 157 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-ban-tay",
@@ -5370,7 +5370,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-tay-4-ct.jpg", caption: "Tư thế 4 — PA ngón cái" },
       { src: "images/xq/xq-cth-tay-4-ct2.jpg", caption: "Tư thế 4 — Nghiêng ngón cái (chếch tia)" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 121, 122, 123, 124 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-cang-tay",
@@ -5411,7 +5411,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-cangtay-3-phim.jpg", caption: "PA cổ tay bó bột sợi thủy tinh" },
       { src: "images/xq/xq-cth-cangtay-3-phim2.jpg", caption: "Nghiêng cổ tay bó bột sợi thủy tinh" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 118, 119, 120, 121 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-khuyu",
@@ -5456,7 +5456,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-khuyu-3-ct.jpg", caption: "Tư thế 3 — Coyle chỏm xương quay: gấp 90°, tia 45° về vai" },
       { src: "images/xq/xq-cth-khuyu-4-ct.jpg", caption: "Tư thế 4 — Coyle mỏm vẹt: gấp 80°, tia 45° ra xa vai" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 115, 116, 117 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-canh-tay",
@@ -5501,7 +5501,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-canhtay-2-ct.jpg", caption: "Tư thế 2 — Nghiêng 1/3 giữa – dưới" },
       { src: "images/xq/xq-cth-canhtay-3-ct.jpg", caption: "Tư thế 3 — Nghiêng xuyên ngực đầu trên" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 112, 113, 114 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-vai",
@@ -5544,7 +5544,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-vai-4-ct.jpg", caption: "Tư thế 4 — AP xương đòn, tia vuông góc" },
       { src: "images/xq/xq-cth-vai-4-ct2.jpg", caption: "Tư thế 4 — AP chếch xương đòn, tia 15–30° lên đầu" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 107, 108, 109, 110, 111 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-ban-chan",
@@ -5582,7 +5582,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-banchan-2-ct.jpg", caption: "Tư thế 2 — Chếch bàn chân, tia chếch 30–40°" },
       { src: "images/xq/xq-cth-banchan-3-ct.jpg", caption: "Tư thế 3 — Nghiêng bàn chân / xương gót, tia ngang" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 136 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-co-chan-cang-chan",
@@ -5630,7 +5630,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-cochan-4-ct.jpg", caption: "Tư thế 4 — AP cẳng chân" },
       { src: "images/xq/xq-cth-cochan-5-ct.jpg", caption: "Tư thế 5 — Nghiêng cẳng chân tia ngang" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 132, 133, 134, 135 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-goi",
@@ -5664,7 +5664,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-goi-2-ct.jpg", caption: "Tư thế 2 — Nghiêng gối tia ngang" },
       { src: "images/xq/xq-cth-goi-3-ct.jpg", caption: "Tư thế 3 — Chếch trong gối, tia chếch 45°" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 130 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-chau-hang-dui",
@@ -5715,7 +5715,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-chau-4-ct.jpg", caption: "Tư thế 4 — Danelius-Miller tại giường" },
       { src: "images/xq/xq-cth-chau-4-phim.jpg", caption: "Nghiêng trục háng Danelius-Miller" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 106, 125, 126, 127, 128, 129 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-cs-co",
@@ -5774,7 +5774,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-csco-6-ct.jpg", caption: "Tư thế 6 — Chếch chấn thương: tia 45° ngang + 15° lên đầu" },
       { src: "images/xq/xq-cth-csco-6-phim.jpg", caption: "AP chếch trục chấn thương CS cổ" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 85, 86, 87, 88, 89, 91 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-cs-nguc-tl",
@@ -5824,7 +5824,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-cstl-4-ct.jpg", caption: "Tư thế 4 — AP CS thắt lưng" },
       { src: "images/xq/xq-cth-cstl-5-ct.jpg", caption: "Tư thế 5 — Nghiêng CS thắt lưng tia ngang" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 92, 93, 94, 96, 97, 98 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-so",
@@ -5879,7 +5879,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-so-4-phim.jpg", caption: "Towne chấn thương 30° so với OML" },
       { src: "images/xq/xq-cth-so-4-phim2.jpg", caption: "Towne chấn thương góc < 30° (lưng yên chiếu trên lỗ chẩm)" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 62, 63, 64 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-cth-mat-ham",
@@ -5943,7 +5943,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-cth-mat-6-ct.jpg", caption: "Tư thế 6 — Chếch trục hàm tia ngang 25–30° lên đầu" },
       { src: "images/xq/xq-cth-mat-6-phim.jpg", caption: "Chếch trục hàm — gãy thân xương hàm trái" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 15 · QĐ 622/QĐ-BYT, QT 65, 70, 72 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-nguyen-tac",
@@ -6069,7 +6069,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-nt-che-sinh-duc.jpg", caption: "Tấm che tuyến sinh dục tiếp xúc" },
       { src: "images/xq/xq-te-nt-ao-chi.jpg", caption: "Áo chì và găng chì cho cha mẹ giữ trẻ" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-nguc",
@@ -6127,7 +6127,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-nguc-4-ct.jpg", caption: "Tư thế 4 — Nghiêng trái đứng với Pigg-O-Stat" },
       { src: "images/xq/xq-te-nguc-4-phim.jpg", caption: "Nghiêng ngực trẻ em" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 143, 144 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-chi-tren",
@@ -6180,7 +6180,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-chitren-3-phim.jpg", caption: "PA bàn tay trẻ 9 tuổi" },
       { src: "images/xq/xq-te-chitren-3-phim2.jpg", caption: "Chếch bàn tay trẻ 9 tuổi (không kê xốp — che khớp liên đốt)" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 114, 116, 120, 121, 124 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-chi-duoi",
@@ -6236,7 +6236,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-chiduoi-5-ct.jpg", caption: "Tư thế 5 — AP bàn chân" },
       { src: "images/xq/xq-te-chiduoi-5-ct2.jpg", caption: "Tư thế 5 — Nghiêng bàn chân" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 126, 134, 136 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-chau-hang",
@@ -6280,7 +6280,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-chau-2-phim.jpg", caption: "Nghiêng ếch hai háng (bé trai; tấm che hơi cao)" },
       { src: "images/xq/xq-te-chau-1-phim2.jpg", caption: "Loạn sản khớp háng" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 106, 125, 126 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-so",
@@ -6318,7 +6318,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-so-2-ct2.jpg", caption: "Tư thế 2 — Nghiêng sọ tia ngang với Tam-em board" },
       { src: "images/xq/xq-te-so-2-phim.jpg", caption: "Nghiêng sọ" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 62, 63, 64 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-bung",
@@ -6376,7 +6376,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-bung-4-ct.jpg", caption: "Tư thế 4 — Nằm ngửa tia ngang" },
       { src: "images/xq/xq-te-bung-4-phim.jpg", caption: "Nằm ngửa tia ngang — viêm ruột hoại tử ở trẻ sơ sinh" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 155 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-thuc-quan-da-day",
@@ -6427,7 +6427,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-ugi-chech-ct.jpg", caption: "Đặt trẻ tư thế chếch chuẩn bị chiếu" },
       { src: "images/xq/xq-te-ugi-ruot-non-phim.jpg", caption: "Ruột non 45 phút sau uống baryt" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 162, 163 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-te-vcug",
@@ -6486,7 +6486,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/xq/xq-te-vcug-phim.jpg", caption: "VCUG AP và chếch — trào ngược hai thận (bé trai 16 ngày tuổi)" },
       { src: "images/xq/xq-te-vcug-phim2.jpg", caption: "VCUG nhiều tư thế — trào ngược hai thận, rõ nhất thì đi tiểu" }
     ],
-    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16"
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy, Ch. 16 · QĐ 622/QĐ-BYT, QT 175 · Quy trình kỹ thuật X-quang — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -6511,7 +6511,7 @@ window.SOTAY_QUYTRINH = [
         "Dải thường gặp (DR, có lưới): ngực PA 110–125 kVp · bụng/cột sống thắt lưng 75–90 kVp · khung chậu/háng 75–85 kVp · sọ 75–85 kVp · xương chi 55–70 kVp (không lưới nếu < 10 cm) · bàn tay/bàn chân 50–60 kVp."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-mas",
@@ -6528,7 +6528,7 @@ window.SOTAY_QUYTRINH = [
         "Tăng mAs: phim đen hơn, giảm nhiễu lượng tử (quantum mottle) nhưng tăng liều."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-sid-oid",
@@ -6547,7 +6547,7 @@ window.SOTAY_QUYTRINH = [
         "Định luật bình phương nghịch đảo: tăng SID gấp đôi → cường độ giảm 4 lần → phải tăng mAs 4 lần để giữ độ đen."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-grid",
@@ -6569,7 +6569,7 @@ window.SOTAY_QUYTRINH = [
         "Off-focus: sai khoảng cách SID quy định của lưới hội tụ."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-tieu-diem",
@@ -6588,7 +6588,7 @@ window.SOTAY_QUYTRINH = [
         "Hiệu ứng gót Anode: chùm tia yếu phía Anode, mạnh phía Cathode → đặt phần cơ thể DÀY về phía Cathode (vd gốc đùi phía Cathode, gối phía Anode)."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-aec",
@@ -6605,7 +6605,7 @@ window.SOTAY_QUYTRINH = [
         "Tại bàn điều khiển: tick chọn đúng ô buồng (trái–giữa–phải) tương ứng cơ quan."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-collimation",
@@ -6622,7 +6622,7 @@ window.SOTAY_QUYTRINH = [
         "Khép cửa sổ chì là cách giảm DAP (tích số liều–diện tích) hiệu quả nhất."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-loc-tia",
@@ -6639,7 +6639,7 @@ window.SOTAY_QUYTRINH = [
         "HVL = độ dày vật liệu giảm một nửa cường độ chùm tia; dùng đánh giá chất lượng chùm tia khi kiểm định."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-chat-luong-anh",
@@ -6658,7 +6658,7 @@ window.SOTAY_QUYTRINH = [
         "MTF: độ trung thực tương phản theo kích thước chi tiết (dùng QA/QC); lý tưởng 1,0."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-ei-di",
@@ -6676,7 +6676,7 @@ window.SOTAY_QUYTRINH = [
         "Mỗi hãng có chuẩn EI khác nhau (Agfa S-value & Fuji/Konica S-number tỷ lệ nghịch; Carestream IgM tỷ lệ thuận)."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-anh-so",
@@ -6694,7 +6694,7 @@ window.SOTAY_QUYTRINH = [
         "LUT (bảng tham chiếu) định hình tương phản theo bộ phận — chọn sai quy trình (vd chụp ngực chọn menu bụng) sẽ áp sai LUT, ảnh xấu."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-tuong-tac-tia",
@@ -6710,7 +6710,7 @@ window.SOTAY_QUYTRINH = [
         "Hiệu ứng quang điện: hấp thụ toàn phần — TẠO tương phản (xương hấp thụ nhiều → trắng); tăng quang điện đồng nghĩa tăng liều hấp thụ."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-sinh-tia",
@@ -6728,7 +6728,7 @@ window.SOTAY_QUYTRINH = [
         "Bức xạ đặc trưng: electron lớp ngoài lấp chỗ trống lớp K, phát tia X bước sóng cố định."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-hinh-hoc",
@@ -6745,7 +6745,7 @@ window.SOTAY_QUYTRINH = [
         "Penumbra (mờ viền) giảm khi tiêu điểm nhỏ + SID dài + OID ngắn; Umbra là vùng bóng nét cần tối đa hóa."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-lieu-an-toan",
@@ -6766,7 +6766,7 @@ window.SOTAY_QUYTRINH = [
         "Rò rỉ: không ôm sát tay vào đầu bóng khi máy phát tia."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-cr-dr",
@@ -6785,7 +6785,7 @@ window.SOTAY_QUYTRINH = [
         "TFT: mảng bóng bán dẫn định hình pixel; rất dễ nứt nếu rơi mâm → tạo xảo ảnh chết điểm vĩnh viễn."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "xq-ts-he-thong-so",
@@ -6806,7 +6806,7 @@ window.SOTAY_QUYTRINH = [
         "Tự ý (tay chân, hô hấp): ra lệnh nín thở rõ ràng, cố định bằng bao cát/dây đai cho trẻ em."
       ]}
     ],
-    nguon: "Từ điển X-quang – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Bontrager & Lampignano — Textbook of Radiographic Positioning and Related Anatomy · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
 
   /* ------------------------------------------------------------------- CT */
@@ -6864,7 +6864,7 @@ window.SOTAY_QUYTRINH = [
         "Cứng hóa chùm tia hố sau: dùng WW rộng 140–200 hoặc phần mềm giảm xảo ảnh. Thể tích bán phần: cắt lát mỏng."
       ]}
     ],
-    nguon: "Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 179 · Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-so-nao-tiem",
@@ -6904,7 +6904,7 @@ window.SOTAY_QUYTRINH = [
         "Cửa sổ nhu mô (WL 35–40 / WW 70–100) kết hợp mô mềm; cửa sổ xương khi cần (WL 350–500 / WW 1200–2500)."
       ]}
     ],
-    nguon: "Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 180 · Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ham-mat-khong-tiem",
@@ -6950,7 +6950,7 @@ window.SOTAY_QUYTRINH = [
         "Tái tạo đa mặt phẳng (MPR) và bề mặt 3D VRT giúp đánh giá toàn diện hình thái gãy xương trong chấn thương phức tạp."
       ]}
     ],
-    nguon: "Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 185 · Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ham-mat-tiem",
@@ -6984,7 +6984,7 @@ window.SOTAY_QUYTRINH = [
         "MPR + 3D VRT khối xương mặt hỗ trợ phẫu thuật tạo hình, răng hàm mặt."
       ]}
     ],
-    nguon: "Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 186 · Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-tai-xuong-da-khong-tiem",
@@ -7027,7 +7027,7 @@ window.SOTAY_QUYTRINH = [
         ]
       }}
     ],
-    nguon: "Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 188 · Cẩm nang CLVT sọ não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-mach-mau-nao",
@@ -7088,7 +7088,7 @@ window.SOTAY_QUYTRINH = [
         "Phụ nữ có thai (chỉ khi cấp cứu đe dọa tính mạng, che chắn bụng)."
       ]}
     ],
-    nguon: "Cẩm nang CLVT mạch máu não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 183 · Cẩm nang CLVT mạch máu não – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-mach-chi-duoi",
@@ -7137,7 +7137,7 @@ window.SOTAY_QUYTRINH = [
         "Đoạn mạch nhỏ cẳng chân & bàn chân bắt buộc đánh giá trên MPR dọc theo lòng mạch."
       ]}
     ],
-    nguon: "Cẩm nang CLVT mạch máu chi – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 230 · Cẩm nang CLVT mạch máu chi – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-mach-chi-tren",
@@ -7181,7 +7181,7 @@ window.SOTAY_QUYTRINH = [
         "Tái tạo lát mỏng 0.625 mm; dựng hình MIP và 3D VRT cây mạch máu toàn bộ tay."
       ]}
     ],
-    nguon: "Cẩm nang CLVT mạch máu chi – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 229 · Cẩm nang CLVT mạch máu chi – hàm mặt – tai xương đá — Khoa CĐHA BVHVGL"
   },
 
   /* CT — CỘT SỐNG (cổ · ngực · thắt lưng–cùng · Spinal CTA) + MẠCH MÁU NGỰC (Cẩm nang kỹ thuật CLVT) */
@@ -7247,7 +7247,7 @@ window.SOTAY_QUYTRINH = [
         "Khóa diện khớp 2 bên (Bilateral Locked Facets): gập cổ quá mức, diện khớp 'cài nhau' hẹp nặng ống sống."
       ]}
     ],
-    nguon: "Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 218 · Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-cs-co-tiem",
@@ -7279,7 +7279,7 @@ window.SOTAY_QUYTRINH = [
         "Tổn thương mạch máu tủy (rò màng cứng, AVM) → xem mục 'Chụp CLVT mạch máu tủy sống (Spinal CTA)'."
       ]}
     ],
-    nguon: "Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 219 · Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-cs-nguc-khong-tiem",
@@ -7336,7 +7336,7 @@ window.SOTAY_QUYTRINH = [
         "Di căn: phân biệt tiêu xương (lytic) / xơ xương (blastic) / hỗn hợp."
       ]}
     ],
-    nguon: "Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 220 · Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-cs-nguc-tiem",
@@ -7368,7 +7368,7 @@ window.SOTAY_QUYTRINH = [
         "Tổn thương mạch máu tủy → xem mục 'Chụp CLVT mạch máu tủy sống (Spinal CTA)'."
       ]}
     ],
-    nguon: "Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 221 · Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-cs-tl-khong-tiem",
@@ -7425,7 +7425,7 @@ window.SOTAY_QUYTRINH = [
         "Hẹp ống sống & lỗ ghép: phì đại diện khớp, dày dây chằng vàng, chồi xương mâm sụn (đường kính trước–sau < 10–12 mm)."
       ]}
     ],
-    nguon: "Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 222 · Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-cs-tl-tiem",
@@ -7457,7 +7457,7 @@ window.SOTAY_QUYTRINH = [
         "Tổn thương mạch máu tủy → xem mục 'Chụp CLVT mạch máu tủy sống (Spinal CTA)'."
       ]}
     ],
-    nguon: "Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 223 · Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-mach-mau-tuy",
@@ -7485,7 +7485,7 @@ window.SOTAY_QUYTRINH = [
         "MIP mỏng 3–5 mm và 3D VRT có trừ xương để bộc lộ mạng động mạch tủy, động mạch rễ và cuống rò màng cứng."
       ]}
     ],
-    nguon: "Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Cẩm nang CLVT cột sống — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-dm-chu-nguc",
@@ -7541,7 +7541,7 @@ window.SOTAY_QUYTRINH = [
         "Đậm độ lòng ĐMC > 300 HU (lý tưởng 350–400), ngấm đồng nhất từ gốc đến ngã ba chậu; không xảo ảnh co bóp gốc ĐMC lên."
       ]}
     ],
-    nguon: "Cẩm nang CLVT động mạch chủ ngực & động mạch phổi — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 202 · Cẩm nang CLVT động mạch chủ ngực & động mạch phổi — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ref-ctpa",
@@ -7595,7 +7595,7 @@ window.SOTAY_QUYTRINH = [
         "Đạt chuẩn: đậm độ thân ĐM phổi > 250 HU (lý tưởng > 350), ngấm đến hạ phân thùy cấp 4–5; tim phải & TMC trên đã rửa sạch; không xảo ảnh thở đáy phổi."
       ]}
     ],
-    nguon: "Cẩm nang CLVT động mạch chủ ngực & động mạch phổi — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 201 · Cẩm nang CLVT động mạch chủ ngực & động mạch phổi — Khoa CĐHA BVHVGL"
   },
 
   /* CT — ĐỘNG MẠCH VÀNH · HỆ TIẾT NIỆU · LỒNG NGỰC & LDCT (Cẩm nang kỹ thuật CLVT) */
@@ -7643,7 +7643,7 @@ window.SOTAY_QUYTRINH = [
         "Agatston tính trên tổn thương vôi hóa đậm độ > 130 HU, diện tích ≥ 1 mm² (≥ 3 pixel liên tiếp)."
       ]}
     ],
-    nguon: "Cẩm nang CLVT động mạch vành — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 204 · Cẩm nang CLVT động mạch vành — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-dm-vanh",
@@ -7702,7 +7702,7 @@ window.SOTAY_QUYTRINH = [
         "Đậm độ thất trái & ĐM vành > 350 HU (tối thiểu > 250–300); thuốc đồng nhất tim trái, tim phải đã thoát sạch; mạch vành giãn rộng; không xảo ảnh cử động hô hấp / tim."
       ]}
     ],
-    nguon: "Cẩm nang CLVT động mạch vành — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 203 · Cẩm nang CLVT động mạch vành — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-he-tiet-nieu-thuong-quy",
@@ -7745,7 +7745,7 @@ window.SOTAY_QUYTRINH = [
         "Tư thế nằm sấp bổ sung: sỏi kẹt lỗ niệu quản cố định vị trí, sỏi tự do lăn ra thành trước bàng quang."
       ]}
     ],
-    nguon: "Cẩm nang CLVT hệ tiết niệu — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 205 · Cẩm nang CLVT hệ tiết niệu — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-he-tiet-nieu-tiem",
@@ -7812,7 +7812,7 @@ window.SOTAY_QUYTRINH = [
         "Dựng hình: Curved MPR dọc niệu quản; MIP dày thì bài tiết (mô phỏng UIV); 3D VRT lập bản đồ trước PCNL / cắt thận bán phần."
       ]}
     ],
-    nguon: "Cẩm nang CLVT hệ tiết niệu — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 208 · Cẩm nang CLVT hệ tiết niệu — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-long-nguc-khong-tiem",
@@ -7865,7 +7865,7 @@ window.SOTAY_QUYTRINH = [
         ]
       }}
     ],
-    nguon: "Cẩm nang CLVT lồng ngực & tầm soát phổi liều thấp — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 196 · Cẩm nang CLVT lồng ngực & tầm soát phổi liều thấp — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-long-nguc-tiem",
@@ -7904,7 +7904,7 @@ window.SOTAY_QUYTRINH = [
         "Beam hardening do thuốc đậm ở TM dưới đòn / chủ trên → khắc phục bằng bơm đuổi 40–50 mL NaCl cùng tốc độ."
       ]}
     ],
-    nguon: "Cẩm nang CLVT lồng ngực & tầm soát phổi liều thấp — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 197 · Cẩm nang CLVT lồng ngực & tầm soát phổi liều thấp — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ref-ldct-phoi",
@@ -7951,7 +7951,7 @@ window.SOTAY_QUYTRINH = [
         "LDCT bắt buộc kết hợp tái tạo lặp (ASiR / SAFIRE / AIDR 3D / Deep Learning IR): triệt nhiễu hạt, phục hồi độ tương phản bờ nốt mà vẫn giữ liều siêu thấp."
       ]}
     ],
-    nguon: "Cẩm nang CLVT lồng ngực & tầm soát phổi liều thấp — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 199 · Cẩm nang CLVT lồng ngực & tầm soát phổi liều thấp — Khoa CĐHA BVHVGL"
   },
 
   /* CT — Ổ BỤNG – TIỂU KHUNG (NECT & đa pha: gan, chấn thương, tụy, thận, ruột thừa, đại–trực tràng) */
@@ -7994,7 +7994,7 @@ window.SOTAY_QUYTRINH = [
         ]
       }}
     ],
-    nguon: "Cẩm nang CLVT ổ bụng – tiểu khung — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 205 · Cẩm nang CLVT ổ bụng – tiểu khung — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-tang-tren-o-bung-tiem",
@@ -8065,7 +8065,7 @@ window.SOTAY_QUYTRINH = [
         "Chỉ tiêm khi eGFR cho phép; nếu thoát mạch (extravasation): dừng tiêm ngay, chườm lạnh, nâng cao chi, đánh giá chèn ép khoang."
       ]}
     ],
-    nguon: "Cẩm nang CLVT ổ bụng – tiểu khung — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 206 · Cẩm nang CLVT ổ bụng – tiểu khung — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ruot-non-entero",
@@ -8132,7 +8132,7 @@ window.SOTAY_QUYTRINH = [
         "Tai biến thuốc cản quang: xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
       ]}
     ],
-    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 211, 212, 213, 214 (Entero-scan không / có dùng sonde, không / có tiêm thuốc cản quang)"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 211, 212, 213, 214 · Quy trình kỹ thuật CLVT — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-dai-trang-colo",
@@ -8193,7 +8193,7 @@ window.SOTAY_QUYTRINH = [
         "Tai biến thuốc cản quang (nhánh có tiêm): xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
       ]}
     ],
-    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 215, 216 (Colo-scan dùng dịch hoặc hơi có nội soi ảo, không / có tiêm thuốc cản quang)"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 215, 216 · Quy trình kỹ thuật CLVT — Khoa CĐHA BVHVGL"
   },
 
   /* CT — CÁC KHỚP & CHI (per-joint bone CT · xương chi · CT Arthrography) */
@@ -8269,7 +8269,7 @@ window.SOTAY_QUYTRINH = [
         "DECT (80/140 kVp) tách tinh thể Urate (mã màu xanh lá) chẩn đoán Gout độ nhạy & đặc hiệu > 90% kể cả chưa có tophi lâm sàng."
       ]}
     ],
-    nguon: "Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 224 · Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-khop-tiem",
@@ -8316,7 +8316,7 @@ window.SOTAY_QUYTRINH = [
         "Tai biến thuốc cản quang: xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
       ]}
     ],
-    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 225 (khớp thường quy có tiêm thuốc cản quang)"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 225 · Quy trình kỹ thuật CLVT — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-xuong-chi-khong-tiem",
@@ -8355,7 +8355,7 @@ window.SOTAY_QUYTRINH = [
         "Thông số kỹ thuật, cửa sổ xương/mô mềm và dựng hình 3D VRT, giảm nhiễu kim loại (MAR) — xem mục 'Chụp CLVT khớp không tiêm thuốc'."
       ]}
     ],
-    nguon: "Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 227 · Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-xuong-chi-tiem",
@@ -8407,7 +8407,7 @@ window.SOTAY_QUYTRINH = [
         "Tai biến thuốc cản quang: xử trí theo QT 322 — Chẩn đoán và xử trí tai biến liên quan đến thuốc đối quang."
       ]}
     ],
-    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 228 (xương chi có tiêm thuốc cản quang)"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 228 · Quy trình kỹ thuật CLVT — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-khop-arthrography",
@@ -8449,7 +8449,7 @@ window.SOTAY_QUYTRINH = [
         "Phải hoàn tất quét CT trong 15–30 phút sau tiêm — quá muộn thuốc khuếch tán vào mô kẽ làm mờ ranh giới rách sụn."
       ]}
     ],
-    nguon: "Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 226 · Cẩm nang CLVT các khớp và chi — Khoa CĐHA BVHVGL"
   },
 
 
@@ -8506,7 +8506,7 @@ window.SOTAY_QUYTRINH = [
       ]},
       { tieuDe: "⚠️ Tai biến", items: [ "Tai biến thuốc đối quang — theo quy trình xử trí." ]}
     ],
-    nguon: "QUY TRÌNH CLVT KHOA CDHA BVHVGL.docx"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 217 · Quy trình CLVT — Khoa CĐHA BVHVGL"
   },
 
 
@@ -8545,7 +8545,7 @@ window.SOTAY_QUYTRINH = [
       ]},
       { tieuDe: "⚠️ Tai biến", items: [ "Tai biến thuốc đối quang — theo quy trình xử trí." ]}
     ],
-    nguon: "QUY TRÌNH CLVT KHOA CDHA BVHVGL.docx"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 232 · Quy trình CLVT — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-toan-than-da-chan-thuong-khong-tiem",
@@ -8583,7 +8583,7 @@ window.SOTAY_QUYTRINH = [
         "Bước 4 — Chuyển hình ảnh lên PACS hoặc in phim; bác sĩ đọc kết quả."
       ]}
     ],
-    nguon: "QĐ 622/QĐ-BYT — Quy trình kỹ thuật CLVT, QT 231 (tầm soát toàn thân không tiêm thuốc cản quang)"
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · QĐ 622/QĐ-BYT, QT 231 · Quy trình kỹ thuật CLVT — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -8613,7 +8613,7 @@ window.SOTAY_QUYTRINH = [
         "kVp quyết định năng lượng & độ đâm xuyên của tia X. kVp càng cao: tia càng cứng, đâm xuyên mạnh nhưng độ tương phản giảm."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ts-mas",
@@ -8631,7 +8631,7 @@ window.SOTAY_QUYTRINH = [
         "Máy cũ không có Auto mA: KTV tự ước lượng mAs theo cân nặng & vùng giải phẫu."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ts-pitch",
@@ -8648,7 +8648,7 @@ window.SOTAY_QUYTRINH = [
         "Pitch = quãng đường bàn đi trong 1 vòng quay ÷ tổng bề dày chùm tia (collimation)."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ts-ir",
@@ -8664,7 +8664,7 @@ window.SOTAY_QUYTRINH = [
         "Thuật toán lặp thống kê lọc nhiễu nhiều lần, thay cho FBP cũ, trước khi xuất ảnh cuối."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ts-wwwl",
@@ -8683,7 +8683,7 @@ window.SOTAY_QUYTRINH = [
         "WL (center) = độ sáng trung tâm (đặt bằng HU của mô cần xem); WW = độ rộng dải xám (hẹp = tương phản cao)."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ts-alara",
@@ -8700,7 +8700,7 @@ window.SOTAY_QUYTRINH = [
         "Cân nhắc kỹ với phụ nữ có thai và trẻ em; ưu tiên siêu âm / MRI nếu thay thế được."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ts-ctdi-dlp",
@@ -8717,7 +8717,7 @@ window.SOTAY_QUYTRINH = [
         "Giảm DLP bằng cách thu hẹp chiều dài vùng quét (Z-axis) vừa đủ cơ quan đích, không quét thừa."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "ct-ts-cin",
@@ -8735,7 +8735,7 @@ window.SOTAY_QUYTRINH = [
         "Đối chiếu tiền sử dị ứng; quyết định tiêm theo bác sĩ."
       ]}
     ],
-    nguon: "Từ điển CT – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Nguyên lý và kỹ thuật chụp cắt lớp vi tính · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
 
   /* ------------------------------------------------------------------ MRI */
@@ -8776,7 +8776,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 235 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-tra-cuu-nhanh",
@@ -8797,7 +8797,7 @@ window.SOTAY_QUYTRINH = [
         ]
       }}
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-nao-thuong-quy",
@@ -8844,7 +8844,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-tuyen-yen",
@@ -8878,7 +8878,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-tuyen-yen-coronal.jpg", caption: "Đặt lát Coronal: trên ảnh Sagittal T1 giữa, lát mỏng phủ từ mỏm yên sau (posterior clinoid) tới mỏm yên trước (anterior clinoid)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.33" },
       { src: "images/mri/mri-so-tuyen-yen-axial.jpg", caption: "Đặt lát Axial: từ sàn hố yên tới đa giác Willis", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.35" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 239 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-dong-kinh",
@@ -8912,7 +8912,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-thuy-thai-duong-axial-chech.jpg", caption: "Đặt lát Axial chếch: song song trục dài thùy thái dương – hồi hải mã, phủ từ bờ dưới thùy thái dương tới bờ trên thân thể chai", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.22" },
       { src: "images/mri/mri-so-thuy-thai-duong-coronal-chech.jpg", caption: "Đặt lát Coronal chếch: vuông góc trục dài hồi hải mã, phủ từ phần sau tiểu não tới bờ trước gối thể chai", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.23" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-di-dang-mach",
@@ -8940,7 +8940,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-moc-the-chai.jpg", caption: "Mốc định hướng: đường nối đầu và gối thể chai trên ảnh Sagittal T1 đường giữa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.4" },
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 235, 236 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-u-nao",
@@ -8968,7 +8968,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-viem-mang-nao",
@@ -8993,7 +8993,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-huy-myelin",
@@ -9017,7 +9017,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-chan-thuong",
@@ -9041,7 +9041,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-sa-sut-tri-tue",
@@ -9063,7 +9063,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-thuy-thai-duong-coronal-chech.jpg", caption: "Đặt lát Coronal chếch: vuông góc trục dài hồi hải mã, phủ từ phần sau tiểu não tới bờ trước gối thể chai", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.23" }
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-tiem-gadolinium",
@@ -9093,7 +9093,7 @@ window.SOTAY_QUYTRINH = [
         "Bắt buộc kiểm tra eGFR > 30 mL/min/1.73m² trước khi tiêm Gadolinium để phòng xơ hóa hệ thống do thận (NSF)."
       ]}
     ],
-    nguon: "Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -9157,7 +9157,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-cs-co-axial-dia-dem.jpg", caption: "Tìm thoát vị: đặt lát Axial song song từng đĩa đệm (C2/3 → C7/T1), phủ từ mảnh sống dưới tới mảnh sống trên đĩa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.7" },
       { src: "images/mri/mri-cs-co-axial-khu-tru.jpg", caption: "Nghi u, chấn thương, tổn thương tủy: khối lát Axial liên tục vuông góc trục tủy cổ qua vùng tổn thương", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.6" }
     ],
-    nguon: "Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 276, 277 · Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cs-nguc",
@@ -9212,7 +9212,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-cs-nguc-axial.jpg", caption: "Đặt lát Axial khu trú vuông góc đoạn tủy ngực tổn thương trên ảnh Sagittal T2 (đếm đốt sống theo marker định vị)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.12" }
     ],
-    nguon: "Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 278, 279 · Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cs-tl",
@@ -9269,7 +9269,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-cs-tl-axial-dia-dem.jpg", caption: "Đặt lát Axial song song từng khoảng đĩa đệm L3/4, L4/5, L5/S1: 3–4 lát/tầng, từ bờ dưới thân trên tới bờ trên thân dưới", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.16" }
     ],
-    nguon: "Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 280, 281 · Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cs-toan-truc",
@@ -9312,7 +9312,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-cs-toan-truc-sagittal.jpg", caption: "Ảnh Sagittal toàn trục sau ghép 3 trạm: kiểm tra phủ đủ từ nền sọ tới xương cùng và chỗ nối giữa các trạm liền mạch", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.24a" }
     ],
-    nguon: "Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 276, 277, 278, 279, 280, 281 · Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -9403,7 +9403,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-bung-than-axial.jpg", caption: "Thận: khối lát Axial phủ từ cực trên tới cực dưới hai thận", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.13" },
       { src: "images/mri/mri-bung-thuong-than-axial.jpg", caption: "Thượng thận: lát Axial mỏng khu trú qua vùng thượng thận (trên cực trên thận)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.14" }
     ],
-    nguon: "Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 257, 258 · Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-bung-tho-tu-do",
@@ -9468,7 +9468,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-bung-than-axial.jpg", caption: "Thận: khối lát Axial phủ từ cực trên tới cực dưới hai thận", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.13" },
       { src: "images/mri/mri-bung-thuong-than-axial.jpg", caption: "Thượng thận: lát Axial mỏng khu trú qua vùng thượng thận (trên cực trên thận)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.14" }
     ],
-    nguon: "Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 257, 258 · Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-bung-ruot-thua-thai",
@@ -9487,7 +9487,7 @@ window.SOTAY_QUYTRINH = [
         "Quy trình chi tiết (chuỗi xung, thông số, chống chỉ định) đang được biên soạn và sẽ cập nhật khi có tài liệu. Tài liệu MRI vùng bụng (1.5T Philips) hiện tại chưa bao gồm protocol này."
       ]}
     ],
-    nguon: "Khoa CĐHA BVHVGL — đang cập nhật"
+    nguon: "Westbrook — Handbook of MRI Technique · Quy trình kỹ thuật MRI — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -9562,7 +9562,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-matco-co-coronal.jpg", caption: "Đặt lát Coronal trên ảnh định vị Sagittal: phủ từ bờ sau tủy cổ tới mặt trước cổ", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.47" },
       { src: "images/mri/mri-matco-co-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành bên trái tới thành bên phải hầu", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.49" }
     ],
-    nguon: "Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 248, 249 · Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-matco-hoc-mat",
@@ -9606,7 +9606,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-matco-hoc-mat-axial-chech.jpg", caption: "Đặt lát Axial chếch song song dây thần kinh thị: từ bờ dưới ổ mắt tới trên giao thoa thị giác", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.40" },
       { src: "images/mri/mri-matco-hoc-mat-coronal.jpg", caption: "Đặt lát Coronal vuông góc dây thần kinh thị: phủ từ nhãn cầu tới sau giao thoa thị giác", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.41" }
     ],
-    nguon: "Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 240, 241 · Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-matco-day-tk-so",
@@ -9646,7 +9646,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-matco-ong-tai-trong-axial.jpg", caption: "Đặt lát Axial mỏng qua ống tai trong – góc cầu tiểu não (hố sau)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.27" },
       { src: "images/mri/mri-matco-ong-tai-trong-coronal.jpg", caption: "Đặt lát Coronal: phủ từ bờ sau tiểu não tới dốc nền (clivus)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.29" }
     ],
-    nguon: "Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 246, 247 · Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -9723,7 +9723,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Protocol MRI chậu nữ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 259, 262 · Protocol MRI chậu nữ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-chau-tien-liet",
@@ -9796,7 +9796,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Protocol MRI tiền liệt tuyến mpMRI (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 271 · Protocol MRI tiền liệt tuyến mpMRI (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-chau-ro-hau-mon",
@@ -9860,7 +9860,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 260, 261 · Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-chau-ung-thu-truc-trang",
@@ -9922,7 +9922,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 259, 262 · Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -9997,7 +9997,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-chi-xuong-dai-coronal.jpg", caption: "Đặt lát Coronal dọc trục chi, phủ toàn bộ chiều dài xương hai bên để so sánh và tìm tổn thương nhảy cóc; lát Axial vượt quá trên và dưới tổn thương", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.20" }
     ],
-    nguon: "Protocol MRI xương & mô mềm chi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 285, 286, 287, 288 · Protocol MRI xương & mô mềm chi (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-vai",
@@ -10034,7 +10034,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-vai-sagittal-chech.jpg", caption: "Đặt lát Sagittal chếch trên ảnh Coronal chếch: vuông góc gân trên gai, phủ từ trong ổ chảo tới rãnh nhị đầu", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.9" },
       { src: "images/mri/mri-khop-vai-axial.jpg", caption: "Đặt lát Axial: phủ từ đỉnh khớp cùng – đòn tới dưới bờ dưới ổ chảo", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.3" }
     ],
-    nguon: "Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-goi",
@@ -10069,7 +10069,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-goi-sagittal-chech.jpg", caption: "Đặt lát Sagittal chếch trên ảnh Axial: nghiêng 5–10° song song dây chằng chéo trước, phủ từ dây chằng bên ngoài tới dây chằng bên trong", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.11" },
       { src: "images/mri/mri-khop-goi-coronal.jpg", caption: "Đặt lát Coronal trên ảnh Sagittal: song song bờ sau hai lồi cầu đùi, phủ từ lồi cầu đùi (sau) tới xương bánh chè (trước)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.14" }
     ],
-    nguon: "Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-hang",
@@ -10103,7 +10103,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-hang-axial.jpg", caption: "Đặt lát Axial 2 bên trên ảnh Coronal: phủ toàn bộ khớp háng hai bên (tầm soát)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.3" },
       { src: "images/mri/mri-khop-hang-sagittal.jpg", caption: "Đặt lát Sagittal 1 bên: phủ từ mặt ngoài mấu chuyển lớn qua toàn bộ phần khớp của ổ cối", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.4" }
     ],
-    nguon: "Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-khuyu",
@@ -10137,7 +10137,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-khuyu-axial.jpg", caption: "Đặt lát Axial trên ảnh Coronal: vuông góc trục dài xương cánh tay – cẳng tay", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.21" },
       { src: "images/mri/mri-khop-khuyu-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh Coronal: vuông góc mặt phẳng Coronal, phủ từ trong ra ngoài khớp khuỷu", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.18" }
     ],
-    nguon: "Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-co-tay",
@@ -10171,7 +10171,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-co-tay-axial.jpg", caption: "Đặt lát Axial trên ảnh Coronal: qua khớp / vùng tổn thương", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.30" },
       { src: "images/mri/mri-khop-co-tay-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh Coronal: vuông góc mặt phẳng Coronal", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.33" }
     ],
-    nguon: "Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-co-chan",
@@ -10205,7 +10205,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-co-chan-axial.jpg", caption: "Đặt lát Axial trên ảnh Sagittal: phủ từ gốc gân Achilles tới hết xương gót", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.22" },
       { src: "images/mri/mri-khop-co-chan-coronal.jpg", caption: "Đặt lát Coronal trên ảnh Sagittal: phủ từ gân Achilles tới nền các xương bàn chân", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.26" }
     ],
-    nguon: "Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -10275,7 +10275,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-vu-axial.jpg", caption: "Phạm vi Axial cả hai vú (nằm sấp): từ xương ức vào trong tới hõm nách ra ngoài; từ đuôi nách phía trên tới núm vú, phía sau phủ cơ ngực lớn và thành ngực", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 10.25" }
     ],
-    nguon: "Protocol MRI vú & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 255 · Protocol MRI vú & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-vu-tui-nguc",
@@ -10320,7 +10320,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-vu-axial.jpg", caption: "Phạm vi Axial cả hai vú (nằm sấp): từ xương ức vào trong tới hõm nách ra ngoài; từ đuôi nách phía trên tới núm vú, phía sau phủ cơ ngực lớn và thành ngực", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 10.25" }
     ],
-    nguon: "Protocol MRI vú & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 254 · Protocol MRI vú & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -10359,7 +10359,7 @@ window.SOTAY_QUYTRINH = [
         ]
       }}
     ],
-    nguon: "An toàn MRI theo chuẩn ACR — Khoa CĐHA BVHVGL"
+    nguon: "ACR Manual on MR Safety · Westbrook — Handbook of MRI Technique · An toàn MRI theo chuẩn ACR — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-at-chong-chi-dinh",
@@ -10383,7 +10383,7 @@ window.SOTAY_QUYTRINH = [
         "Thiết bị MR Conditional chỉ an toàn trong đúng điều kiện nhà sản xuất công bố (cường độ từ trường, giới hạn SAR, slew rate)."
       ]}
     ],
-    nguon: "An toàn MRI theo chuẩn ACR — Khoa CĐHA BVHVGL"
+    nguon: "ACR Manual on MR Safety · Westbrook — Handbook of MRI Technique · An toàn MRI theo chuẩn ACR — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-at-bong-nhiet",
@@ -10422,7 +10422,7 @@ window.SOTAY_QUYTRINH = [
         "5. Xác nhận thiết bị theo dõi sinh hiệu (SpO2, ECG) đạt chuẩn MR Conditional trước khi phát xung."
       ]}
     ],
-    nguon: "An toàn MRI theo chuẩn ACR — Khoa CĐHA BVHVGL"
+    nguon: "ACR Manual on MR Safety · Westbrook — Handbook of MRI Technique · An toàn MRI theo chuẩn ACR — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -10483,7 +10483,7 @@ window.SOTAY_QUYTRINH = [
         "Rút ngắn scan time (giảm cử động): giảm TR; giảm bước mã hóa pha; NSA = 1; dùng SENSE / CLEAR hệ số 1.5–2.0."
       ]}
     ],
-    nguon: "Bảng tổng hợp thông số MRI 1.5T Philips — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · Bảng tổng hợp thông số MRI 1.5T Philips — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -10506,7 +10506,7 @@ window.SOTAY_QUYTRINH = [
         "Muốn ảnh T1 khác biệt → TR ngắn; muốn T2 khác biệt → TE dài."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-ts-ti",
@@ -10523,7 +10523,7 @@ window.SOTAY_QUYTRINH = [
         "Ở hệ 3.0T cần tăng nhẹ giá trị TI."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-ts-fov-matrix",
@@ -10540,7 +10540,7 @@ window.SOTAY_QUYTRINH = [
         "Voxel dị hướng (lát dày) dựng MPR bị răng cưa; isotropic dựng MPR mượt."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-ts-nex-slice",
@@ -10556,7 +10556,7 @@ window.SOTAY_QUYTRINH = [
         "Lát mỏng 1–3mm: dựng 3D đẹp nhưng SNR thấp; lát dày 5–7mm: nhanh, SNR cao nhưng dễ che tổn thương nhỏ (thể tích bán phần)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-ts-fa-etl-bw",
@@ -10574,7 +10574,7 @@ window.SOTAY_QUYTRINH = [
         "Echo spacing (ESP) ngắn giảm mờ TSE & méo EPI/DWI; tăng bandwidth để hạ ESP."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-ts-kspace",
@@ -10592,7 +10592,7 @@ window.SOTAY_QUYTRINH = [
         "Thứ tự pha: Centric (quét lõi trước — CE-MRA bắt đỉnh thuốc) · Linear (ổn định, Spin Echo thường quy)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-ts-snr-cnr",
@@ -10609,7 +10609,7 @@ window.SOTAY_QUYTRINH = [
         "SNR ∝ B0 × voxel × √NEX; nghịch với √bandwidth và hệ số gia tốc PI (g-factor)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-ts-tang-toc",
@@ -10628,7 +10628,7 @@ window.SOTAY_QUYTRINH = [
         "Partial Fourier / Half-scan: thu ~60–70% k-space, điền đối xứng Hermite — giảm thời gian, giảm SNR."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-vl-co-ban",
@@ -10646,7 +10646,7 @@ window.SOTAY_QUYTRINH = [
         "Tiến động (precession): trục spin đảo quanh B0 như con quay; B0 càng mạnh càng nhanh."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-vl-relaxation",
@@ -10664,7 +10664,7 @@ window.SOTAY_QUYTRINH = [
         "Xung 180° của Spin Echo gột sạch lỗi từ trường B0 không đồng nhất → ảnh chân thực."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-vl-gradient",
@@ -10682,7 +10682,7 @@ window.SOTAY_QUYTRINH = [
         "dB/dt lớn (EPI) gây kích thích thần kinh ngoại vi (PNS) — máy giới hạn theo FDA; Duty cycle cao → báo Gradient over-temp."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-vl-chuoi-nen",
@@ -10700,7 +10700,7 @@ window.SOTAY_QUYTRINH = [
         "Spoiling (RF/Gradient) phá Mxy dư → tạo T1W thuần (FLASH/SPGR/T1 FFE), lý tưởng sụn & sau tiêm Gd."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-vl-tu-tinh",
@@ -10718,7 +10718,7 @@ window.SOTAY_QUYTRINH = [
         "Độ nhạy từ (χ) của kim loại/khí/máu tụ làm cong vênh B0 → xảo ảnh nhạy từ (dùng Spin Echo, tăng bandwidth, MARS/SEMAC)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-xao-anh",
@@ -10738,7 +10738,7 @@ window.SOTAY_QUYTRINH = [
         "Susceptibility (kim loại): Spin Echo + tăng bandwidth + ma trận; dùng MARS/SEMAC/MAVRIC."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-gating",
@@ -10756,7 +10756,7 @@ window.SOTAY_QUYTRINH = [
         "Saturation bands: chặn mạch cổ / thành bụng chống ghosting; Flow compensation làm sáng mạch/dịch & xóa nhiễu dòng chảy."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-phan-cung",
@@ -10773,7 +10773,7 @@ window.SOTAY_QUYTRINH = [
         "Shimming: làm phẳng B0 trước chụp — bắt buộc chạy lại khi FatSat/MRS lỗi."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -10796,7 +10796,7 @@ window.SOTAY_QUYTRINH = [
         "ETL (Turbo Factor) cao → nhanh hơn nhưng T2W mờ (blurring) và mỡ sáng (J-coupling)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-gre-swi",
@@ -10814,7 +10814,7 @@ window.SOTAY_QUYTRINH = [
         "QSM: định lượng nồng độ sắt (nhân xám sâu — Parkinson/Alzheimer), phân biệt 100% vôi hóa vs xuất huyết."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-ir",
@@ -10832,7 +10832,7 @@ window.SOTAY_QUYTRINH = [
         "PSIR: tái tạo nhạy pha cho LGE tim — thành công 100% dù chọn nhầm TI. Real-IR: giữ giá trị âm, tách bạch mô (tủy não trẻ sơ sinh)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-xoa-mo",
@@ -10851,7 +10851,7 @@ window.SOTAY_QUYTRINH = [
         "Water Excitation/PROSET: kích thích chọn lọc nước — tuyệt cho sụn khớp 3D, tránh lỗi FatSat nhòe viền."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-dwi",
@@ -10869,7 +10869,7 @@ window.SOTAY_QUYTRINH = [
         "DKI (≥3 b-value tới 2000–2500): phân độ u thần kinh đệm. NODDI: multi-shell, vi cấu trúc sợi trục (nghiên cứu)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-epi",
@@ -10886,7 +10886,7 @@ window.SOTAY_QUYTRINH = [
         "RESOLVE/RS-EPI (multi-shot + navigator): DWI độ phân giải cao, ít méo — vàng cho DWI tiền liệt/cổ tử cung. MUSE: DWI bụng. ZOOMit/FOCUS (reduced FOV): DWI khu trú tủy sống/u nhỏ."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-3d",
@@ -10905,7 +10905,7 @@ window.SOTAY_QUYTRINH = [
         "VIBE-Dixon/LAVA-Flex: 1 lần nín thở ra 4 ảnh (In/Out/Water/Fat); eTHRIVE (Philips) tương đương."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-ssfp",
@@ -10922,7 +10922,7 @@ window.SOTAY_QUYTRINH = [
         "DRIVE/RESTORE (driven equilibrium): thêm xung 90° cuối echo train ép phục hồi → T2 nhanh mà dịch vẫn trắng (cột sống, sọ não)."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-mra",
@@ -10942,7 +10942,7 @@ window.SOTAY_QUYTRINH = [
         "Không tiêm gating tim: NATIVE/FBI/TRANCE, QISS (ưu việt cho MRA chi dưới PAD), REACT (không cần ECG) — cho bệnh nhân suy thận chống chỉ định Gd."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-chuc-nang",
@@ -10959,7 +10959,7 @@ window.SOTAY_QUYTRINH = [
         "MRS: u não (Choline tăng, NAA giảm), áp xe (Lipid/Lactate, amino acid), bệnh não gan/chuyển hóa. Bắt buộc xóa nước & shimming cẩn thận."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-tim",
@@ -10977,7 +10977,7 @@ window.SOTAY_QUYTRINH = [
         "4D Flow & Q-Flow (2D PC): luồng phụt, hở van, shunt Qp/Qs, Wall Shear Stress. Tagging/SENC: sức căng cơ tim (strain) chẩn đoán sớm."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-chong-rung",
@@ -10994,7 +10994,7 @@ window.SOTAY_QUYTRINH = [
         "GRASP/Golden-angle Radial + Compressed Sensing: DCE gan free-breathing 3 phút; StarVIBE cho đầu-mặt-cổ (nuốt), ruột non."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cx-dinh-luong",
@@ -11013,7 +11013,7 @@ window.SOTAY_QUYTRINH = [
         "Silent Scan/Quiet Suite (ZTE/UTE): chụp im lặng cho trẻ ngủ. Chống kim loại MARS/SEMAC/MAVRIC + VAT: bệnh nhân thay khớp."
       ]}
     ],
-    nguon: "Từ điển MRI – Wikiradiology KTV 3 Miền (CC BY-SA)."
+    nguon: "Westbrook — Handbook of MRI Technique · Tài liệu đào tạo — Khoa CĐHA BVHVGL"
   },
 
 ];
