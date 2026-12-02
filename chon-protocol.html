@@ -7,7 +7,7 @@
 <script src="assets/gate.js"></script>
 <script src="assets/log.js"></script>
 <title>Chọn Protocol Chụp – Sổ tay điện tử CĐHA</title>
-<link rel="stylesheet" href="assets/style.css?v=20261205">
+<link rel="stylesheet" href="assets/style.css?v=20261207">
 <style>
   /* ---- layout 3 cột cho màn hình chọn protocol ---- */
   .pb-wrap { max-width: 1480px; margin: 0 auto; padding: 0 14px 30px; }
@@ -127,6 +127,32 @@
                     background: var(--surface); border: 1px solid var(--line); font-size: 14px; font-weight: 700; color: var(--text); line-height: 1.3; }
   .pd-seq-list .n { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center;
                     background: var(--brand-solid); color: #fff; font-size: 12.5px; font-weight: 800; }
+  /* bảng ExamCard trên máy */
+  .ec + .ec { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line); }
+  .ec-h { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .ec-h .ttl { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--brand-ink); }
+  .ec-h .nm { font-family: ui-monospace, Consolas, monospace; font-size: 14px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: 2px 8px; }
+  .ec-h .cnt { font-size: 12px; color: var(--text-soft); font-weight: 600; margin-left: auto; }
+  .ec-tw { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); }
+  .ec-t { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 620px; }
+  .ec-t th { text-align: left; font-size: 11.5px; font-weight: 700; color: var(--text-soft); text-transform: uppercase; letter-spacing: .04em; padding: 7px 10px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+  .ec-t td { padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .ec-t tr:last-child td { border-bottom: 0; }
+  .ec-t td.n { width: 30px; color: var(--text-soft); font-weight: 700; }
+  .ec-t td.sq { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; font-weight: 700; color: var(--text); white-space: nowrap; }
+  .ec-t td.pl { white-space: nowrap; color: var(--text-soft); font-weight: 600; }
+  .ec-t td.pu { color: var(--text-soft); }
+  .ec-t .ph { display: inline-block; font-size: 11.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; background: var(--surface-2); color: var(--text-soft); }
+  .ec-t tr.post .ph { background: var(--brand-wash); color: var(--brand); }
+  .ec-t tr.dyn .ph { background: rgba(217,119,6,.14); color: #b45309; }
+  .ec-t tr.opt .ph { background: transparent; border: 1px dashed var(--line); }
+  .ec-t tr.opt td.sq, .ec-t tr.opt td.pu { opacity: .8; }
+  :root[data-theme="dark"] .ec-t tr.dyn .ph { color: #fbbf24; }
+  .ec-t tr.mk td { padding: 5px 10px; background: var(--surface-2); }
+  .ec-t tr.mk span { font-size: 11.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #b45309; }
+  :root[data-theme="dark"] .ec-t tr.mk span { color: #fbbf24; }
+  .ec-n { margin: 8px 0 0; padding-left: 18px; font-size: 12.5px; color: var(--text-soft); }
+  .ec-n li { margin-bottom: 2px; }
   .pd-seq-sub { font-size: 12px; font-weight: 700; color: var(--text-soft); margin: 12px 0 6px; text-transform: uppercase; letter-spacing: .05em; }
   .pd-seq-opt { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
   .pd-seq-opt li { padding: 6px 12px; border-radius: 999px; border: 1px dashed var(--brand); color: var(--brand-ink); font-size: 13px; font-weight: 600; background: var(--surface); }
@@ -192,6 +218,10 @@
   .fsteps .fb ul, .fnote ul { margin: 0; padding-left: 16px; }
   .fsteps .fb li, .fnote li { font-size: 13px; color: var(--text-soft); margin: 0 0 2px; line-height: 1.45; }
   .fnotes { display: grid; gap: 8px; }
+  .fnotes.top { margin: 0 0 14px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .fnotes.grid { grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 10px 12px; align-items: start; }
+  .fsub { font-size: 12.5px; font-weight: 700; color: var(--text-soft); text-transform: uppercase; letter-spacing: .03em;
+          margin: 16px 0 8px; padding-top: 12px; border-top: 1px dashed var(--line); }
   .fnote { padding: 9px 12px; border-radius: 9px; background: var(--surface-2); border: 1px solid var(--line); border-left: 3px solid var(--brand); font-size: 13px; }
   .fnote b { display: block; font-size: 12.5px; color: var(--brand-ink); margin-bottom: 2px; }
   .fnote p { margin: 0; color: var(--text-soft); line-height: 1.5; }
@@ -589,6 +619,34 @@
         // ===== Bố cục MRI: (1) Chuỗi xung cần chụp  (2) lưới thẻ thông số  (3) ảnh đặt lát cắt toàn chiều rộng =====
         // chỉ hiện khi mục đã có danh sách chuỗi xung soạn chuẩn (trường chuoiXung) — không tự suy từ bảng để tránh thiếu chuỗi
         var cx = it.chuoiXung || null;
+        // ExamCard đúng máy (Philips): bảng chuỗi xung theo thứ tự chạy; mục bệnh lý dùng ExamCard nền + chuỗi chạy thêm
+        var ecOf = function (c, nen) {
+          var nSeq = c.rows.filter(function (r) { return r[0]; }).length;
+          var cls = function (p) { return /Định vị/.test(p) ? "pos" : /Sau tiêm|muộn/.test(p) ? "post" : /Động học|Bolus|Theo dõi thuốc/.test(p) ? "dyn" : /Tùy chọn/.test(p) ? "opt" : "pre"; };
+          return '<div class="ec">' +
+            '<div class="ec-h"><span class="ttl">' + (nen ? 'Nền: ExamCard' : 'ExamCard trên máy') + '</span><b class="nm">' + esc(c.ten) + '</b><span class="cnt">' + nSeq + ' chuỗi</span></div>' +
+            '<div class="ec-tw"><table class="ec-t"><thead><tr><th>#</th><th>Chuỗi xung (tên trên máy)</th><th>Mặt phẳng</th><th>Giai đoạn</th><th>Mục đích</th></tr></thead><tbody>' +
+            c.rows.map(function (r) {
+              if (!r[0]) return '<tr class="mk"><td colspan="5"><span>' + esc(r[3] && r[3] !== "–" ? r[3] : r[1].replace(/\*/g, "").trim()) + '</span></td></tr>';
+              return '<tr class="' + cls(r[3]) + '"><td class="n">' + esc(r[0]) + '</td><td class="sq">' + esc(r[1]) + '</td><td class="pl">' + esc(r[2]) +
+                '</td><td><span class="ph">' + esc(r[3]) + '</span></td><td class="pu">' + esc(r[4] || "") + '</td></tr>';
+            }).join("") + '</tbody></table></div>' +
+            ((c.luuY || []).length ? '<ul class="ec-n">' + c.luuY.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul>' : '') + '</div>';
+        };
+        var ecs = it.examCards || null, ecNen = null;
+        if (!ecs && it.examNen) { var bi = QT.filter(function (q) { return q.id === it.examNen; })[0]; if (bi && bi.examCards) ecNen = bi.examCards; }
+        if (ecs || ecNen) {
+          h += '<div class="pd-seq ecwrap">' + (ecs || ecNen).map(function (c) { return ecOf(c, !!ecNen); }).join("");
+          if (ecNen && cx) {
+            h += (cx.chinh && cx.chinh.length ? '<div class="pd-seq-sub">Chạy thêm cho bệnh lý này</div><ol class="pd-seq-list">' +
+                   cx.chinh.map(function (x, i) { return '<li><b class="n">+' + (i + 1) + '</b><span>' + esc(x) + '</span></li>'; }).join("") + '</ol>'
+                 : '<div class="pd-seq-nen">ExamCard nền đã đủ các chuỗi cốt lõi cho bệnh lý này.</div>') +
+                 (cx.boSung && cx.boSung.length ? '<div class="pd-seq-sub">Bổ sung khi có chỉ định</div><ul class="pd-seq-opt">' +
+                   cx.boSung.map(function (x) { return '<li>+ ' + esc(x) + '</li>'; }).join("") + '</ul>' : '');
+          }
+          h += '</div>';
+          cx = null;   // đã thay bằng bảng ExamCard
+        }
         if (cx && (cx.chinh || []).length) {
           h += '<div class="pd-seq"><div class="pd-seq-h"><span class="ttl">Chuỗi xung cần chụp</span><span class="cnt">' + cx.chinh.length + ' chuỗi' +
                (cx.boSung && cx.boSung.length ? ' · ' + cx.boSung.length + ' bổ sung' : '') + '</span></div>' +
@@ -660,7 +718,12 @@
             };
             var note = function (x) { var p = splitLead(x);
               return '<div class="fnote">' + (p[0] ? '<b>' + esc(p[0]) + '</b>' : '') + pts(p[1]) + '</div>'; };
-            var notes = pre.concat(post);
+            // bố cục theo lượng nội dung: ghi chú trước bước → dải ngang phía trên; ghi chú sau ít & ngắn → cột phải;
+            // nhiều/dài (các nhánh kỹ thuật) → lưới thẻ đều nhau bên dưới các bước
+            var lenOf = function (a) { return a.join(" ").length; };
+            var side = post.length && post.length <= 2 && lenOf(post) <= 420 && lenOf(post) <= lenOf(steps) * 0.8;
+            var notes = side ? post : [];
+            if (pre.length) body += '<div class="fnotes top">' + pre.map(note).join("") + '</div>';
             body += '<div class="flowwrap' + (notes.length ? '' : ' solo') + '">' +
               '<ol class="fsteps">' + steps.map(function (x) {
                 var m = stepRe.exec(x), rest = x.replace(stepRe, "");
@@ -673,7 +736,8 @@
                 return '<li><span class="fn">' + esc(m[1]) + '</span><div class="fb">' +
                   '<div class="ft">' + esc(cap(title.replace(/[.;]\s*$/, ""))) + '</div>' + (txt ? pts(txt) : '') + '</div></li>';
               }).join("") + '</ol>' +
-              (notes.length ? '<div class="fnotes">' + notes.map(note).join("") + '</div>' : '') + '</div>';
+              (notes.length ? '<div class="fnotes">' + notes.map(note).join("") + '</div>' : '') + '</div>' +
+              (!side && post.length ? '<div class="fsub">Nhánh kỹ thuật &amp; ghi chú</div><div class="fnotes grid">' + post.map(note).join("") + '</div>' : '');
             items = [];
           }
           if (items.length) {

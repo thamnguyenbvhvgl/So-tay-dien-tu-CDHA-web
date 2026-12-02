@@ -8748,7 +8748,8 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     khanCap: true,
     ten: "MRI đột quỵ / nhồi máu não cấp",
-    chuoiXung: { chinh: ["Axial DWI / ADC — chạy ĐẦU TIÊN", "Axial GRE / SWI", "Axial FLAIR", "MRA TOF-3D", "T1 3D TFE", "Axial T2W FSE"], anTS: ["1. Axial DWI/ADC", "2. Axial GRE/SWI", "3. Axial FLAIR", "4. MRA TOF-3D", "5. T1 3D TFE", "6. Axial T2W FSE"] },
+    chuoiXung: { chinh: [], anTS: ["1. Axial DWI/ADC", "2. Axial GRE/SWI", "3. Axial FLAIR", "4. MRA TOF-3D", "5. T1 3D TFE", "6. Axial T2W FSE"] },
+    examNen: "mri-so-nao-thuong-quy",
     tuKhoa: ["dot quy", "stroke", "nhoi mau", "dwi", "adc", "lvo"],
     thongSo: [
       { ten: "1. Axial DWI/ADC", giaTri: "Bắt buộc đầu tiên — phát hiện nhồi máu tối cấp (1–4h), xác định tuổi tổn thương" },
@@ -8776,7 +8777,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 235 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 235 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-tra-cuu-nhanh",
@@ -8804,6 +8805,18 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI sọ não thường quy",
     chuoiXung: { chinh: ["Axial / Sagittal T1WI (SE/TSE)", "Axial / Coronal T2WI (FSE)", "Axial / Coronal T2 FLAIR", "Axial DWI / ADC (b0, b1000)", "Axial T2*GRE / SWI"], boSung: ["TOF 3D MRA (không tiêm)", "T1W + Gd (khi có chỉ định)"], anTS: ["Chuỗi cơ bản", "Nâng cao"] },
+    examCards: [
+      { ten: "SO NAO THUONG QUY", rows: [
+        ["1", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "DWI_og", "AX", "Không tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["3", "cs_FLAIR", "AX", "Không tiêm", "T2 xóa tín hiệu dịch: tổn thương nhu mô não"],
+        ["4", "cs_T1W_3D_TFE", "SAG", "Không tiêm", "3D T1 lát mỏng, tái tạo đa mặt phẳng"],
+        ["5", "cs_TOF 3D", "DM", "Không tiêm", "Mạch máu không tiêm (TOF): động mạch não, đa giác Willis"],
+        ["6", "cs_SWIp", "AX", "Không tiêm", "Nhạy từ (SWI): vi chảy máu, vôi hóa, tĩnh mạch"],
+        ["7", "cs_T2W_TSE PSS", "AX", "Không tiêm", ""],
+        ["8", "cs_T2W_COR", "COR", "Không tiêm", ""]
+      ], luuY: ["\"DM\" là mặt phẳng đặt riêng cho chuỗi mạch (TOF), lấy vùng đa giác Willis.", "Khi có chỉ định tiêm thuốc, chụp thêm T1 3D sau tiêm theo chỉ định bác sĩ CĐHA."] }
+    ],
     tuKhoa: ["mri so nao", "cong huong tu dau", "cht so nao", "brain mri", "routine brain", "flair", "dwi", "swi", "mra"],
     thongSo: [
       { ten: "Cuộn thu tín hiệu", giaTri: "Head Coil chuyên dụng; tia laser định vị tại ụ trán giữa / giữa hai chân mày" },
@@ -8844,13 +8857,65 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
+  },
+  {
+    id: "mri-so-nao-tre-em",
+    phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
+    ten: "MRI sọ não trẻ em (lát 3 mm)",
+    tuKhoa: ["mri so nao tre em", "so nao nhi", "nhi 3mm", "tre em", "pediatric brain"],
+    examCards: [
+      { ten: "SO NAO NHI 3mm", rows: [
+        ["1", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "DWI_3mm", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["3", "cs_FLAIR_3mm", "AX", "Trước tiêm", "T2 xóa tín hiệu dịch: tổn thương nhu mô não"],
+        ["4", "cs_T2W_TSE PSS_3mm", "AX", "Trước tiêm", ""],
+        ["5", "cs_T1W_3D_TFE", "SAG", "Trước tiêm", "3D T1 lát mỏng, tái tạo đa mặt phẳng"],
+        ["6", "cs_SWIp", "AX", "Trước tiêm", "Nhạy từ (SWI): vi chảy máu, vôi hóa, tĩnh mạch"],
+        ["7", "TOF 3D", "DM", "Trước tiêm", "Mạch máu không tiêm (TOF): động mạch não, đa giác Willis"],
+        ["8", "sT2W_TSE", "COR", "Trước tiêm", ""]
+      ], luuY: [] }
+    ],
+    thongSo: [
+      { ten: "ExamCard", giaTri: "SO NAO NHI 3mm" },
+      { ten: "Độ dày lát", giaTri: "3 mm (DWI, FLAIR, T2)" },
+      { ten: "An thần", giaTri: "Bác sĩ / KTV gây mê khi trẻ không hợp tác" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Nghi bệnh lý nội sọ ở trẻ em: u não, viêm não – màng não, dị dạng mạch máu não, dị dạng bẩm sinh (lạc chỗ chất xám, não chẻ, cuộn não nhỏ/dày).",
+        "Động kinh (dùng ExamCard động kinh khi có chỉ định riêng); bệnh lý tăng áp lực nội sọ, giãn não thất; đột quỵ; theo dõi sau điều trị."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Người bệnh mang thiết bị điện tử: máy điều hòa nhịp tim, máy chống rung, cấy ghép ốc tai, bơm thuốc tự động dưới da, Neurostimulator…", "Kẹp phẫu thuật kim loại nội sọ, hốc mắt, mạch máu < 6 tháng.",
+        "Sợ không gian kín, sợ nằm một mình; người bệnh không nằm yên được (có thể dùng an thần).", "Kẹp phẫu thuật kim loại > 6 tháng; người bệnh nặng cần thiết bị hồi sức bên người."
+      ]}
+    ],
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-tuyen-yen",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI tuyến yên",
     chuoiXung: { chinh: ["Sagittal T1W mỏng 2 mm (trước tiêm)", "Coronal T1W mỏng 2 mm (trước tiêm)", "Coronal T2W FS", "Dynamic T1 Coronal 5 thì (+ Gd)", "T1W FS + C (Sag / Cor / Ax)"], anTS: ["Chuỗi cốt lõi"] },
+    examCards: [
+      { ten: "TUYEN YEN", rows: [
+        ["1", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "cs_FLAIR 5MM", "AX", "Trước tiêm", "T2 xóa tín hiệu dịch: tổn thương nhu mô não"],
+        ["3", "cs_TOF 3D.", "DM", "Trước tiêm", "Mạch máu không tiêm (TOF): động mạch não, đa giác Willis"],
+        ["4", "cs_T2W_TSE PSS 5MM", "AX", "Trước tiêm", ""],
+        ["5", "DWI_og", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["6", "cs_T2W_TSE_2.5mm_COR", "COR", "Trước tiêm", ""],
+        ["7", "cs_T2W_TSE_2.5mm_sag", "SAG1", "Trước tiêm", ""],
+        ["8", "cs_SWIp", "AX", "Trước tiêm", "Nhạy từ (SWI): vi chảy máu, vôi hóa, tĩnh mạch"],
+        ["", "******TIEM THUOC******", "STOP", "Tiêm thuốc", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["10", "T1W_TSE_Dyn_1.5mm_30s/phase", "COR 1", "Động học (tiêm)", "T1 động học sau tiêm: vi u tuyến yên ngấm thuốc chậm"],
+        ["11", "T1W_3D_TFE_CE", "SAG", "Sau tiêm", "3D T1 lát mỏng, tái tạo đa mặt phẳng"],
+        ["", "************ OPTION", "–", "Tùy chọn", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["12", "3D T1W_TSE_Dyn_8s/phase", "COR 1", "Tùy chọn – động học nhanh", "T1 động học sau tiêm: vi u tuyến yên ngấm thuốc chậm"],
+        ["13", "T1W_TSE_Dyn_1.5mm_30s/phase_DA T…", "COR 1", "Tùy chọn – động học", "T1 động học sau tiêm: vi u tuyến yên ngấm thuốc chậm"]
+      ], luuY: ["Chuỗi động học bắt đầu đồng thời với tiêm thuốc tương phản từ; mặt phẳng COR 1 đặt vuông góc sàn hố yên, lát 1,5 mm."] }
+    ],
     tuKhoa: ["tuyen yen", "pituitary", "microadenoma", "macroadenoma", "rathke", "dynamic", "prolactin"],
     thongSo: [
       { ten: "Khảo sát khu trú", giaTri: "FOV nhỏ 180–200 mm · lát cắt mỏng 2.0–3.0 mm" },
@@ -8878,13 +8943,29 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-tuyen-yen-coronal.jpg", caption: "Đặt lát Coronal: trên ảnh Sagittal T1 giữa, lát mỏng phủ từ mỏm yên sau (posterior clinoid) tới mỏm yên trước (anterior clinoid)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.33" },
       { src: "images/mri/mri-so-tuyen-yen-axial.jpg", caption: "Đặt lát Axial: từ sàn hố yên tới đa giác Willis", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.35" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 239 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 239 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-dong-kinh",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI động kinh / xơ cứng hồi hải mã",
     chuoiXung: { nen: "Protocol sọ thường quy (T1, T2, FLAIR, DWI/ADC, GRE)", chinh: ["Axial IR", "Axial FLAIR 3 mm", "Coronal FLAIR 3 mm ⟂ hồi hải mã (cốt lõi)", "T1 3D MP-RAGE / SPGR 1 mm"] },
+    examCards: [
+      { ten: "DONG KINH NHI 3MM", rows: [
+        ["1", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "DWI_3mm", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["3", "cs_FLAIR_3mm", "AX", "Trước tiêm", "T2 xóa tín hiệu dịch: tổn thương nhu mô não"],
+        ["4", "cs_T2W_TSE PSS_3mm", "AX", "Trước tiêm", ""],
+        ["5", "cs_T1W_3D_TFE", "SAG", "Trước tiêm", "3D T1 lát mỏng, tái tạo đa mặt phẳng"],
+        ["6", "cs_SWIp", "AX", "Trước tiêm", "Nhạy từ (SWI): vi chảy máu, vôi hóa, tĩnh mạch"],
+        ["7", "TOF 3D", "DM", "Trước tiêm", "Mạch máu không tiêm (TOF): động mạch não, đa giác Willis"],
+        ["8", "sT2W_TSE", "COR", "Trước tiêm", ""],
+        ["9", "coronal IR 3mm", "COR", "Trước tiêm", "IR T1: phân biệt chất xám – trắng, cấu trúc hồi hải mã"],
+        ["10", "3D_DIR_AX", "AX", "Trước tiêm", "Đảo ngược kép (DIR): ổ loạn sản vỏ, tổn thương chất xám"],
+        ["", "*********TIEM THUOC", "–", "Tiêm thuốc", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["12", "cs_T1W_3D_CE", "SAG", "Sau tiêm", ""]
+      ], luuY: ["\"COR1\": coronal vuông góc với trục dài hồi hải mã (đánh giá xơ hóa hồi hải mã, loạn sản vỏ não).", "3D FLAIR 0,8 mm và 3D DIR dùng tái tạo đa mặt phẳng tìm ổ loạn sản vỏ khu trú."] }
+    ],
     tuKhoa: ["dong kinh", "epilepsy", "hai ma", "hippocampal sclerosis", "loan san vo nao", "cortical dysplasia"],
     thongSo: [
       { ten: "Axial IR", giaTri: "TR 7000 ms, TE 70 ms — tăng tương phản chất trắng/chất xám" },
@@ -8912,13 +8993,14 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-thuy-thai-duong-axial-chech.jpg", caption: "Đặt lát Axial chếch: song song trục dài thùy thái dương – hồi hải mã, phủ từ bờ dưới thùy thái dương tới bờ trên thân thể chai", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.22" },
       { src: "images/mri/mri-so-thuy-thai-duong-coronal-chech.jpg", caption: "Đặt lát Coronal chếch: vuông góc trục dài hồi hải mã, phủ từ phần sau tiểu não tới bờ trước gối thể chai", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.23" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-di-dang-mach",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI dị dạng mạch máu não",
-    chuoiXung: { chinh: ["TOF 3D MRA khu trú", "MRV", "T2*GRE / SWI (bắt buộc với cavernoma)", "T1W 3D + C"], boSung: ["CE-MRA thời gian (phân biệt thì động / tĩnh mạch)"], anTS: ["Dựng hình mạch", "Phát hiện hemosiderin", "Sau tiêm"] },
+    chuoiXung: { chinh: ["MRV", "T1W 3D + C"], boSung: ["CE-MRA thời gian (phân biệt thì động / tĩnh mạch)"], anTS: ["Dựng hình mạch", "Phát hiện hemosiderin", "Sau tiêm"] },
+    examNen: "mri-so-nao-thuong-quy",
     tuKhoa: ["di dang mach", "avm", "davf", "cavernoma", "dva", "mra", "mrv"],
     thongSo: [
       { ten: "Dựng hình mạch", giaTri: "TOF 3D MRA khu trú · MRV · CE-MRA thời gian (phân biệt thì động/tĩnh mạch)" },
@@ -8940,13 +9022,14 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-moc-the-chai.jpg", caption: "Mốc định hướng: đường nối đầu và gối thể chai trên ảnh Sagittal T1 đường giữa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.4" },
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 235, 236 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 235, 236 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-u-nao",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI u não",
-    chuoiXung: { nen: "Protocol sọ thường quy", chinh: ["T1W 3D FS + Gd (3 mặt phẳng)", "FLAIR + Gd"], boSung: ["MRS (TE 35 & 144 ms)", "DTI"], anTS: ["Cốt lõi sau tiêm"] },
+    chuoiXung: { chinh: ["T1W 3D FS + Gd (3 mặt phẳng)", "FLAIR + Gd"], boSung: ["MRS (TE 35 & 144 ms)", "DTI"], anTS: ["Cốt lõi sau tiêm"] },
+    examNen: "mri-so-nao-thuong-quy",
     tuKhoa: ["u nao", "brain tumor", "glioma", "di can", "mrs", "pho", "dti"],
     thongSo: [
       { ten: "Cốt lõi sau tiêm", giaTri: "T1W 3D FS + Gd (cả 3 mặt phẳng) · FLAIR + Gd" },
@@ -8968,13 +9051,14 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-viem-mang-nao",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI viêm màng não / áp xe não",
-    chuoiXung: { nen: "Protocol sọ thường quy + DWI/ADC", chinh: ["Axial T1W + C", "Coronal T1W FS + C", "FLAIR + Gd"], anTS: ["Nền", "Sau tiêm"] },
+    chuoiXung: { chinh: ["Axial T1W + C", "Coronal T1W FS + C", "FLAIR + Gd"], anTS: ["Nền", "Sau tiêm"] },
+    examNen: "mri-so-nao-thuong-quy",
     tuKhoa: ["viem mang nao", "meningitis", "ap xe nao", "abscess", "flair gd", "leptomeningitis"],
     thongSo: [
       { ten: "Nền", giaTri: "Protocol sọ thường quy + DWI/ADC" },
@@ -8993,13 +9077,14 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-huy-myelin",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI bệnh hủy Myelin / xơ cứng rải rác (MS)",
-    chuoiXung: { nen: "Protocol sọ thường quy", chinh: ["Sagittal FLAIR mỏng đường giữa", "3D DIR", "T1W FS + C"], anTS: ["Nền", "Bổ sung"] },
+    chuoiXung: { chinh: ["Sagittal FLAIR mỏng đường giữa", "3D DIR", "T1W FS + C"], anTS: ["Nền", "Bổ sung"] },
+    examNen: "mri-so-nao-thuong-quy",
     tuKhoa: ["huy myelin", "xo cung rai rac", "multiple sclerosis", "ms", "dawson", "3d dir"],
     thongSo: [
       { ten: "Nền", giaTri: "Protocol sọ thường quy" },
@@ -9017,13 +9102,14 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233, 234 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-chan-thuong",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI chấn thương sọ & xuất huyết",
-    chuoiXung: { nen: "Protocol sọ thường quy", chinh: ["Axial GRE (TE > 25 ms) hoặc SWI"], boSung: ["T1 + C và FLAIR + C (xuất huyết không do chấn thương)"], anTS: ["Nền", "Bắt buộc", "Xuất huyết không do chấn thương"] },
+    chuoiXung: { chinh: [], boSung: ["T1 + C và FLAIR + C (xuất huyết không do chấn thương)"], anTS: ["Nền", "Bắt buộc", "Xuất huyết không do chấn thương"] },
+    examNen: "mri-so-nao-thuong-quy",
     tuKhoa: ["chan thuong so", "xuat huyet", "dai", "diffuse axonal injury", "gre", "swi"],
     thongSo: [
       { ten: "Nền", giaTri: "Protocol sọ thường quy" },
@@ -9041,13 +9127,14 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-nao-thuong-quy-coronal.jpg", caption: "Đặt lát Coronal: vuông góc đường nối đầu và gối thể chai, phủ từ tiểu não tới thùy trán", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.6" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-sa-sut-tri-tue",
     phanHe: "ct-mri", modality: "MRI", nhom: "Sọ não",
     ten: "MRI sa sút trí tuệ & bệnh lý ngoại tháp",
-    chuoiXung: { chinh: ["Sagittal T1", "Axial T1 / T2", "DWI", "Coronal FLAIR mỏng ⟂ trục dài thùy thái dương", "T1 3D SPGR / MP-RAGE (đo thể tích hải mã)"], anTS: ["Sa sút trí tuệ (Alzheimer)"] },
+    chuoiXung: { chinh: ["Coronal FLAIR mỏng ⟂ trục dài thùy thái dương (đo thể tích hải mã trên 3D T1 của nền)"], anTS: ["Sa sút trí tuệ (Alzheimer)"] },
+    examNen: "mri-so-nao-thuong-quy",
     tuKhoa: ["sa sut tri tue", "dementia", "alzheimer", "parkinson", "ngoai thap", "hai ma", "mp-rage"],
     thongSo: [
       { ten: "Sa sút trí tuệ (Alzheimer)", giaTri: "Sag T1 · Ax T1/T2 · DWI · Coronal FLAIR mỏng vuông góc trục dài thùy thái dương · T1 3D SPGR/MP-RAGE (đo thể tích hải mã)" },
@@ -9063,7 +9150,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-so-nao-thuong-quy-axial.jpg", caption: "Đặt lát Axial: song song đường nối đầu và gối thể chai, phủ từ dưới lỗ chẩm tới đỉnh não", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.5" },
       { src: "images/mri/mri-so-thuy-thai-duong-coronal-chech.jpg", caption: "Đặt lát Coronal chếch: vuông góc trục dài hồi hải mã, phủ từ phần sau tiểu não tới bờ trước gối thể chai", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.23" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233 · Protocol MRI sọ não & bệnh lý — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 233 · Protocol MRI sọ não & bệnh lý & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-so-tiem-gadolinium",
@@ -9105,6 +9192,24 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Cột sống",
     ten: "MRI cột sống cổ",
     chuoiXung: { chinh: ["Sagittal T1 TSE", "Sagittal T2 TSE", "Sagittal STIR", "Axial T2* mFFE", "Axial T2 TSE"], boSung: ["Coronal T2 TSE (rễ & đám rối cánh tay)", "Sagittal + Axial T1 FS + C (u, viêm, áp xe)"] },
+    examCards: [
+      { ten: "CSC", rows: [
+        ["1", "SURVEY_BFFE", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_TSE_sag", "sag", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["3", "T1W_TSE_sag", "SAG", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["4", "STIR_TSE_sag", "sag", "Không tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["5", "T2W_DRIVE_ AX_NEW", "AX C", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["6", "B_FFE_3mm_60", "AX", "Không tiêm", "bFFE axial: rễ thần kinh, lỗ liên hợp, thoát vị đĩa đệm"],
+        ["7", "STIR_TSE_COR", "COR 2", "Không tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"]
+      ], luuY: ["Axial dùng T2 (DRIVE) và/hoặc bFFE tùy chỉ định của bác sĩ CĐHA.", "Khi có chỉ định tiêm: chạy tiếp ExamCard \"CSC TIEM THUOC\"."] },
+      { ten: "CSC TIEM THUOC", rows: [
+        ["1", "T1W_TSE FS_SAG CE", "SAGG", "Sau tiêm", "T1 sau tiêm (xóa mỡ): đánh giá ngấm thuốc"],
+        ["2", "T1W_TSE FS CE", "TRA", "Sau tiêm", "T1 sau tiêm (xóa mỡ): đánh giá ngấm thuốc"],
+        ["3", "GD_T1 FS_SAG CE", "SAGG", "Sau tiêm", ""],
+        ["4", "GD_T1_TSE FS CE", "TRA", "Sau tiêm", ""],
+        ["5", "GD_T1_COR FS CE", "COR", "Sau tiêm", ""]
+      ], luuY: ["ExamCard chỉ gồm chuỗi sau tiêm, chạy nối tiếp sau ExamCard CSC."] }
+    ],
     tuKhoa: ["cot song co", "cervical spine", "c-spine", "thoat vi dia dem co", "tuy co", "mffe", "stir", "chen ep re than kinh"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Head-Neck Array Coil đa kênh chuyên dụng" },
@@ -9157,13 +9262,29 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-cs-co-axial-dia-dem.jpg", caption: "Tìm thoát vị: đặt lát Axial song song từng đĩa đệm (C2/3 → C7/T1), phủ từ mảnh sống dưới tới mảnh sống trên đĩa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.7" },
       { src: "images/mri/mri-cs-co-axial-khu-tru.jpg", caption: "Nghi u, chấn thương, tổn thương tủy: khối lát Axial liên tục vuông góc trục tủy cổ qua vùng tổn thương", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.6" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 276, 277 · Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 276, 277 · Protocol MRI cột sống chi tiết (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cs-nguc",
     phanHe: "ct-mri", modality: "MRI", nhom: "Cột sống",
     ten: "MRI cột sống ngực",
     chuoiXung: { chinh: ["Sagittal T1 TSE", "Sagittal T2 TSE", "Sagittal STIR", "Axial T2 TSE (khu trú đoạn tổn thương)"], boSung: ["Sagittal + Axial T1 FS + C (u, di căn, viêm tủy)"] },
+    examCards: [
+      { ten: "CSN TIEM THUOC", rows: [
+        ["1", "SURVEY_BFFE", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "SURVEY", "Geo8", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["3", "T2W_TSE_sag", "SAG", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["4", "T1W_TSE_sag", "SAG", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["5", "STIR_TSE_sag", "SAG", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["6", "T2W_TSE_DRIVE_HR", "AX", "Trước tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["7", "DWI_3b_RT", "AX1", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["8", "T1 mDIXON-SAG", "SAG", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["9", "STIR_TSE_COR", "cor", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["10", "T1 mDIXON-SAG CE", "SAG", "Sau tiêm (máy dừng để tiêm)", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["11", "mDIXON-W_COR CE", "cor", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["12", "T1 mDIXON-AX CE", "AX00", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: [] }
+    ],
     tuKhoa: ["cot song nguc", "thoracic spine", "t-spine", "ep tuy nguc", "di can xuong nguc", "viem tuy cat ngang", "ms tuy", "stir"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Spine Matrix Coil đa kênh vùng ngực" },
@@ -9212,13 +9333,24 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-cs-nguc-axial.jpg", caption: "Đặt lát Axial khu trú vuông góc đoạn tủy ngực tổn thương trên ảnh Sagittal T2 (đếm đốt sống theo marker định vị)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.12" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 278, 279 · Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 278, 279 · Protocol MRI cột sống chi tiết (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cs-tl",
     phanHe: "ct-mri", modality: "MRI", nhom: "Cột sống",
     ten: "MRI cột sống thắt lưng – cùng",
     chuoiXung: { chinh: ["Sagittal T1 TSE", "Sagittal T2 TSE", "Sagittal STIR", "Axial T2 TSE (song song từng đĩa L3/4, L4/5, L5/S1)"], boSung: ["Coronal Oblique STIR (khớp cùng chậu)", "Axial + Sagittal T1 FS + C (mổ cũ / xơ sẹo, viêm, u)"] },
+    examCards: [
+      { ten: "CSTL(NEW)", rows: [
+        ["1", "SURVEY_BFFE", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_TSE_sag", "SAG", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["3", "SCOUT_WHOLESPINE", "SAG…", "Định vị toàn cột sống", "Định vị toàn bộ cột sống để đếm đốt sống"],
+        ["4", "STIR_TSE_COR", "cor", "Không tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["5", "T2W_TSE_DRIVE_HR", "AX", "Không tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["6", "STIR_TSE_Sag", "SAG", "Không tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["7", "T1W_TSE_sag", "SAG", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"]
+      ], luuY: ["SCOUT_WHOLESPINE dùng đếm đốt sống từ C2, tránh nhầm tầng (đốt sống chuyển tiếp).", "Axial song song từng đĩa đệm L1/2 → L5/S1 (thường 5 group, mỗi group ≥ 5 lát bao phủ tổn thương)"] }
+    ],
     tuKhoa: ["cot song that lung", "lumbar spine", "l-spine", "thoat vi dia dem", "truot dot song", "fbss", "mo cu", "ap xe co that lung chau", "psoas", "khop cung chau", "modic"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Spine Matrix Coil vùng thắt lưng – cùng" },
@@ -9269,7 +9401,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-cs-tl-axial-dia-dem.jpg", caption: "Đặt lát Axial song song từng khoảng đĩa đệm L3/4, L4/5, L5/S1: 3–4 lát/tầng, từ bờ dưới thân trên tới bờ trên thân dưới", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 9.16" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 280, 281 · Protocol MRI cột sống chi tiết (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 280, 281 · Protocol MRI cột sống chi tiết (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-cs-toan-truc",
@@ -9324,6 +9456,23 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Bụng",
     ten: "MRI bụng — bệnh nhân hợp tác tốt (nín thở)",
     chuoiXung: { chinh: ["Axial Dual-Echo Dixon T1 FFE (In / Out-of-Phase) — nín thở 15 s", "Axial T2 TSE FS (Respiratory Triggered)", "Axial SS-TSE (HASTE)", "DWI / ADC (b0, b50, b800)", "3D e-THRIVE Dynamic: trước tiêm + 4 thì sau tiêm (nín thở 12–15 s/thì)"], boSung: ["MRCP 3D DRIVE (bệnh lý tụy – đường mật)", "MRCP 2D Thick-Slab SS-TSE (xem nhanh cây mật – tụy)", "Thì tế bào gan phút 15–20 (khi dùng Primovist)"] },
+    examCards: [
+      { ten: "BUNG NIN THO", rows: [
+        ["1", "SURVEY_BFFE", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2_TSE_BH", "COR", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["3", "T2W_TSE", "AX", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["4", "cs_mDIXON_all", "AX", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["5", "T2W_SPAIR", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["6", "DWI_3b_RT", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["7", "3D_GraSE_BH", "MRCP", "Trước tiêm", "MRCP: đường mật – ống tụy"],
+        ["", "*******TIEM THUOC******", "STOP", "Tiêm thuốc", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["8", "T1_mDIXON_AX", "AX", "Động học – ảnh nền", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["9", "2D_BOLUSTRAK", "COR…", "Theo dõi thuốc (Bolus Tracking)", "Theo dõi thuốc tới động mạch chủ để bắt đúng thì động mạch"],
+        ["10", "T1_mDIXON_AX", "AX", "Động học – thì ĐM, TM cửa", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["11", "T1 DIXON COR", "COR", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["12", "T1_mDIXON_AX MUON", "AX", "Sau tiêm – thì muộn", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: ["BH = nín thở (breath-hold). Nhóm động học: chụp ảnh nền → Bolus Tracking → thì động mạch khi thuốc tới động mạch chủ (trễ 3–4 giây) → thì tĩnh mạch cửa."] }
+    ],
     tuKhoa: ["mri bung", "abdomen", "gan", "lien", "mrcp", "tuy", "than", "dynamic", "e-thrive", "thrive", "nin tho", "breath hold", "dixon", "hcc", "primovist", "tiem dong hoc", "care bolus"],
     thongSo: [
       { ten: "Đối tượng", giaTri: "BN trẻ, tỉnh táo, hợp tác tốt, nín thở ổn định 12–18 giây/lần phát xung" },
@@ -9403,13 +9552,27 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-bung-than-axial.jpg", caption: "Thận: khối lát Axial phủ từ cực trên tới cực dưới hai thận", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.13" },
       { src: "images/mri/mri-bung-thuong-than-axial.jpg", caption: "Thượng thận: lát Axial mỏng khu trú qua vùng thượng thận (trên cực trên thận)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.14" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 257, 258 · Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 257, 258 · Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-bung-tho-tu-do",
     phanHe: "ct-mri", modality: "MRI", nhom: "Bụng",
     ten: "MRI bụng — bệnh nhân thở tự do",
     chuoiXung: { chinh: ["Axial T2 TSE FS (Respiratory Triggered / Navigator)", "Axial SS-TSE (HASTE) thở tự do", "Free-Breathing DWI (NSA 4–6; b0, b50, b800)", "4D FreeBreathing Radial Stack-of-Stars: trước & sau tiêm (20–24 thì)"], boSung: ["MRCP 3D DRIVE + Triggering / Navigator (bệnh lý tụy – đường mật)"] },
+    examCards: [
+      { ten: "BUNG KHONG NIN THO", rows: [
+        ["1", "SURVEY_BFFE", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2_TSE_BH", "COR", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["3", "T2_AX_MVXD_RT_Fast", "AX1", "Trước tiêm", "T2 chống nhiễu chuyển động (MultiVane XD): giải phẫu"],
+        ["4", "T2_SPIR_AX_MVXD_HR_RT", "AX1", "Trước tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["5", "3D_Vane_XD_mDIXON", "AX", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["6", "DWI_3b_RT", "AX1", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["7", "MRCP DUONG MAT", "MRCP", "Trước tiêm", "MRCP: đường mật – ống tụy"],
+        ["", "*******TIEM THUOC******", "STOP", "Tiêm thuốc", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["8", "4D_FreeBreathing", "AX1", "Động học (tiêm)", "Động học 3D có tiêm, thở tự do: đường cong ngấm thuốc"],
+        ["9", "3D_Vane_XD_mDIXON", "AX1", "Sau tiêm – thì muộn", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: ["RT = kích hoạt theo nhịp thở; Vane/MVXD và 4D FreeBreathing cho phép thở tự do – dùng cho người già, trẻ em, người bệnh nặng.", "T2_TSE_BH vẫn là chuỗi nín thở: nếu người bệnh không nín thở được nên thay bằng bản thở tự do."] }
+    ],
     tuKhoa: ["mri bung", "tho tu do", "free breathing", "respiratory triggering", "dai tho", "bellows", "navigator", "4d radial", "stack of stars", "golden angle", "ss-tse", "haste", "dwi", "benh nhan nang"],
     thongSo: [
       { ten: "Đối tượng", giaTri: "BN cao tuổi, bệnh phổi/tim (COPD, suy tim), thở nông, trẻ em; nặng/hôn mê không nín thở được" },
@@ -9468,7 +9631,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-bung-than-axial.jpg", caption: "Thận: khối lát Axial phủ từ cực trên tới cực dưới hai thận", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.13" },
       { src: "images/mri/mri-bung-thuong-than-axial.jpg", caption: "Thượng thận: lát Axial mỏng khu trú qua vùng thượng thận (trên cực trên thận)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 11.14" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 257, 258 · Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 257, 258 · Protocol MRI vùng bụng & tiêm thuốc động học (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-bung-ruot-thua-thai",
@@ -9499,6 +9662,18 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Mặt cổ",
     ten: "MRI mặt – cổ (u, viêm, áp xe, hạch, tuyến nước bọt)",
     chuoiXung: { chinh: ["Axial T1W TSE", "Axial / Coronal / Sagittal T2W TSE", "Axial / Coronal T2 FS (hoặc STIR) — xóa mỡ", "Axial DWI / ADC (b0, b500, b1000)", "Axial T1 FS + C", "Coronal / Sagittal T1 FS + C"], boSung: ["3D T1 e-THRIVE FS mỏng 1,5 mm (thay T1 FS + C 2D)", "Dynamic T1 3D e-THRIVE 5–6 thì (u tuyến nước bọt)", "STIR / T1 Dixon nếu T1 FS bị xảo ảnh"] },
+    examCards: [
+      { ten: "VUNG MAT CO", rows: [
+        ["1", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_MVXD_Sag", "SAG", "Trước tiêm", "T2 chống nhiễu chuyển động (MultiVane XD): giải phẫu"],
+        ["3", "T2W_MV_XD", "AX", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["4", "T2W_SPIR_MV_AX", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["5", "DWI_TSE", "AX", "Trước tiêm", "DWI không EPI: ít méo ảnh vùng nền sọ, xương thái dương"],
+        ["6", "T1 3D_Vane", "AX", "Trước tiêm", "3D T1 thở tự do (radial) trước tiêm"],
+        ["", "******TIEM THUOC******", "STOP", "Tiêm thuốc", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["7", "T1 3D_Vane_CE", "AX", "Sau tiêm", "3D T1 thở tự do sau tiêm: ngấm thuốc"]
+      ], luuY: ["MultiVane (MV/MVXD/Vane) giảm nhiễu do nuốt và thở; DWI_TSE ít méo ảnh vùng nền sọ – xoang."] }
+    ],
     tuKhoa: ["mat co", "vung co", "face neck", "u vom hong", "hau hong", "thanh quan", "ap xe khoang co", "hach co", "tuyen nuoc bot", "mang tai", "duoi ham", "warthin", "t1 fs"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Head-Neck Array Coil đa kênh chuyên dụng" },
@@ -9562,13 +9737,68 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-matco-co-coronal.jpg", caption: "Đặt lát Coronal trên ảnh định vị Sagittal: phủ từ bờ sau tủy cổ tới mặt trước cổ", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.47" },
       { src: "images/mri/mri-matco-co-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành bên trái tới thành bên phải hầu", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.49" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 248, 249 · Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 248, 249 · Protocol MRI mặt cổ & bệnh lý (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
+  },
+  {
+    id: "mri-matco-hau-hong",
+    phanHe: "ct-mri", modality: "MRI", nhom: "Mặt cổ",
+    ten: "MRI hầu họng",
+    tuKhoa: ["mri hau hong", "vom hong", "hau hong", "ung thu vom", "nasopharynx", "oropharynx"],
+    examCards: [
+      { ten: "Hau hong", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "cs_T2W_Cor_TSE PSS_3mm", "COR", "Trước tiêm", ""],
+        ["3", "T2W_TSE_3mm", "AX", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["4", "T2W_SPAIR_Sag_5mm", "SAG", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["5", "STIR_AX", "AX", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["6", "T2W_SPAIR_cor", "COR", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["7", "DWI_3b", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["8", "T1W_TSE_Cor", "Cor", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["9", "T1W_Ax_Fs_Pre", "AX", "Trước tiêm", "T1 xóa mỡ trước tiêm: nền so sánh"],
+        ["10", "T1W_TSE_AX", "AX", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["11", "T1W_Ax_Fs_CE", "AX", "Sau tiêm", "T1 sau tiêm (xóa mỡ): đánh giá ngấm thuốc"],
+        ["12", "T1W_Cor_Fs_CE", "COR", "Sau tiêm", "T1 sau tiêm (xóa mỡ): đánh giá ngấm thuốc"],
+        ["13", "T1W_Sag_Fs_CE", "SAG", "Sau tiêm", "T1 sau tiêm (xóa mỡ): đánh giá ngấm thuốc"]
+      ], luuY: [] }
+    ],
+    thongSo: [
+      { ten: "ExamCard", giaTri: "Hau hong" },
+      { ten: "Độ dày lát", giaTri: "3 mm (T2 COR/AX); SAG 5 mm" },
+      { ten: "Tiêm thuốc", giaTri: "T1 xóa mỡ AX/COR/SAG sau tiêm" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Tổn thương u vùng hầu họng (vòm, khẩu, hạ họng) và hạch cổ.",
+        "Viêm, nhiễm trùng, áp xe vùng hầu họng.",
+        "Chấn thương; một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Người bệnh mang thiết bị điện tử: máy điều hòa nhịp tim, máy chống rung, cấy ghép ốc tai, bơm thuốc tự động dưới da, Neurostimulator…", "Kẹp phẫu thuật kim loại nội sọ, hốc mắt, mạch máu < 6 tháng.",
+        "Sợ không gian kín, sợ nằm một mình; người bệnh không nằm yên được (có thể dùng an thần).", "Kẹp phẫu thuật kim loại > 6 tháng; người bệnh nặng cần thiết bị hồi sức bên người."
+      ]}
+    ],
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 248, 249 · Protocol MRI & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-matco-hoc-mat",
     phanHe: "ct-mri", modality: "MRI", nhom: "Mặt cổ",
     ten: "MRI hốc mắt (orbit)",
     chuoiXung: { chinh: ["Axial T1W", "Axial T2W", "Axial T2 FS / STIR mỏng 3 mm (song song dây TK thị)", "Coronal T2 FS / STIR mỏng 3 mm (vuông góc dây TK thị)", "T1 FS + C (Axial / Coronal / Sagittal chếch)"], anTS: ["Mặt cắt chủ lực"] },
+    examCards: [
+      { ten: "Orbit", rows: [
+        ["1", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "DWI_og", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["3", "cs_FLAIR", "AX", "Trước tiêm", "T2 xóa tín hiệu dịch: tổn thương nhu mô não"],
+        ["4", "cs_T1W_3D_TFE", "SAG", "Trước tiêm", "3D T1 lát mỏng, tái tạo đa mặt phẳng"],
+        ["5", "cs_T2W_Cor_TSE PSS", "COR", "Trước tiêm", ""],
+        ["6", "cs_T2W_TSE PSS", "AX", "Trước tiêm", ""],
+        ["7", "B_FFE_150 slices", "TK", "Trước tiêm", "Balanced FFE lát mỏng: hình thái dây thần kinh thị, bao thần kinh"],
+        ["8", "STIR_AX_IR delay 180", "TK", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["9", "T2W_SPIR_SAG L", "SAG L", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["10", "T2W_SPIR_SAG R", "SAG R", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["11", "T2W_SPIR_Cor", "Cor_…", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"]
+      ], luuY: ["ExamCard gồm cả các chuỗi sọ não (DWI, FLAIR, 3D T1) và chuỗi hốc mắt."] }
+    ],
     tuKhoa: ["hoc mat", "orbit", "u hoc mat", "viem hoc mat", "mat giap trang", "graves", "day than kinh thi", "co van nhan", "t1 fs"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Head / Head-Neck Array Coil" },
@@ -9606,7 +9836,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-matco-hoc-mat-axial-chech.jpg", caption: "Đặt lát Axial chếch song song dây thần kinh thị: từ bờ dưới ổ mắt tới trên giao thoa thị giác", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.40" },
       { src: "images/mri/mri-matco-hoc-mat-coronal.jpg", caption: "Đặt lát Coronal vuông góc dây thần kinh thị: phủ từ nhãn cầu tới sau giao thoa thị giác", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 8.41" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 240, 241 · Protocol MRI mặt cổ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 240, 241 · Protocol MRI mặt cổ & bệnh lý (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-matco-day-tk-so",
@@ -9658,6 +9888,23 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Chậu",
     ten: "MRI chậu – phụ khoa nữ",
     chuoiXung: { chinh: ["Sagittal T2W TSE High-Res (theo trục dọc tử cung)", "Axial-Obl T2W High-Res (vuông góc thân / cổ tử cung)", "Coronal-Obl T2W High-Res (song song thân tử cung)", "Axial T1W TSE + T1 Fat Sat", "Axial DWI / ADC (b0, b500, b800–1000)"], boSung: ["Dynamic 3D T1 FS + C (K cổ TC, K niêm mạc TC, u buồng trứng nghi ác, DIE)", "Axial / Coronal T1 FS + C"], anTS: ["Mặt phẳng T2 High-Res"] },
+    examCards: [
+      { ten: "TU CUNG 4MM", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_TSE_COR", "CorTC", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["3", "T2W_MVXD_sag", "SAG", "Trước tiêm", "T2 chống nhiễu chuyển động (MultiVane XD): giải phẫu"],
+        ["4", "T2W_TSE_ax", "AX", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["5", "T2W_SPAIR_AX", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["6", "T1W_TSE_ax", "AX", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["7", "DWI_3b", "TRA", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["8", "T2*_AX", "AX", "Trước tiêm", "T2*: phát hiện chảy máu, lắng đọng hemosiderin, vôi hóa"],
+        ["9", "T1_mDIXON PRE", "AX", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["10", "DWI_3b", "TRA", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["11", "T1_DIXON-COR_TIEM", "CorTC", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["12", "T1_mDIXON_TIEM", "AX", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["13", "T1_DIXON-SAG_TIEM", "SAG", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: ["\"CorTC\": coronal chếch theo trục thân tử cung."] }
+    ],
     tuKhoa: ["chau nu", "phu khoa", "female pelvis", "u xo tu cung", "adenomyosis", "lac noi mac", "endometriosis", "die", "u buong trung", "o-rads", "ung thu co tu cung", "ung thu niem mac tu cung", "junctional zone"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Body Array / Sense Torso Coil, phủ từ mào chậu xuống hết khớp mu & tầng sinh môn" },
@@ -9723,13 +9970,66 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 259, 262 · Protocol MRI chậu nữ & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 259, 262 · Protocol MRI chậu nữ & bệnh lý (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
+  },
+  {
+    id: "mri-chau-tinh-hoan-tre-em",
+    phanHe: "ct-mri", modality: "MRI", nhom: "Chậu",
+    ten: "MRI tinh hoàn trẻ em",
+    tuKhoa: ["mri tinh hoan", "tinh hoan tre em", "biu", "an tinh hoan", "u tinh hoan", "scrotum"],
+    examCards: [
+      { ten: "TINH HOAN NHI (n) (30m)", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_MVXD_sag", "SAG", "Trước tiêm", "T2 chống nhiễu chuyển động (MultiVane XD): giải phẫu"],
+        ["3", "T2W_SPAIR_cor", "Cor", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["4", "T2W_TSE_ax", "TRA", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["5", "T1W_TSE_Cor", "Cor", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["6", "STIR_TSE_Cor", "cor", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["7", "DWI_3b", "TRA", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["8", "STIR_TSE_Ax", "TRA", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["9", "mDIXON_Ax_Pre", "TRA", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["10", "SURVEY", "–", "Định vị lại (sau tiêm)", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["11", "mDIXON_Sag_CE", "Sag", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["12", "mDIXON_Cor_CE", "Cor", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["13", "mDIXON_Ax_CE", "TRA", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: ["Tổng thời gian dự kiến khoảng 30 phút.", "Chụp Survey lại trước chuỗi sau tiêm vì trẻ dễ cử động."] }
+    ],
+    thongSo: [
+      { ten: "ExamCard", giaTri: "TINH HOAN NHI (n) (30m)" },
+      { ten: "Thời gian", giaTri: "Khoảng 30 phút" },
+      { ten: "Chuẩn bị", giaTri: "Không cần nhịn ăn; an thần khi trẻ không hợp tác" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Tổn thương bìu, tinh hoàn khu trú hoặc lan tỏa chưa xác định rõ trên siêu âm.",
+        "Một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Người bệnh mang thiết bị điện tử: máy điều hòa nhịp tim, máy chống rung, cấy ghép ốc tai, bơm thuốc tự động dưới da, Neurostimulator…", "Kẹp phẫu thuật kim loại nội sọ, hốc mắt, mạch máu < 6 tháng.",
+        "Sợ không gian kín, sợ nằm một mình; người bệnh không nằm yên được (có thể dùng an thần).", "Kẹp phẫu thuật kim loại > 6 tháng; người bệnh nặng cần thiết bị hồi sức bên người."
+      ]}
+    ],
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 263, 264 · Protocol MRI & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-chau-tien-liet",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chậu",
     ten: "MRI tiền liệt tuyến (mpMRI, PI-RADS v2.1)",
     chuoiXung: { chinh: ["Sagittal T2W TSE", "Axial-Obl T2W High-Res ≤ 3 mm", "Coronal T2W High-Res", "Axial-Obl DWI / ADC (b0, b800–1000, high-b ≥ 1400)", "DCE Dynamic 3D + Gd (≤ 15 s/thì, kéo dài > 2 phút)", "Axial T1W / T2W FOV lớn (hạch & xương chậu)"], boSung: ["3D Dynamic thở tự do 4D Radial (BN không nín thở)"], anTS: ["Bộ xung mpMRI"] },
+    examCards: [
+      { ten: "TIEN LIET TUYEN(NEW)", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_MVXD_sag", "SAG", "Trước tiêm", "T2 chống nhiễu chuyển động (MultiVane XD): giải phẫu"],
+        ["3", "T2W_TSE_ax", "AX", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["4", "T2W_cor", "Cor", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["5", "T2W_SPAIR_AX", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["6", "T1W_TSE_AX", "AX", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["7", "DWI_3b", "TRA", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["8", "mDIXON-W_HR", "AX", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["9", "T2 AX HR", "AX", "Trước tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["10", "4D_FreeBreathing_DYNAMIC", "AX", "Động học (tiêm)", "Động học 3D có tiêm, thở tự do: đường cong ngấm thuốc"]
+      ], luuY: ["Đủ 3 thành phần đa thông số theo PI-RADS: T2 HR, DWI (kèm ADC), động học có tiêm (DCE).", "T2 AX HR đặt vuông góc trục tuyến tiền liệt."] }
+    ],
     tuKhoa: ["tien liet tuyen", "prostate", "mpmri", "pi-rads", "pirads", "dwi", "adc", "dce", "vung ngoai vi", "pz", "vung chuyen tiep", "tz", "ung thu tien liet tuyen", "phu khoa nam"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Pelvic Phased-Array Coil (tối đa SNR vùng tiểu khung)" },
@@ -9796,13 +10096,44 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 271 · Protocol MRI tiền liệt tuyến mpMRI (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 271 · Protocol MRI tiền liệt tuyến mpMRI (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-chau-ro-hau-mon",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chậu",
     ten: "MRI đường rò & áp xe hậu môn",
     chuoiXung: { chinh: ["Sagittal T2W (định vị góc nghiêng ống hậu môn)", "Axial-Obl T2 FS / STIR ≤ 3 mm (vuông góc ống hậu môn)", "Coronal-Obl T2 FS / STIR ≤ 3 mm (song song ống hậu môn)", "Axial-Obl T2W High-Res", "Coronal-Obl T2W High-Res", "T1 FS + C 3 mặt phẳng (bắt buộc)"], anTS: ["Mặt cắt chủ lực"] },
+    examCards: [
+      { ten: "Duong ro", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_SPAIR_cor", "Cor", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["3", "T2W_SPAIR_SAG", "SAG", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["4", "T2W_SPAIR_ax", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["5", "T1_DIXON-Ax_PRE", "AX", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["6", "T2 AX HR", "AX", "Trước tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["7", "DWI_AX", "TRA", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["8", "T1_DIXON-AX_CE", "AX", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["9", "T1_DIXON-COR", "Cor", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["10", "T1_DIXON-SAG", "SAG", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["", "FOV 200 (mục tùy chọn)", "–", "Tùy chọn", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["11", "T1_DIXON-Ax_PRE", "AX", "Tùy chọn – trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["12", "T1_DIXON-AX_CE", "AX", "Tùy chọn – sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: ["Nhóm \"FOV 200\" dùng khi cần thu hẹp trường nhìn quanh ống hậu môn (đường rò nhỏ): chụp T1 DIXON trước và sau tiêm FOV 200 thay cho cặp FOV lớn."] },
+      { ten: "AP XE HAU MON 3MM", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_SPAIR_SAG", "SAG", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["3", "T2W_SPAIR_cor", "Cor", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["4", "T2W_SPAIR_ax", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["5", "T1_mDIXON", "AX", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["6", "T2 AX HR", "AX", "Trước tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["7", "DWI_3b", "TRA", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["8", "T1W_TSE_AX", "AX", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["9", "T1_mDIXON CE", "AX", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["10", "T1_DIXON-COR", "Cor", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["11", "T1_DIXON-SAG", "SAG", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["12", "T1W_TSE_AX CE", "AX", "Sau tiêm", "T1 sau tiêm (xóa mỡ): đánh giá ngấm thuốc"]
+      ], luuY: [] }
+    ],
     tuKhoa: ["ro hau mon", "duong ro hau mon", "ap xe hau mon", "anal fistula", "perianal abscess", "parks", "co that", "tang sinh mon", "stir", "t1 fs", "co nang hau mon"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Pelvic Phased-Array Coil, phủ từ mào chậu đến tầng sinh môn" },
@@ -9860,13 +10191,28 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 260, 261 · Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 260, 261 · Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-chau-ung-thu-truc-trang",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chậu",
     ten: "MRI ung thư trực tràng (chẩn đoán giai đoạn)",
     chuoiXung: { chinh: ["Sagittal T2W High-Res (định vị u thấp / giữa / cao)", "Axial-Obl T2W High-Res ≤ 3 mm VUÔNG GÓC thành trực tràng tại u", "Axial DWI / ADC (b0, b800, b1000–1400)"], boSung: ["Coronal-Obl T2W (u thấp)", "3D T1 FS e-THRIVE + C (nghi tái phát, sau NCRT, xâm lấn bàng quang)"], anTS: ["Mặt cắt quyết định"] },
+    examCards: [
+      { ten: "TRUC TRANG(2.5mm)", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_MVXD_sag", "SAG", "Trước tiêm", "T2 chống nhiễu chuyển động (MultiVane XD): giải phẫu"],
+        ["3", "T2W_SPAIR_cor", "Cor", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["4", "DWI_3b", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["5", "T2W_SPAIR_AX", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["6", "T2 HR_COR", "Cor", "Trước tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["7", "T2 AX HR_1", "AX", "Trước tiêm", "T2 độ phân giải cao, lát mỏng: chi tiết giải phẫu, giai đoạn u"],
+        ["8", "mDIXON-Ax-PRE", "AX", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["9", "mDIXON-W_AX_CE", "AX", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["10", "mDIXON_SAG_CE", "Sag", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["11", "mDIXON_COR_CE", "Cor", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: ["T2 HR (độ phân giải cao, lát 2,5 mm) đặt vuông góc và song song với trục khối u để đánh giá giai đoạn T, mạc treo trực tràng."] }
+    ],
     tuKhoa: ["ung thu truc trang", "rectal cancer", "dai trang doan thap", "t-staging", "t-stage", "mrf", "crm", "ncrt", "mac treo truc trang", "dwi", "gel truc trang"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Pelvic Phased-Array Coil, phủ mào chậu → tầng sinh môn" },
@@ -9922,7 +10268,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-chau-axial.jpg", caption: "Đặt lát Axial phủ khung chậu: từ sàn chậu tới mào chậu trên ảnh định vị Coronal. Các lát chếch theo tử cung / tiền liệt tuyến / ống hậu môn / trực tràng đặt trên ảnh Sagittal T2 theo protocol khoa", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.5" },
       { src: "images/mri/mri-chau-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh định vị Coronal: phủ từ thành chậu trái tới thành chậu phải", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 12.3" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 259, 262 · Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 259, 262 · Protocol MRI đường rò hậu môn & ung thư trực tràng (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -9934,6 +10280,21 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
     ten: "MRI xương & mô mềm chi",
     chuoiXung: { chinh: ["T1W TSE (≥ 2 mặt phẳng, phủ toàn bộ chiều dài xương)", "T2 FS / STIR (Axial & Coronal / Sagittal)", "PD FS (Axial / Coronal)", "Axial DWI / ADC (b0, 500, 800–1000)", "Axial T2* mFFE / GE"], boSung: ["T1 FS + C 3 mặt phẳng (nghi u, viêm xương tủy, áp xe)", "T1 3D e-THRIVE Dynamic (DCE 5–6 thì) + ảnh trừ", "T2 FS FOV lớn so sánh 2 bên"] },
+    examCards: [
+      { ten: "Mo mem Dui", rows: [
+        ["1", "SURVEY", "L", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "STIR_TSE_Cor", "Cor", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["3", "T1W_TSE_Cor", "Cor", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["4", "DWI_b0-1000", "TRA", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["5", "T2W_TSE_ax", "TRA", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["6", "T2W_SPAIR_Sag", "SAG", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["7", "T2W_TSE_Cor", "Cor", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["8", "mDIXON-Tra PRE_in+op_W+F", "TRA", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["9", "mDIXON-Tra CE_in+op_W+F", "TRA", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["10", "mDIXON-SAG CE", "SAG", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["11", "mDIXON-SAG CE", "COR", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: [] }
+    ],
     tuKhoa: ["xuong chi", "mo mem chi", "canh tay", "cang tay", "dui", "cang chan", "u xuong", "osteosarcoma", "ewing", "u mo mem", "sarcoma", "lipoma", "liposarcoma", "viem xuong tuy", "ap xe", "penumbra", "skip lesion", "dce"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Body Array / Torso / Dedicated Limb Coil; đặt chi ở Isocenter để xóa mỡ đều" },
@@ -9997,13 +10358,25 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-chi-xuong-dai-coronal.jpg", caption: "Đặt lát Coronal dọc trục chi, phủ toàn bộ chiều dài xương hai bên để so sánh và tìm tổn thương nhảy cóc; lát Axial vượt quá trên và dưới tổn thương", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.20" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 285, 286, 287, 288 · Protocol MRI xương & mô mềm chi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 285, 286, 287, 288 · Protocol MRI xương & mô mềm chi (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-vai",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
     ten: "MRI khớp vai",
     chuoiXung: { chinh: ["Coronal-Obl PD FS (song song gân trên gai)", "Sagittal-Obl PD FS (vuông góc gân trên gai)", "Axial-Obl PD FS (vuông góc ổ chảo)", "Coronal-Obl T1 TSE"], boSung: ["3D FFE (sụn viền / sụn khớp)", "Direct MR Arthrography — T1 FS 3 mặt phẳng (nghi rách SLAP / Bankart)"] },
+    examCards: [
+      { ten: "KHOP VAI NEW", rows: [
+        ["1", "SURVEY_FullFOV_Transversal", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "Survey_TE_SSh_(n)", "Geo1", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["3", "PDW_TSE_SPIR_COR", "Cor", "Không tiêm", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["4", "T2W_TSE_COR FS", "Cor", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["5", "T1W_TSE_SAG", "SAG", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["6", "T2W_TSE_SAG_FS", "SAG", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["7", "T2W_TSE_AX FS", "AX", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["8", "PDW_TSE_SPIR_TRA", "AX", "Không tiêm", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"]
+      ], luuY: ["COR chếch song song gân trên gai; SAG chếch vuông góc gân trên gai."] }
+    ],
     tuKhoa: ["khop vai", "shoulder", "chop xoay", "gan tren gai", "sun vien", "o chao", "slap", "bankart", "mr arthrography", "ctm"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Shoulder Dedicated Coil" },
@@ -10034,13 +10407,25 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-vai-sagittal-chech.jpg", caption: "Đặt lát Sagittal chếch trên ảnh Coronal chếch: vuông góc gân trên gai, phủ từ trong ổ chảo tới rãnh nhị đầu", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.9" },
       { src: "images/mri/mri-khop-vai-axial.jpg", caption: "Đặt lát Axial: phủ từ đỉnh khớp cùng – đòn tới dưới bờ dưới ổ chảo", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.3" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-goi",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
     ten: "MRI khớp gối",
     chuoiXung: { chinh: ["Sagittal-Obl PD FS (song song dây chằng chéo trước)", "Coronal PD FS", "Axial PD FS (khớp bánh chè – đùi)", "Coronal T1 TSE"], boSung: ["3D DESS / MEDIC (bản đồ sụn khớp)", "T1 FS + C (nghi u / viêm / nhiễm trùng sau mổ)"] },
+    examCards: [
+      { ten: "GOI P (NEW)", rows: [
+        ["1", "SURVEY_FullFOV_Transversal", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "SURVEY", "Geo1", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["3", "PDW_TSE_SPIR_COR", "COR", "Không tiêm", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["4", "T1W_TSE_COR", "COR", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["5", "T2W_TSE_AX FS", "AX", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["6", "cs3D_VIEW_T2W_3D", "SAG 3", "Không tiêm", ""],
+        ["7", "PDW_TSE_SPIR__SAG", "SAG", "Không tiêm", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["8", "T2W_TSE_SPAIR_SAG (PHU IT)", "SAG", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"]
+      ], luuY: ["\"GOI P\" = gối phải; khi chụp gối trái đổi bên định vị.", "SAG chếch theo dây chằng chéo trước; COR song song lồi cầu sau."] }
+    ],
     tuKhoa: ["khop goi", "knee", "acl", "day chang cheo truoc", "pcl", "sun chem", "meniscus", "sun khop", "dess", "medic"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Knee Dedicated Coil" },
@@ -10069,13 +10454,35 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-goi-sagittal-chech.jpg", caption: "Đặt lát Sagittal chếch trên ảnh Axial: nghiêng 5–10° song song dây chằng chéo trước, phủ từ dây chằng bên ngoài tới dây chằng bên trong", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.11" },
       { src: "images/mri/mri-khop-goi-coronal.jpg", caption: "Đặt lát Coronal trên ảnh Sagittal: song song bờ sau hai lồi cầu đùi, phủ từ lồi cầu đùi (sau) tới xương bánh chè (trước)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.14" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-hang",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
     ten: "MRI khớp háng",
     chuoiXung: { chinh: ["Coronal STIR 2 bên (tầm soát, FOV 360–400)", "Coronal T1 2 bên", "PD FS Oblique 1 bên (song song cổ xương đùi)", "T1 Oblique 1 bên"], boSung: ["Direct MR Arthrography (nghi rách sụn viền ổ cối – FAI)"] },
+    examCards: [
+      { ten: "KHOP HANG(n)", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_SPAIR_cor", "COR", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["3", "T2W_SPAIR_Ax", "AX", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["4", "T2W_TSE_ax", "AX", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["5", "T2W_TSE_Cor", "COR", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["6", "T1W_TSE_Cor", "COR", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["7", "T2W_TSE_sag R", "SAG R", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["8", "T2W_TSE_sag L", "SAG L", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["9", "T1 mDIXON-AX-PRE", "AX", "Không tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["", "***Nghi gay co xuong dui***", "–", "Tùy chọn – nghi gãy cổ xương đùi", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["10", "T1W_TSE_Cor_3mm", "COR", "Tùy chọn", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["11", "STIR_TSE_Ax", "AX", "Tùy chọn", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["12", "STIR_TSE_COR", "COR", "Tùy chọn", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["", "***Option plus***", "–", "Tùy chọn mở rộng", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["13", "PDW_SPAIR_MVXD_COR", "COR", "Tùy chọn", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["14", "PDW_TSE_SAG", "SAG R", "Tùy chọn", "PD: hình thái sụn, dây chằng, gân"],
+        ["15", "PDW_TSE_TRA", "AX", "Tùy chọn", "PD: hình thái sụn, dây chằng, gân"],
+        ["16", "T1W_TSE_ax", "AX", "Tùy chọn", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"]
+      ], luuY: ["Nghi gãy cổ xương đùi: thêm T1W_TSE_Cor_3mm (và STIR) để phát hiện đường gãy ẩn.", "SAG R / SAG L: chọn theo bên háng cần khảo sát."] }
+    ],
     tuKhoa: ["khop hang", "hip", "avn", "hoai tu vo mach", "chom xuong dui", "gay co xuong dui", "fai", "va cham hang o coi", "sun vien o coi"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Body/Pelvic Array (tầm soát 2 bên) + Surface Coil (khu trú 1 bên)" },
@@ -10103,13 +10510,66 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-hang-axial.jpg", caption: "Đặt lát Axial 2 bên trên ảnh Coronal: phủ toàn bộ khớp háng hai bên (tầm soát)", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.3" },
       { src: "images/mri/mri-khop-hang-sagittal.jpg", caption: "Đặt lát Sagittal 1 bên: phủ từ mặt ngoài mấu chuyển lớn qua toàn bộ phần khớp của ổ cối", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.4" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
+  },
+  {
+    id: "mri-khop-cung-chau",
+    phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
+    ten: "MRI khớp cùng chậu",
+    tuKhoa: ["mri khop cung chau", "cung chau", "sacroiliac", "viem cot song dinh khop", "spa", "viem khop cung chau"],
+    examCards: [
+      { ten: "Khop cung chau (n)", rows: [
+        ["1", "SURVEY", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "T2W_TSE_sag", "Sag", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["3", "T1W_TSE_ax", "AX", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["4", "T2W_TSE_ax", "AX", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["5", "T2W_TSE_Cor", "COR", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["6", "STIR_TSE_COR", "COR", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["7", "T1W_TSE_cor", "COR", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["8", "T1 mDIXON-Cor", "COR", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["", "TIEM (điểm dừng tiêm thuốc)", "–", "Tiêm thuốc", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["9", "T1 mDIXON-Cor_CE", "COR", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["10", "T1 mDIXON-Sag", "Sag", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["11", "T1 mDIXON_Ax_cE", "AX", "Sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"],
+        ["", "Option", "–", "Tùy chọn", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"]
+      ], luuY: ["Mặt phẳng COR đặt chếch song song trục xương cùng."] }
+    ],
+    thongSo: [
+      { ten: "ExamCard", giaTri: "Khop cung chau (n)" },
+      { ten: "Mặt phẳng COR", giaTri: "Chếch song song trục xương cùng" },
+      { ten: "Tiêm thuốc", giaTri: "T1 mDIXON COR/SAG/AX sau tiêm" }
+    ],
+    noiDung: [
+      { tieuDe: "Chỉ định", items: [
+        "Viêm khớp cùng chậu (nghi viêm cột sống dính khớp, viêm khớp nhóm cột sống): phù tủy xương, bào mòn, thoái hóa mỡ quanh khớp.",
+        "Đánh giá tổn thương trong khớp, mức độ thoái hóa, viêm các cấu trúc quanh khớp; sưng, đau tại chỗ liên quan khớp.",
+        "Một số chỉ định khác theo hướng dẫn chẩn đoán và điều trị do Bộ Y tế ban hành."
+      ]},
+      { tieuDe: "Chống chỉ định & thận trọng", items: [
+        "Người bệnh mang thiết bị điện tử: máy điều hòa nhịp tim, máy chống rung, cấy ghép ốc tai, bơm thuốc tự động dưới da, Neurostimulator…", "Kẹp phẫu thuật kim loại nội sọ, hốc mắt, mạch máu < 6 tháng.",
+        "Sợ không gian kín, sợ nằm một mình; người bệnh không nằm yên được (có thể dùng an thần).", "Kẹp phẫu thuật kim loại > 6 tháng; người bệnh nặng cần thiết bị hồi sức bên người."
+      ]}
+    ],
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-khuyu",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
     ten: "MRI khớp khuỷu tay",
     chuoiXung: { chinh: ["Coronal-Obl PD FS (song song 2 lồi cầu cánh tay)", "Axial-Obl PD FS", "Sagittal PD FS", "T1 TSE"], boSung: ["3D FFE (đánh giá sụn)", "T1 FS + C (nghi u / viêm / áp xe)"] },
+    examCards: [
+      { ten: "K.Khuyu (Dr. Trang)", rows: [
+        ["1", "SURVEY_FullFOV_Transversal", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "SURVEY_SSh(n)", "Geo1 – L", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["3", "PDW_TSE_SPIR_Cor", "Cor – L", "Không tiêm", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["4", "T1W_TSE_SAG", "SAG", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["5", "T2W_TSE_SPIR_SAG", "SAG", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["6", "T2W_TSE_SPIR_TRA", "AX", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["7", "T2W_TSE_SPIR_Cor", "Cor", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["8", "T2W_TSE_Cor", "Cor", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["9", "T2W_TSE_Sag", "SAG – L", "Không tiêm", "T2: giải phẫu, tổn thương"]
+      ], luuY: ["Một số chuỗi đặt sẵn bên trái (L); đổi bên khi chụp khuỷu phải."] }
+    ],
     tuKhoa: ["khop khuyu", "elbow", "tennis elbow", "golfer elbow", "viem loi cau", "gan nhi dau", "superman"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Elbow / Surface Coil" },
@@ -10137,13 +10597,29 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-khuyu-axial.jpg", caption: "Đặt lát Axial trên ảnh Coronal: vuông góc trục dài xương cánh tay – cẳng tay", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.21" },
       { src: "images/mri/mri-khop-khuyu-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh Coronal: vuông góc mặt phẳng Coronal, phủ từ trong ra ngoài khớp khuỷu", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.18" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-co-tay",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
     ten: "MRI khớp cổ tay",
     chuoiXung: { chinh: ["Coronal PD FS (song song mỏm trâm quay – trâm trụ)", "Axial PD FS", "Sagittal PD FS", "T1 TSE"], boSung: ["3D FFE (dây chằng & sụn)", "Direct MR Arthrography (nghi rách TFCC / dây chằng nội tại)", "T1 FS + C (nghi u / viêm)"] },
+    examCards: [
+      { ten: "Co tay Dr. Thu", rows: [
+        ["1", "SURVEY_FullFOV_Transversal", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "SURVEY_SSh(n)", "Geo1 – L", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["3", "3D_mFFE_WATS", "AX", "Không tiêm", "3D gradient chọn lọc nước: sụn khớp, dây chằng nội khớp"],
+        ["4", "T1W_TSE_Cor", "COR", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["5", "cs3D_VIEW_PDW_SPAIR_COR", "COR", "Không tiêm", ""],
+        ["6", "T2W_TSE_Ax", "AX", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["7", "T2W_TSE_SPIR_Cor", "COR", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["", "*****OPTION****** (STOP)", "–", "Tùy chọn", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["8", "T2W_TSE_SPIR_TRA", "AX", "Tùy chọn", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["9", "PDW_TSE_SPIR_MVXD_COR", "COR", "Tùy chọn", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["10", "T2W_TSE_SPIR_SAG", "SAG", "Tùy chọn", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["11", "T2W_TSE_Cor", "COR", "Tùy chọn", "T2: giải phẫu, tổn thương"]
+      ], luuY: ["Máy dừng tại mục OPTION; các chuỗi phía sau chỉ chạy khi bác sĩ CĐHA yêu cầu.", "3D_mFFE_WATS: 3D gradient chọn lọc nước, đánh giá sụn và dây chằng nội khớp (TFCC)."] }
+    ],
     tuKhoa: ["khop co tay", "wrist", "tfcc", "sun soi tam giac", "day chang thuyen nguyet", "hoai tu xuong thuyen", "kienbock", "xuong nguyet"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Wrist Dedicated Coil" },
@@ -10171,13 +10647,45 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-co-tay-axial.jpg", caption: "Đặt lát Axial trên ảnh Coronal: qua khớp / vùng tổn thương", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.30" },
       { src: "images/mri/mri-khop-co-tay-sagittal.jpg", caption: "Đặt lát Sagittal trên ảnh Coronal: vuông góc mặt phẳng Coronal", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 13.33" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-khop-co-chan",
     phanHe: "ct-mri", modality: "MRI", nhom: "Chi & các khớp",
     ten: "MRI khớp cổ chân",
     chuoiXung: { chinh: ["Sagittal PD FS", "Axial-Obl PD FS", "Coronal-Obl PD FS", "T1 TSE"], boSung: ["STIR (cổ chân lệch tâm Isocenter)", "T1 FS + C (nghi u / viêm / áp xe)"] },
+    examCards: [
+      { ten: "CO CHAN", rows: [
+        ["1", "SURVEY_FullFOV_Transversal", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "SURVEY_RIGHT", "Geo4", "Định vị (chân phải)", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["3", "SURVEY_LEFT", "Geo1", "Định vị (chân trái)", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["4", "PDW_SPIR_SAG", "SAG", "Không tiêm", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["5", "T1W_TSE_COR", "COR", "Không tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["6", "PD_TSE_COR", "COR", "Không tiêm", "PD: hình thái sụn, dây chằng, gân"],
+        ["7", "PDW_SPIR_AX", "AX", "Không tiêm", "PD xóa mỡ: sụn, sụn chêm/sụn viền, dây chằng, phù xương"],
+        ["8", "T2W_TSE_SPIR_COR", "COR", "Không tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["9", "T2W_TSE_AX", "AX", "Không tiêm", "T2: giải phẫu, tổn thương"],
+        ["10", "T1W_TSE_Ax_FS", "AX", "Không tiêm", "T1 xóa mỡ trước tiêm: nền so sánh"],
+        ["", "Chan thuong them cs3D", "–", "Tùy chọn – chấn thương", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["11", "cs3D_mFFE_Xem xuong", "AX", "Tùy chọn", "3D gradient: đánh giá xương, đường gãy"],
+        ["12", "T2*_SAG", "SAG", "Tùy chọn", "T2*: phát hiện chảy máu, lắng đọng hemosiderin, vôi hóa"]
+      ], luuY: ["Chọn Survey theo bên chụp (Geo4 = phải, Geo1 = trái)."] },
+      { ten: "CO CHAN_Gan Achilles", rows: [
+        ["1", "SURVEY_FullFOV_Transversal", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "SURVEY_LEFT", "Geo1", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["3", "T2W_TSE_SPIR_SAG", "SAG", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["4", "T2W_TSE_SPIR_TRA", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["5", "T1W_TSE_Ax", "AX", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["6", "T2W_TSE_SPIR_COR", "COR", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["7", "T1W_TSE_sag", "SAG", "Trước tiêm", "T1: giải phẫu, tủy xương, mỡ, chảy máu bán cấp"],
+        ["8", "cs3D_VIEW_PD_SPAIR_SAG", "SAG", "Trước tiêm", ""],
+        ["9", "3D_PD_SAG", "SAG", "Trước tiêm", ""],
+        ["10", "DWI_0-1000", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["", "****Option****", "–", "Tùy chọn (có tiêm)", "Mục đánh dấu trong ExamCard (không phải chuỗi xung)"],
+        ["11", "mDIXON-Ax-PRE", "AX", "Tùy chọn – trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["12", "mDIXON-Ax-CE", "AX", "Tùy chọn – sau tiêm", "T1 mDIXON sau tiêm: đánh giá ngấm thuốc, ảnh nước/mỡ tách biệt"]
+      ], luuY: ["AX đặt vuông góc với trục gân Achilles; SAG song song trục gân."] }
+    ],
     tuKhoa: ["khop co chan", "ankle", "gan achilles", "day chang sen mac", "got mac", "can ban chan", "vom sen", "olt"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Ankle / Foot Dedicated Coil" },
@@ -10205,7 +10713,7 @@ window.SOTAY_QUYTRINH = [
       { src: "images/mri/mri-khop-co-chan-axial.jpg", caption: "Đặt lát Axial trên ảnh Sagittal: phủ từ gốc gân Achilles tới hết xương gót", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.22" },
       { src: "images/mri/mri-khop-co-chan-coronal.jpg", caption: "Đặt lát Coronal trên ảnh Sagittal: phủ từ gân Achilles tới nền các xương bàn chân", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 14.26" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 282, 283 · Protocol MRI khớp ngoại vi (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
 
   /* ============================================================ */
@@ -10217,6 +10725,20 @@ window.SOTAY_QUYTRINH = [
     phanHe: "ct-mri", modality: "MRI", nhom: "Vú",
     ten: "MRI động học tuyến vú (DCE-MRI, BI-RADS)",
     chuoiXung: { chinh: ["Axial T2W Fat Sat / STIR", "Axial T1W Non-Fat Sat", "Axial DWI / ADC (b0, b800–1000)", "DCE 3D T1 FS (mTHRIVE): 1 thì Native + 5–6 thì sau tiêm, 60 s/thì", "Coronal T1 FS sau tiêm (hạch nách)"] },
+    examCards: [
+      { ten: "VU", rows: [
+        ["1", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["2", "VISTA", "AX", "Trước tiêm", "3D T2 TSE lát mỏng, tái tạo đa mặt phẳng"],
+        ["3", "T2W_TSE", "AX", "Trước tiêm", "T2: giải phẫu, tổn thương"],
+        ["4", "T2W_SPAIR", "AX", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["5", "STIR_COR", "COR", "Trước tiêm", "Xóa mỡ STIR: phù tủy xương, phù mô mềm, dịch"],
+        ["6", "T2W_SPAIR_SAG P", "PHẢI", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["7", "T2W_SPAIR_SAG L", "TRÁI", "Trước tiêm", "T2 xóa mỡ: phù, dịch, tổn thương"],
+        ["8", "DWI_SSh", "AX", "Trước tiêm", "Khuếch tán: phát hiện tổn thương hạn chế khuếch tán (u, áp xe), tính ADC"],
+        ["9", "3D_Vane_XD_mDIXON", "AX1", "Trước tiêm", "T1 mDIXON trước tiêm: nền so sánh, phân biệt mỡ – nước"],
+        ["10", "4D_FreeBreathing", "AX", "Động học (tiêm)", "Động học 3D có tiêm, thở tự do: đường cong ngấm thuốc"]
+      ], luuY: ["4D_FreeBreathing là chuỗi động học: bắt đầu chụp đồng thời với tiêm thuốc tương phản từ."] }
+    ],
     tuKhoa: ["vu", "tuyen vu", "breast", "dce-mri", "dce", "dynamic", "bi-rads", "birads", "duong cong dong hoc", "kinetic", "ung thu vu", "idc", "ilc", "dcis", "subtraction", "mip", "prone"],
     thongSo: [
       { ten: "Cuộn thu (Coil)", giaTri: "Breast Dedicated Phased-Array Coil (7–16 kênh) — không dùng coil bề mặt thường" },
@@ -10275,7 +10797,7 @@ window.SOTAY_QUYTRINH = [
     hinhAnh: [
       { src: "images/mri/mri-vu-axial.jpg", caption: "Phạm vi Axial cả hai vú (nằm sấp): từ xương ức vào trong tới hõm nách ra ngoài; từ đuôi nách phía trên tới núm vú, phía sau phủ cơ ngực lớn và thành ngực", nguon: "Westbrook C. Handbook of MRI Technique, Fig. 10.25" }
     ],
-    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 255 · Protocol MRI vú & bệnh lý (1.5T Philips) — Khoa CĐHA BVHVGL"
+    nguon: "Westbrook — Handbook of MRI Technique · QĐ 622/QĐ-BYT, QT 255 · Protocol MRI vú & bệnh lý (1.5T Philips) & ExamCard máy MRI Philips — Khoa CĐHA BVHVGL"
   },
   {
     id: "mri-vu-tui-nguc",
