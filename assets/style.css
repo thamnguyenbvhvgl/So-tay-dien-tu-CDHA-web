@@ -327,6 +327,10 @@ table.bang th { background: var(--brand-solid); color: #fff; font-weight: 700; f
 table.bang tbody tr:nth-child(even) td { background: var(--surface-2); }
 table.bang td:first-child { font-weight: 600; color: var(--brand-ink); white-space: nowrap; }
 @media (max-width: 560px) { table.bang td:first-child { white-space: normal; } }
+table.bang.lc td:first-child { white-space: normal; }
+table.bang.lc.c2 th:first-child { width: 42%; }
+table.bang.lc.c3 th:first-child { width: 30%; }
+table.bang.lc.c4 th:first-child { width: 24%; }
 
 /* mục khẩn cấp (đột quỵ): băng đỏ cảnh báo */
 .khan-banner { background: #dc2626; color: #fff; font-weight: 800; letter-spacing: .01em;

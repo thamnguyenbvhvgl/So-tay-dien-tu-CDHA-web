@@ -224,7 +224,10 @@
       else if (nt.indexOf("lưu ý") === 0) { cls = "sec callout note"; ico = "💡 "; }
       h += '<div class="' + cls + '"><h3>' + ico + esc(s.tieuDe) + "</h3>";
       if (s.bang && s.bang.rows && s.bang.rows.length) {
-        h += '<div class="bang-wrap"><table class="bang"><thead><tr>' +
+        // cột đầu dài (tên bệnh…) → cho xuống dòng, chia cột cân đối; nhãn ngắn giữ 1 dòng
+        var longFirst = s.bang.rows.some(function (r) { return ((r && r[0]) || "").length > 28; });
+        var tcls = longFirst ? " lc c" + Math.min((s.bang.cols || []).length, 4) : "";
+        h += '<div class="bang-wrap"><table class="bang' + tcls + '"><thead><tr>' +
              (s.bang.cols || []).map(function (c) { return "<th>" + esc(c) + "</th>"; }).join("") +
              "</tr></thead><tbody>" +
              s.bang.rows.map(function (r) {

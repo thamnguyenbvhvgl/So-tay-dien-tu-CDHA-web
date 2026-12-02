@@ -7,7 +7,7 @@
 <script src="assets/gate.js"></script>
 <script src="assets/log.js"></script>
 <title>Chọn Protocol Chụp – Sổ tay điện tử CĐHA</title>
-<link rel="stylesheet" href="assets/style.css?v=20261202">
+<link rel="stylesheet" href="assets/style.css?v=20261203">
 <style>
   /* ---- layout 3 cột cho màn hình chọn protocol ---- */
   .pb-wrap { max-width: 1480px; margin: 0 auto; padding: 0 14px 30px; }
@@ -43,6 +43,10 @@
   .rtile .cnt { color: var(--text-soft); font-size: 11.5px; font-weight: 500; }
   /* ô đang chọn: nền tint tối + viền màu vùng + chữ thường — tương phản đạt */
   .rtile.active { background: var(--surface-2); background: color-mix(in srgb, var(--rc,#888) 16%, var(--surface)); border-color: var(--rc,#888); color: var(--text); }
+  /* 3 nhóm XQ chuyên đề (chấn thương, trẻ em, đặc biệt): hàng riêng, viền đỏ */
+  .rbreak { flex-basis: 100%; height: 0; }
+  .rtile.hl { border: 2px solid #d81f26; }
+  .rtile.hl:hover, .rtile.hl.active { border-color: #d81f26; }
 
   /* cột 2: danh mục kỹ thuật */
   .subnote { font-size: 12.5px; color: var(--brand-ink); background: var(--surface-2);
@@ -179,6 +183,10 @@
   .pbang tbody tr:nth-child(even) td { background: var(--surface-2); }
   .pbang td:first-child { font-weight: 600; color: var(--brand-ink); white-space: nowrap; }
   @media (max-width: 560px) { .pbang td:first-child { white-space: normal; } }
+  .pbang table.lc td:first-child { white-space: normal; }
+  .pbang table.lc.c2 th:first-child { width: 42%; }
+  .pbang table.lc.c3 th:first-child { width: 30%; }
+  .pbang table.lc.c4 th:first-child { width: 24%; }
   /* khung callout: Cảnh báo (đỏ) / Lưu ý (vàng) */
   .psec.callout { padding: 9px 11px; border-radius: 9px; border: 1px solid; border-left-width: 4px; }
   .psec.callout h4::before { display: none; }
@@ -302,9 +310,9 @@
     ];
     var EXTRAS = {
       "X-quang": [
-        { id:10, ten:"XQ chấn thương & tại giường", en:"Trauma & Mobile", icon:"🚑", color:"#b2403a" },
-        { id:11, ten:"XQ trẻ em", en:"Pediatric", icon:"🧸", color:"#e0661b" },
-        { id:9, ten:"XQ đặc biệt (cản quang)", en:"Special / Contrast", icon:"💧", color:"#2b8a9e" },
+        { id:10, ten:"XQ chấn thương & tại giường", en:"Trauma & Mobile", icon:"🚑", color:"#b2403a", hl:true },
+        { id:11, ten:"XQ trẻ em", en:"Pediatric", icon:"🧸", color:"#e0661b", hl:true },
+        { id:9, ten:"XQ đặc biệt (cản quang)", en:"Special / Contrast", icon:"💧", color:"#2b8a9e", hl:true },
         { id:8, ten:"Thông số & Kỹ thuật", en:"Technique & Physics", icon:"⚙️", color:"#5a6679" }
       ],
       "CT": [
@@ -417,10 +425,14 @@
     });
     // MRI: chỉ hiện ô nhóm đã có nội dung (nhóm chưa soạn sẽ tự xuất hiện khi thêm mục)
     if (MODALITY === "MRI") REGIONS = REGIONS.filter(function (r) { return r.items.length > 0; });
-    REGIONS.forEach(function (r) {
+    var hlStarted = false;
+    REGIONS.forEach(function (r, i) {
       byId[r.id] = r;
-      var tile = el("button", "rtile",
-        '<span class="num">' + r.id + '</span><span>' + esc(r.ten) + '</span><span class="cnt">' + r.items.length + '</span>');
+      // nhóm chuyên đề (hl) xuống hàng riêng; số thứ tự hiển thị chạy liên tục theo vị trí (id nội bộ giữ nguyên cho liên kết)
+      if (r.hl && !hlStarted) { hlStarted = true; regionsBox.appendChild(el("span", "rbreak")); }
+      if (!r.hl && hlStarted) { hlStarted = false; regionsBox.appendChild(el("span", "rbreak")); }
+      var tile = el("button", "rtile" + (r.hl ? " hl" : ""),
+        '<span class="num">' + (i + 1) + '</span><span>' + esc(r.ten) + '</span><span class="cnt">' + r.items.length + '</span>');
       tile.title = r.en + ' — ' + r.items.length + ' kỹ thuật';
       tile.style.setProperty("--rc", r.color);
       tile.setAttribute("data-rid", r.id);
@@ -589,7 +601,10 @@
           var body = "", full = "";
           if (s.bang && s.bang.rows && s.bang.rows.length) {
             full = " psec-full";
-            body += '<div class="pbang"><table><thead><tr>' +
+            // cột đầu dài (tên bệnh…) → cho xuống dòng, chia cột cân đối; nhãn ngắn giữ 1 dòng
+            var longFirst = s.bang.rows.some(function (r) { return ((r && r[0]) || "").length > 28; });
+            var tcls = longFirst ? (' class="lc c' + Math.min((s.bang.cols || []).length, 4) + '"') : "";
+            body += '<div class="pbang"><table' + tcls + '><thead><tr>' +
               (s.bang.cols || []).map(function (c) { return '<th>' + esc(c) + '</th>'; }).join("") +
               '</tr></thead><tbody>' +
               s.bang.rows.map(function (r) {
