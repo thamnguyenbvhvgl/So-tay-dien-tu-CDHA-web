@@ -7,7 +7,7 @@
 <script src="assets/gate.js"></script>
 <script src="assets/log.js"></script>
 <title>Chọn Protocol Chụp – Sổ tay điện tử CĐHA</title>
-<link rel="stylesheet" href="assets/style.css?v=20261207">
+<link rel="stylesheet" href="assets/style.css?v=20261209">
 <style>
   /* ---- layout 3 cột cho màn hình chọn protocol ---- */
   .pb-wrap { max-width: 1480px; margin: 0 auto; padding: 0 14px 30px; }
@@ -133,6 +133,8 @@
   .ec-h .ttl { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--brand-ink); }
   .ec-h .nm { font-family: ui-monospace, Consolas, monospace; font-size: 14px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 7px; padding: 2px 8px; }
   .ec-h .cnt { font-size: 12px; color: var(--text-soft); font-weight: 600; margin-left: auto; }
+  .ec-h .dc { font-size: 12px; font-weight: 700; color: #b45309; }
+  :root[data-theme="dark"] .ec-h .dc { color: #fbbf24; }
   .ec-tw { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 9px; border: 1px solid var(--line); background: var(--surface); }
   .ec-t { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 620px; }
   .ec-t th { text-align: left; font-size: 11.5px; font-weight: 700; color: var(--text-soft); text-transform: uppercase; letter-spacing: .04em; padding: 7px 10px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
@@ -624,7 +626,8 @@
           var nSeq = c.rows.filter(function (r) { return r[0]; }).length;
           var cls = function (p) { return /Định vị/.test(p) ? "pos" : /Sau tiêm|muộn/.test(p) ? "post" : /Động học|Bolus|Theo dõi thuốc/.test(p) ? "dyn" : /Tùy chọn/.test(p) ? "opt" : "pre"; };
           return '<div class="ec">' +
-            '<div class="ec-h"><span class="ttl">' + (nen ? 'Nền: ExamCard' : 'ExamCard trên máy') + '</span><b class="nm">' + esc(c.ten) + '</b><span class="cnt">' + nSeq + ' chuỗi</span></div>' +
+            '<div class="ec-h"><span class="ttl">' + (nen ? 'Nền: ExamCard' : c.dieuChinh ? 'ExamCard điều chỉnh' : 'ExamCard trên máy') + '</span><b class="nm">' + esc(c.ten) + '</b>' +
+              (c.dieuChinh || c.phan ? '<span class="dc">' + esc(c.dieuChinh || c.phan) + '</span>' : '') + '<span class="cnt">' + nSeq + ' chuỗi</span></div>' +
             '<div class="ec-tw"><table class="ec-t"><thead><tr><th>#</th><th>Chuỗi xung (tên trên máy)</th><th>Mặt phẳng</th><th>Giai đoạn</th><th>Mục đích</th></tr></thead><tbody>' +
             c.rows.map(function (r) {
               if (!r[0]) return '<tr class="mk"><td colspan="5"><span>' + esc(r[3] && r[3] !== "–" ? r[3] : r[1].replace(/\*/g, "").trim()) + '</span></td></tr>';

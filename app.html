@@ -7,7 +7,7 @@
 <script src="assets/gate.js"></script>
 <script src="assets/log.js"></script>
 <title>Sổ tay điện tử CĐHA</title>
-<link rel="stylesheet" href="assets/style.css?v=20261207">
+<link rel="stylesheet" href="assets/style.css?v=20261209">
 <style>
   /* ===== THANH ỨNG DỤNG (dùng chung mọi màn hình) ===== */
   .appbar { position: sticky; top: 0; z-index: 30; background: var(--surface);
@@ -458,7 +458,7 @@
     lbx.onclick = function(e){ if (e.target === lbx) closeLb(); };
     document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !lbx.hidden) closeLb(); });
     function iframePane(src, title) {
-      src = src + (src.indexOf("?") >= 0 ? "&" : "?") + "v=20261207";
+      src = src + (src.indexOf("?") >= 0 ? "&" : "?") + "v=20261209";
       var wrap = el("div");
       wrap.innerHTML = '<iframe src="' + src + '" title="' + esc(title) + '" scrolling="no" ' +
         'style="display:block;width:100%;height:720px;border:1px solid var(--line);border-radius:10px;background:var(--bg)"></iframe>';
