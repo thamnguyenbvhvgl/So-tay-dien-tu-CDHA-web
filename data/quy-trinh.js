@@ -8749,7 +8749,19 @@ window.SOTAY_QUYTRINH = [
     khanCap: true,
     ten: "MRI đột quỵ / nhồi máu não cấp",
     chuoiXung: { chinh: [], anTS: ["1. Axial DWI/ADC", "2. Axial GRE/SWI", "3. Axial FLAIR", "4. MRA TOF-3D", "5. T1 3D TFE", "6. Axial T2W FSE"] },
-    examNen: "mri-so-nao-thuong-quy",
+    // Cùng các chuỗi của ExamCard SO NAO THUONG QUY, xếp lại theo thứ tự ưu tiên đột quỵ (1–6)
+    examCards: [
+      { ten: "SO NAO THUONG QUY", dieuChinh: "Xếp theo thứ tự ưu tiên đột quỵ", rows: [
+        ["–", "Survey", "–", "Định vị", "Ảnh định vị, lập kế hoạch các mặt cắt"],
+        ["1", "DWI_og", "AX", "Không tiêm", "CHỤP ĐẦU TIÊN — nhồi máu tối cấp (1–4h), tính ADC xác định tuổi tổn thương"],
+        ["2", "cs_SWIp", "AX", "Không tiêm", "Loại trừ xuất huyết trước khi cân nhắc tiêu sợi huyết; vi xuất huyết"],
+        ["3", "cs_FLAIR", "AX", "Không tiêm", "Diện phù nề và tổn thương chất trắng"],
+        ["4", "cs_TOF 3D", "DM", "Không tiêm", "Tắc/hẹp động mạch nội sọ và vòng Willis"],
+        ["5", "cs_T1W_3D_TFE", "SAG", "Không tiêm", "Ảnh T1 thể tích, tái tạo đa mặt phẳng"],
+        ["6", "cs_T2W_TSE PSS", "AX", "Không tiêm", "Tổn thương nhu mô kéo dài thời gian T2"],
+        ["7", "cs_T2W_COR", "COR", "Không tiêm", "Chụp sau cùng (ngoài 6 chuỗi ưu tiên)"]
+      ], luuY: ["ExamCard thường quy trên máy xếp thứ tự khác (FLAIR, T1, TOF trước SWI): kéo lại thứ tự theo bảng này trước khi chạy.", "\"DM\" là mặt phẳng đặt riêng cho chuỗi mạch (TOF), lấy vùng đa giác Willis."] }
+    ],
     tuKhoa: ["dot quy", "stroke", "nhoi mau", "dwi", "adc", "lvo"],
     thongSo: [
       { ten: "1. Axial DWI/ADC", giaTri: "Bắt buộc đầu tiên — phát hiện nhồi máu tối cấp (1–4h), xác định tuổi tổn thương" },
