@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nguồn &amp; giấy phép — Giải phẫu hình ảnh</title>
+<link rel="stylesheet" href="../assets/style.css?v=20261212">
+<style>
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.55; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 18px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 26px 0 8px; }
+  .lead { color: var(--text-soft); margin: 0 0 18px; }
+  .src { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+  .src b { display: block; }
+  .lic { display: inline-block; font-size: 12.5px; padding: 1px 9px; border-radius: 999px; background: var(--brand-wash); color: var(--brand-ink); margin: 4px 0; }
+  a { color: var(--brand); }
+  small, .note { color: var(--text-soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Nguồn dữ liệu &amp; giấy phép</h1>
+  <p class="lead">Phân hệ <b>Giải phẫu hình ảnh</b> — Sổ tay điện tử CĐHA, Khoa Chẩn đoán hình ảnh, Bệnh viện Hùng Vương Gia Lai.
+    Toàn bộ dữ liệu dưới đây là dữ liệu mở; <b>không dùng ảnh hay dữ liệu người bệnh của bệnh viện</b>.</p>
+
+  <h2>Mô hình 3D</h2>
+  <div class="src">
+    <b>Z-Anatomy</b>
+    <span class="lic">CC BY-SA 4.0</span>
+    <div>Mô hình giải phẫu 3D (hệ xương, động mạch, tĩnh mạch, thần kinh ngoại biên), tên Latin theo Terminologia Anatomica 2.
+      Nguồn: <a href="https://www.z-anatomy.com" target="_blank" rel="noopener">z-anatomy.com</a> ·
+      <a href="https://github.com/LluisV/Z-Anatomy" target="_blank" rel="noopener">github.com/LluisV/Z-Anatomy</a>.</div>
+    <div class="note">Z-Anatomy dựa trên BodyParts3D © The Database Center for Life Science (CC BY-SA 2.1 JP) và văn bản Wikipedia (CC BY-SA 3.0).
+      Mô hình đã được rút gọn lưới và nén để xem trên web. Theo điều khoản CC BY-SA, các tệp mô hình đã chỉnh sửa (thư mục <code>models/</code>) được chia sẻ lại cùng giấy phép CC BY-SA 4.0.
+      Không dùng các phần có giấy phép phi thương mại (tai trong, thận) của Z-Anatomy.</div>
+  </div>
+
+  <h2>Ảnh CT</h2>
+  <div class="src">
+    <b>TotalSegmentator dataset v2.0.1</b>
+    <span class="lic">CC BY 4.0</span>
+    <div>Ca s1278 (CT ngực) và s0119 (CT bụng – chậu), kèm phân vùng cấu trúc giải phẫu.
+      Wasserthal J. et al. <i>TotalSegmentator: Robust Segmentation of 104 Anatomic Structures in CT Images.</i> Radiology: Artificial Intelligence 2023.
+      Dữ liệu: <a href="https://doi.org/10.5281/zenodo.6802613" target="_blank" rel="noopener">doi 10.5281/zenodo.6802613</a>.</div>
+    <div class="note">Đã cắt vùng, áp cửa sổ và chuyển đường viền phân vùng thành nhãn vector. Ca bệnh đã được ẩn danh hoàn toàn bởi nhóm tác giả.</div>
+  </div>
+
+  <h2>Ảnh X-quang</h2>
+  <div class="src">
+    <b>X-quang ngực tái tạo (DRR) từ ca CT s1278</b>
+    <span class="lic">CC BY 4.0</span>
+    <div>Phim thẳng và nghiêng được <b>tính toán từ thể tích CT</b> (chiếu tia mô phỏng), không phải phim X-quang chụp thật.
+      Nhãn là hình chiếu của các cấu trúc phân vùng trên CT.</div>
+  </div>
+
+  <h2>Ảnh MRI</h2>
+  <div class="src">
+    <b>AOMIC-PIOP1 (OpenNeuro ds002785), sub-0001</b>
+    <span class="lic">CC0</span>
+    <div>Ảnh T1 sọ não 1 mm và phân vùng FreeSurfer (aparc+aseg).
+      Snoek L. et al. <i>The Amsterdam Open MRI Collection.</i> Scientific Data 2021.
+      <a href="https://doi.org/10.18112/openneuro.ds002785.v2.0.0" target="_blank" rel="noopener">doi 10.18112/openneuro.ds002785.v2.0.0</a>.</div>
+    <div class="note">Ảnh đã được làm mờ vùng mặt (defaced) bởi nhóm tác giả.</div>
+  </div>
+
+  <h2>Thuật ngữ</h2>
+  <div class="src">
+    <b>Tên tiếng Việt</b>
+    <div>Tên tiếng Việt được <b>dịch tự động</b> và đánh dấu “Dịch tự động” cho tới khi được Quản trị viên duyệt.
+      Người dùng bấm <b>Góp ý</b> trên thẻ thông tin cấu trúc để đề xuất tên đúng; góp ý được gửi về Quản trị viên xem xét.
+      Tên Latin theo Terminologia Anatomica 2 (dữ liệu đi kèm Z-Anatomy).</div>
+  </div>
+
+  <h2>Phần mềm</h2>
+  <div class="src">
+    <b>three.js r187</b> <span class="lic">MIT</span>
+    <div>Hiển thị 3D (kèm GLTFLoader, DRACOLoader, OrbitControls). Bộ giải nén Draco © Google, Apache 2.0.</div>
+  </div>
+
+  <p class="note">Nội dung dùng cho học tập và tham khảo nhanh, không thay thế sách giải phẫu hay chẩn đoán lâm sàng.</p>
+  <p><a href="index.html">← Về Giải phẫu hình ảnh</a></p>
+</main>
+</body>
+</html>

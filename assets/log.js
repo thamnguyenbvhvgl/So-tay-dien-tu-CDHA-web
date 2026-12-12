@@ -40,4 +40,18 @@
       } catch (e) {}
     }
   };
+  // Góp ý thuật ngữ / nhãn từ phân hệ Giải phẫu hình ảnh → cùng bảng Google Sheets, loai = "gopy-gp".
+  // p = { key, loai, de_xuat, ghi_chu, ten_hien, ten_en, trang_thai, vi_tri, url }
+  window.SOTAY_GOPY = function (p) {
+    if (!LOG_URL || !p || !p.key) return;
+    var s = function (x, n) { return String(x == null ? "" : x).slice(0, n || 300); };
+    var ten = "[" + s(p.loai, 10) + "] đề xuất: " + s(p.de_xuat, 120) + " | ghi chú: " + s(p.ghi_chu, 500) +
+      " | tên hiện: " + s(p.ten_hien, 120) + " (" + s(p.ten_en, 120) + ")" + (p.trang_thai ? " | " + s(p.trang_thai, 20) : "") +
+      " | vị trí: " + s(p.vi_tri, 80);
+    var body = JSON.stringify({ t: new Date().toISOString(), u: window.SOTAY_USER || "", loai: "gopy-gp", id: s(p.key, 120), ten: ten,
+      phanHe: "Giải phẫu hình ảnh", page: "giai-phau/" + s(p.url, 200) });
+    try {
+      fetch(LOG_URL, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain;charset=utf-8" }, body: body }).catch(function () {});
+    } catch (e) {}
+  };
 })();

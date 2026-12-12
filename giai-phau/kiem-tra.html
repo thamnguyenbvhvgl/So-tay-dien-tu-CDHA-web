@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kiểm tra — Giải phẫu hình ảnh</title>
+<style>
+  body { font: 14px/1.5 system-ui, sans-serif; margin: 20px; }
+  .ok { color: #0a7d32; } .bad { color: #c62828; font-weight: 700; }
+  #sum { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+  li { margin: 2px 0; }
+</style>
+</head>
+<body>
+<h1>Kiểm tra phân hệ Giải phẫu hình ảnh</h1>
+<p>Trang tự chạy các kiểm tra logic (chuẩn hóa chữ, tìm kiếm, chọn vùng trên ảnh, thuật ngữ) và kiểm tra dữ liệu. Không cần đăng nhập.</p>
+<div id="sum">Đang chạy…</div>
+<ul id="out"></ul>
+<script type="module">
+import { normalize } from "./js/chung/normalize.js";
+import { buildIndex, addWhere, search } from "./js/chung/search.js";
+import { initI18n, term, label, setMode } from "./js/chung/i18n.js";
+import { pointInPoly, prepare, hitTest } from "./js/lat-cat/hittest.js";
+import { DATA_BASE } from "./js/cau-hinh.js";
+
+const out = document.getElementById("out");
+let pass = 0, fail = 0;
+function check(name, cond, detail) {
+  const li = document.createElement("li");
+  li.className = cond ? "ok" : "bad";
+  li.textContent = (cond ? "✔ " : "✘ ") + name + (cond || detail == null ? "" : " — " + detail);
+  out.appendChild(li);
+  cond ? pass++ : fail++;
+}
+const eq = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+// ---- chuẩn hóa ----
+check("normalize: bỏ dấu và đ", normalize("Động mạch  CHỦ") === "dong mach chu", normalize("Động mạch  CHỦ"));
+check("normalize: ký tự lạ thành khoảng trắng", normalize("C1 (Atlas)") === "c1 atlas");
+check("normalize: null", normalize(null) === "");
+
+// ---- chọn vùng trên ảnh ----
+const sq = [[0, 0], [10, 0], [10, 10], [0, 10]];
+check("pointInPoly: trong", pointInPoly(5, 5, sq));
+check("pointInPoly: ngoài", !pointInPoly(15, 5, sq));
+const sl = prepare({ i: 0, labels: [
+  { key: "lon", area: 100, c: sq, holes: [[[4, 4], [6, 4], [6, 6], [4, 6]]] },
+  { key: "nho", area: 4, c: [[1, 1], [3, 1], [3, 3], [1, 3]] },
+  { key: "lo", area: 4, c: [[4.5, 4.5], [5.5, 4.5], [5.5, 5.5], [4.5, 5.5]] },
+] });
+check("hitTest: cấu trúc nhỏ trước", eq(hitTest(sl, 2, 2), ["nho", "lon"]), JSON.stringify(hitTest(sl, 2, 2)));
+check("hitTest: trong lỗ thì không thuộc cấu trúc lớn", eq(hitTest(sl, 5, 5), ["lo"]), JSON.stringify(hitTest(sl, 5, 5)));
+check("hitTest: ngoài mọi cấu trúc", eq(hitTest(sl, 50, 50), []));
+
+// ---- thuật ngữ + tìm kiếm (dữ liệu mẫu) ----
+const T = {
+  aorta: { vi: "Động mạch chủ", en: "Aorta", la: "Aorta", g: "dong_mach", s: "tu_dong" },
+  femur_left: { vi: "Xương đùi trái", en: "Left femur", la: "Femur", g: "xuong", s: "da_duyet" },
+  liver: { vi: "Gan", en: "Liver", la: "Hepar", g: "gan_mat", a: ["can"] },
+};
+initI18n({ vi: {}, en: {} }, T);
+setMode("vi", true);
+check("term: tên VI + phụ EN", term("aorta").name === "Động mạch chủ" && term("aorta").sub === "Aorta");
+check("term: cờ Dịch tự động", term("aorta").auto === true && term("femur_left").auto === false);
+setMode("envi", true);
+check("label: chế độ EN+VI", label("aorta") === "Động mạch chủ (Aorta)", label("aorta"));
+setMode("vi", true);
+addWhere("aorta", "cases", "ct_nguc_01");
+addWhere("femur_left", "systems", "skeleton");
+addWhere("liver", "cases", "ct_bung_01");
+buildIndex(T);
+check("search: không dấu", search("dong mach")[0]?.key === "aorta");
+check("search: tiếng Anh", search("femur")[0]?.key === "femur_left");
+check("search: Latin", search("hepar")[0]?.key === "liver");
+check("search: tên đồng nghĩa", search("can")[0]?.key === "liver");
+check("search: không có kết quả", search("zzzz").length === 0);
+
+// ---- dữ liệu thật ----
+async function j(u) { const r = await fetch(u); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
+try {
+  const [terms, models, cases, systems] = await Promise.all([j("i18n/terms.json"), j("data/models.json"), j("data/cases.json"), j("data/systems.json")]);
+  const ui = await j("i18n/ui.json");
+  check("ui.json: VI và EN có cùng khóa", eq(Object.keys(ui.vi).sort(), Object.keys(ui.en).sort()),
+    Object.keys(ui.vi).filter((k) => !(k in ui.en)).concat(Object.keys(ui.en).filter((k) => !(k in ui.vi))).join(", "));
+  let missing = [];
+  Object.values(models.objects).forEach((l) => l.forEach((o) => { if (o.k && !terms[o.k]) missing.push(o.k); }));
+  check("Mọi cấu trúc 3D có thuật ngữ", !missing.length, missing.slice(0, 10).join(", "));
+  missing = [];
+  cases.cases.forEach((c) => (c.keys || []).forEach((k) => { if (!terms[k]) missing.push(c.id + ":" + k); }));
+  check("Mọi nhãn lát cắt có thuật ngữ", !missing.length, missing.slice(0, 10).join(", "));
+  const noVi = Object.keys(terms).filter((k) => !terms[k].vi);
+  check("Mọi thuật ngữ có tên tiếng Việt", !noVi.length, noVi.length + " khóa: " + noVi.slice(0, 8).join(", "));
+  check("Mọi hệ 3D có trong models.json", systems.systems.every((s) => models.objects[s.id]));
+  for (const c of cases.cases) {
+    try {
+      const m = await j(DATA_BASE + "cases/" + c.id + "/manifest.json");
+      check("Ca " + c.id + ": có giấy phép và trích dẫn", !!(m.license && m.attribution));
+      const p0 = Object.keys(m.planes)[0];
+      const r = await fetch(DATA_BASE + "cases/" + c.id + "/" + p0 + "/" + m.defaultWindow + "/0000.webp", { method: "HEAD" });
+      check("Ca " + c.id + ": tải được ảnh đầu tiên", r.ok, r.status);
+    } catch (e) { check("Ca " + c.id + ": tải được manifest", false, e.message); }
+  }
+  for (const s of systems.systems) {
+    const r = await fetch(DATA_BASE + "models/" + s.file + ".glb", { method: "HEAD" });
+    check("Mô hình " + s.file + ".glb tải được", r.ok, r.status);
+  }
+} catch (e) {
+  check("Tải dữ liệu", false, e.message);
+}
+
+document.getElementById("sum").innerHTML = fail ? `<span class="bad">${fail} lỗi</span> · ${pass} đạt` : `<span class="ok">Tất cả ${pass} kiểm tra đạt</span>`;
+document.title = (fail ? "✘ " : "✔ ") + document.title;
+</script>
+</body>
+</html>

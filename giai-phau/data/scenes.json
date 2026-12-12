@@ -1,0 +1,44 @@
+{
+ "regions": [
+  "toan_than",
+  "dau_mat_co",
+  "nguc",
+  "bung_chau",
+  "chi_tren",
+  "chi_duoi"
+ ],
+ "counts": {
+  "arteries": {
+   "toan_than": 442,
+   "dau_mat_co": 156,
+   "nguc": 109,
+   "bung_chau": 57,
+   "chi_tren": 48,
+   "chi_duoi": 72
+  },
+  "nerves": {
+   "toan_than": 255,
+   "dau_mat_co": 53,
+   "nguc": 59,
+   "bung_chau": 27,
+   "chi_tren": 62,
+   "chi_duoi": 54
+  },
+  "skeleton": {
+   "toan_than": 266,
+   "dau_mat_co": 72,
+   "nguc": 59,
+   "bung_chau": 12,
+   "chi_tren": 60,
+   "chi_duoi": 63
+  },
+  "veins": {
+   "toan_than": 231,
+   "dau_mat_co": 57,
+   "nguc": 61,
+   "bung_chau": 37,
+   "chi_tren": 28,
+   "chi_duoi": 48
+  }
+ }
+}

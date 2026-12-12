@@ -65,6 +65,16 @@ Script tự loại trang nội bộ, ảnh ca bệnh gốc, đổi ảnh ca sang
 và chặn nếu `gate.js` còn ghi mật khẩu. Kiểm `git diff` rồi mới commit + push.
 Khi đổi CSS/HTML: tăng token `?v=` (một số chung cho mọi trang).
 
+## Phân hệ 6 — Giải phẫu hình ảnh (đang thử nghiệm)
+
+- Mã nguồn: `giai-phau/` (ES module, three.js r187 chép sẵn trong `giai-phau/vendor/`, không build). Hai tab: **XQ · CT · MRI** (lát cắt có nhãn) và **Mô hình 3D**.
+- **Ẩn** trên Sổ tay cho tới khi duyệt: mở `app.html?dev=1` để hiện (máy đó nhớ), `app.html?dev=0` để ẩn lại. Mở riêng: `giai-phau/index.html#/anh` hoặc `#/3d`.
+- Dữ liệu nặng (ảnh, mô hình) ở repo công khai `giai-phau-data` (GitHub Pages); máy chủ thử `localhost` đọc `Giai_phau/build/data/v1/`. Đổi trong `giai-phau/js/cau-hinh.js`.
+- Tạo lại dữ liệu và thuật ngữ: xem `Giai_phau/tools/` (`prepare_case.py`, `make_drr.py`, `build_terms.py`, `model3d/export_systems.py` chạy trong Blender).
+- Tên tiếng Việt **dịch tự động** (nhãn “Dịch tự động”). Góp ý của người dùng gửi về cùng bảng Google Sheets nhật ký, cột `loai` = `gopy-gp`; sửa trong `Giai_phau/tools/terms/terms.csv` (đổi `trang_thai` thành `da_duyet`) rồi chạy lại `build_terms.py`.
+- Kiểm tra nhanh: mở `giai-phau/kiem-tra.html` (phải báo “Tất cả … kiểm tra đạt”).
+- Nguồn & giấy phép: `giai-phau/nguon.html` (Z-Anatomy CC BY-SA 4.0, TotalSegmentator CC BY 4.0, AOMIC CC0). Không dùng dữ liệu người bệnh của bệnh viện.
+
 ## ⚠️ An toàn người bệnh
 Không tự điền con số y khoa (kV, mAs, liều thuốc, mL/kg, eGFR…) nếu chưa lấy từ tài liệu
 nguồn rõ ràng và được Trưởng khoa / KTV trưởng duyệt. Máy CT/MRI của khoa không có

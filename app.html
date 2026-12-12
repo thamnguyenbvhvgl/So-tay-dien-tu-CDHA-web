@@ -7,7 +7,7 @@
 <script src="assets/gate.js"></script>
 <script src="assets/log.js"></script>
 <title>Sổ tay điện tử CĐHA</title>
-<link rel="stylesheet" href="assets/style.css?v=20261209">
+<link rel="stylesheet" href="assets/style.css?v=20261212">
 <style>
   /* ===== THANH ỨNG DỤNG (dùng chung mọi màn hình) ===== */
   .appbar { position: sticky; top: 0; z-index: 30; background: var(--surface);
@@ -203,6 +203,17 @@
       { id:5, ten:"Ca lâm sàng tham khảo", en:"Clinical Cases", badge:"", color:"var(--text-soft)",
         subs:["Danh sách ca"] }
     ];
+    // Phân hệ 6 "Giải phẫu hình ảnh": đang thử nghiệm, chỉ hiện khi mở app.html?dev=1
+    // (ghi nhớ trên máy này; tắt bằng app.html?dev=0)
+    var GP_DEV = false;
+    try {
+      if (/[?&]dev=1\b/.test(location.search)) localStorage.setItem("sotay-gp-dev", "1");
+      if (/[?&]dev=0\b/.test(location.search)) localStorage.removeItem("sotay-gp-dev");
+      GP_DEV = localStorage.getItem("sotay-gp-dev") === "1";
+    } catch (e) {}
+    if (GP_DEV) SECTIONS.push({ id:6, ten:"Giải phẫu hình ảnh", en:"Imaging Anatomy", badge:"", color:"var(--brand)",
+      subs:["XQ · CT · MRI","Mô hình 3D"] });
+    var gpQ = "";   // trạng thái trong khung Giải phẫu (vd "case=ct_nguc_01&i=120") để giữ link chia sẻ
     function sec(id){ return SECTIONS.filter(function(x){return x.id===id;})[0]; }
 
     // biểu tượng SVG (không dùng emoji để tránh lỗi font/ô vuông)
@@ -211,7 +222,8 @@
       2:'<path d="M7 3h10v18H7z"/><path d="M12 7v10M9 10h6M9 14h6"/>',
       3:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/>',
       4:'<path d="M4 12a8 8 0 0 1 16 0v6H4z"/><path d="M8 18v-6a4 4 0 0 1 8 0v6"/>',
-      5:'<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4h6v3H9zM9 11h6M9 15h4"/>'
+      5:'<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4h6v3H9zM9 11h6M9 15h4"/>',
+      6:'<circle cx="12" cy="5" r="2.5"/><path d="M12 8v8M7 11h10M9 21l3-5 3 5"/>'
     };
     function icon(id, color){
       return '<span class="ic" style="background:var(--surface-2);background:color-mix(in srgb,'+color+' 14%,transparent);color:'+color+'">' +
@@ -227,6 +239,7 @@
 
     // thanh nav pill: Trang chủ + X-quang + CT + MRI (Khẩn cấp là nút đỏ riêng)
     var NAV = [ {label:"Trang chủ", home:true}, {sid:2,label:"X-quang"}, {sid:3,label:"CT"}, {sid:4,label:"MRI"} ];
+    if (GP_DEV) NAV.push({ sid:6, label:"Giải phẫu" });
     NAV.forEach(function (n) {
       var inner = n.home ? "Trang chủ"
         : '<span class="dot" style="background:'+sec(n.sid).color+'"></span>' + n.label +
@@ -386,7 +399,7 @@
       renderPanel(s, curSub);
       // nhật ký: tab/công cụ (các kỹ thuật cụ thể được ghi trong chon-protocol.html)
       if (window.SOTAY_LOG) SOTAY_LOG("tab", "tab-" + id + "-" + curSub, s.ten + " › " + s.subs[curSub], s.ten);
-      try { history.replaceState(null, "", "#" + id + (curSub ? "/" + curSub : "")); } catch (e) {}
+      try { history.replaceState(null, "", "#" + id + (curSub || id === 6 ? "/" + curSub : "") + (id === 6 && gpQ ? "?" + gpQ : "")); } catch (e) {}
       window.scrollTo(0,0);
     }
 
@@ -420,6 +433,7 @@
       if (s.id === 2) { renderXquang(sub); return; }
       if (s.id === 3) { renderCT(sub); return; }
       if (s.id === 4) { renderMRI(sub); return; }
+      if (s.id === 6) { renderGiaiPhau(sub); return; }
 
       var items = (PLAN[s.id] && PLAN[s.id][sub]) || ["(Nội dung sẽ được bổ sung.)"];
       panel.appendChild(el("div","stub", '<b>Mục này đang được bổ sung.</b>' + liList(items)));
@@ -442,6 +456,20 @@
     window.addEventListener("message", function (ev) {
       var d = ev && ev.data; if (!d) return;
       var f = panel.querySelector("iframe"); if (!f || ev.source !== f.contentWindow) return;
+      // khung Giải phẫu: trạng thái (link chia sẻ), nhật ký tra cứu, góp ý thuật ngữ
+      if (d.sotayGP && curSec && curSec.id === 6) {
+        var gsub = d.sotayGP.tab === "3d" ? 1 : 0;
+        gpQ = String(d.sotayGP.q || "");
+        if (gsub !== curSub) {
+          curSub = gsub;
+          Array.prototype.forEach.call(subtabsBox.querySelectorAll(".subtab"), function (b, i) { b.classList.toggle("active", i === gsub); });
+          var dd = panel.querySelector(".desc"); if (dd) dd.textContent = curSec.subs[gsub];
+        }
+        try { history.replaceState(null, "", "#6/" + gsub + (gpQ ? "?" + gpQ : "")); } catch (e) {}
+        return;
+      }
+      if (d.sotayLog && window.SOTAY_LOG) { SOTAY_LOG("gp", String(d.sotayLog.id || ""), String(d.sotayLog.ten || ""), "Giải phẫu hình ảnh"); return; }
+      if (d.sotayGopY && window.SOTAY_GOPY) { SOTAY_GOPY(d.sotayGopY); return; }
       if (typeof d.sotayH === "number") f.style.height = Math.max(480, Math.ceil(d.sotayH)) + "px";
       // iframe báo vị trí khung chi tiết → cửa sổ cha cuộn tới (điện thoại: danh sách nằm trên chi tiết)
       if (typeof d.sotayScroll === "number") {
@@ -587,6 +615,25 @@
 
     // nền sáng/tối
     var tb = document.getElementById("themeBtn"), root = document.documentElement;
+    // khung xem toàn màn hình cho phân hệ Giải phẫu (không tự co giãn theo nội dung)
+    function viewerPane(src, title) {
+      var wrap = el("div");
+      wrap.innerHTML = '<iframe src="' + src + '" title="' + esc(title) + '" allow="fullscreen" allowfullscreen ' +
+        'style="display:block;width:100%;height:calc(100vh - 150px);height:calc(100dvh - 150px);min-height:520px;border:1px solid var(--line);border-radius:10px;background:var(--bg)"></iframe>';
+      panel.appendChild(wrap);
+      var fr = wrap.querySelector("iframe");
+      if (fr) fr.onload = function () { if (typeof pushTheme === "function") pushTheme(); };
+    }
+    function renderGiaiPhau(sub) {
+      // bỏ tiêu đề/mô tả để khung xem chiếm tối đa chiều cao
+      panel.innerHTML = "";
+      var tab = sub === 1 ? "3d" : "anh";
+      var q = gpQ;
+      // trạng thái của tab kia không áp dụng (vd case= khi mở 3D)
+      if (q && tab === "3d" && /(^|&)case=/.test(q)) q = "";
+      if (q && tab === "anh" && /(^|&)(he|scene)=/.test(q)) q = "";
+      viewerPane("giai-phau/index.html?embed=1&v=20261212#/" + tab + (q ? "?" + q : ""), "Giải phẫu hình ảnh — " + curSec.subs[sub]);
+    }
     try { if (localStorage.getItem("sotay-theme") === "dark") { root.setAttribute("data-theme","dark"); tb.textContent="☀️"; } } catch (e) {}
     // báo theme cho khung nhúng (chon-protocol) để đổi nền cùng lúc
     function pushTheme() {
@@ -607,9 +654,10 @@
     var hs = (location.hash || "").replace("#",""), hItem = (hs.match(/[?&]item=([^&]+)/) || [])[1];
     var h = hs.split("?")[0].split("/");
     var ini = parseInt(h[0], 10), iniSub = parseInt(h[1], 10) || 0;
+    if (ini === 6 && hs.indexOf("?") >= 0) gpQ = hs.split("?")[1] || "";
     if (hItem) { try { hItem = decodeURIComponent(hItem); } catch (e) {} }
     if (hItem && QT.some(function(x){ return x.id === hItem; })) openItem(hItem);
-    else if (ini >= 1 && ini <= 5) { var s0 = sec(ini); selectSection(ini, Math.min(Math.max(iniSub, 0), s0.subs.length - 1)); }
+    else if ((ini >= 1 && ini <= 5) || (ini === 6 && sec(6))) { var s0 = sec(ini); selectSection(ini, Math.min(Math.max(iniSub, 0), s0.subs.length - 1)); }
     else showHome();
 
     // ===== Lượt truy cập (Abacus — không cần đăng ký) + Góp ý (Google Form) =====

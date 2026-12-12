@@ -1,0 +1,1 @@
+three.js r0.187.0 (npm three@0.187.0), MIT — chép nguyên bản từ gói npm ngày 12/12/2026

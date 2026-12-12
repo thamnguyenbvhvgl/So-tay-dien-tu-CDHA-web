@@ -1,0 +1,8 @@
+{
+  "systems": [
+    { "id": "skeleton", "file": "skeleton", "color": "#E8DCC4", "defaultOn": true },
+    { "id": "arteries", "file": "arteries", "color": "#C62828", "defaultOn": false },
+    { "id": "veins", "file": "veins", "color": "#1E4FB8", "defaultOn": false },
+    { "id": "nerves", "file": "nerves", "color": "#E0B000", "defaultOn": false }
+  ]
+}
