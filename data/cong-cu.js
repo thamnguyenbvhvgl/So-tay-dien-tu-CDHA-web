@@ -70,7 +70,7 @@ window.SOTAY_CONGCU = {
   phanVe: {
     chuaDuyet: false,
     nguon: "Sơ đồ chẩn đoán & xử trí phản vệ — Thông tư 51/2017/TT-BYT, Bộ Y tế.",
-    luuYDau: "Khi cấp cứu thực tế: gọi hỗ trợ ngay và làm theo chỉ đạo của bác sĩ. Liều adrenalin & phân độ cập nhật 08/11/2026 theo Phụ lục II–III TT 51/2017/TT-BYT — cần Trưởng khoa duyệt lại.",
+    luuYDau: "Khi cấp cứu thực tế: gọi hỗ trợ ngay và làm theo chỉ đạo của bác sĩ. Liều adrenalin & phân độ theo Phụ lục II–III TT 51/2017/TT-BYT (cập nhật 08/11/2026). Đã được Trưởng khoa duyệt (13/12/2026).",
     flow: [
       { loai: "buoc", mau: "brand", tieuDe: "① CHẨN ĐOÁN — Xác định tình trạng phản vệ", items: [
         "Xuất hiện nhanh (vài giây – vài giờ) sau tiếp xúc dị nguyên (thuốc đối quang, thuốc…).",
@@ -148,7 +148,7 @@ window.SOTAY_CONGCU = {
   ngungTuanHoan: {
     chuaDuyet: false,
     nguon: "Hướng dẫn hồi sinh tim phổi (CPR) & chăm sóc tim mạch khẩn cấp (ECC) — AHA 2020.",
-    luuYDau: "Khi cấp cứu thực tế: gọi hỗ trợ/đội cấp cứu ngay và theo chỉ đạo của bác sĩ. Đã được Trưởng khoa duyệt (16/10/2026).",
+    luuYDau: "Khi cấp cứu thực tế: gọi hỗ trợ/đội cấp cứu ngay và theo chỉ đạo của bác sĩ. Đã được Trưởng khoa duyệt (16/10/2026; duyệt lại 13/12/2026).",
     flow: [
       { loai: "buoc", mau: "brand", tieuDe: "① ĐÁNH GIÁ & GỌI HỖ TRỢ", items: [
         "Bất tỉnh, không thở hoặc chỉ thở ngáp → nghĩ ngừng tuần hoàn.",
