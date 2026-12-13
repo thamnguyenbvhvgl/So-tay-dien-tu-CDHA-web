@@ -15,6 +15,7 @@ import { normalize } from "../chung/normalize.js";
 // GLB đã tải giữ lại giữa các lần chuyển tab
 const GLB = new Map(); // sysId → Promise<THREE.Group>
 let dracoLoader = null;
+const LS_LABELS = "sotay-gp-nhan3d"; // nhớ lựa chọn bật/tắt nhãn giải phẫu
 
 function loader() {
   if (!dracoLoader) {
@@ -58,6 +59,7 @@ export async function mount(body, params, APP) {
     hidden: new Set(),   // khóa bị ẩn
     faded: new Set(),    // khóa bị làm mờ
     layers: false,
+    labels: (() => { try { return localStorage.getItem(LS_LABELS) === "1"; } catch (e) { return false; } })(),
   };
   if (!st.he.size) SYS.filter((s) => s.defaultOn).forEach((s) => st.he.add(s.id));
   // chọn sẵn một cấu trúc: bật hệ chứa nó
@@ -128,6 +130,7 @@ export async function mount(body, params, APP) {
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
     requestRender();
+    queueLabels(true);
   };
   const ro = new ResizeObserver(resize);
   ro.observe(ui.stage);
@@ -148,8 +151,10 @@ export async function mount(body, params, APP) {
     if (needRender) {
       needRender = false;
       renderer.render(scene, camera);
+      if (!lastCam.equals(camera.matrixWorld)) { lastCam.copy(camera.matrixWorld); queueLabels(true); }
     }
   };
+  const lastCam = new THREE.Matrix4();
   raf = requestAnimationFrame(loop);
 
   // ----- hiển thị -----
@@ -173,7 +178,11 @@ export async function mount(body, params, APP) {
       ghosts.push(g);
     });
     requestRender();
+    // chỉ sắp lại nhãn khi tập cấu trúc đang thấy đổi (không phải khi rê chuột)
+    const sig = [...st.he].join() + "|" + st.scene + "|" + [...st.hidden].length + "|" + [...st.faded].join() + "|" + st.sel + "|" + MESHES.size;
+    if (sig !== visSig) { visSig = sig; queueLabels(false); }
   }
+  let visSig = "";
 
   function visibleBox(onlyKey) {
     const box = new THREE.Box3();
@@ -211,6 +220,163 @@ export async function mount(body, params, APP) {
       p0: camera.position.clone(), p1, c0: controls.target.clone(), c1: c };
   }
   const fitAll = (dir, ms) => { scene.updateMatrixWorld(); fly(visibleBox(), dir || DIRS.front, ms); };
+
+  // ----- nhãn giải phẫu trên mô hình -----
+  // Khi camera dừng, vẽ một lượt ẩn "mã màu" (mỗi cấu trúc một màu) vào bộ đệm nhỏ rồi đọc điểm ảnh:
+  // biết chính xác phần nào của từng cấu trúc đang thấy được (không bị che), rộng bao nhiêu.
+  // Nhãn đặt lên phần thấy được, ưu tiên cấu trúc đang chọn rồi cấu trúc chiếm diện tích lớn, không đè nhau.
+  // Khi đang xoay/phóng to, nhãn ẩn tạm và được sắp lại lúc camera dừng.
+  const labelLayer = el("div", { class: "gp-labels3d", hidden: true });
+  ui.stage.appendChild(labelLayer);
+  const LBL_EL = new Map(); // khóa → phần tử nhãn (dùng lại)
+  const ID_OF = new Map();  // khóa → mã số (1…)
+  const KEY_OF = [""];      // mã số → khóa
+  const ID_MAT = [];        // mã số → vật liệu mã màu
+  let idRT = null;
+  const measure = document.createElement("canvas").getContext("2d");
+  let lblTimer = 0;
+
+  function idMat(k) {
+    let i = ID_OF.get(k);
+    if (!i) {
+      i = KEY_OF.length; KEY_OF.push(k); ID_OF.set(k, i);
+      ID_MAT[i] = new THREE.MeshBasicMaterial({
+        color: new THREE.Color().setRGB((i & 255) / 255, ((i >> 8) & 255) / 255, ((i >> 16) & 255) / 255, THREE.LinearSRGBColorSpace),
+      });
+    }
+    return ID_MAT[i];
+  }
+
+  // lượt vẽ mã màu → mảng RGBA (gốc ở góc dưới trái)
+  function idPass(w, h) {
+    if (!idRT || idRT.width !== w || idRT.height !== h) { if (idRT) idRT.dispose(); idRT = new THREE.WebGLRenderTarget(w, h); }
+    const saved = [];
+    MESHES.forEach((list, k) => list.forEach((m) => {
+      saved.push([m, m.material, m.visible]);
+      if (st.faded.has(k)) m.visible = false; // cấu trúc làm mờ không che cấu trúc phía sau
+      m.material = idMat(k);
+    }));
+    ghosts.forEach((g) => { g.visible = false; });
+    const cc = renderer.getClearColor(new THREE.Color()), ca = renderer.getClearAlpha();
+    renderer.setClearColor(0x000000, 0);
+    renderer.setRenderTarget(idRT);
+    renderer.clear();
+    renderer.render(scene, camera);
+    renderer.setRenderTarget(null);
+    renderer.setClearColor(cc, ca);
+    saved.forEach(([m, mat, v]) => { m.material = mat; m.visible = v; });
+    ghosts.forEach((g) => { g.visible = true; });
+    const buf = new Uint8Array(w * h * 4);
+    renderer.readRenderTargetPixels(idRT, 0, 0, w, h, buf);
+    return buf;
+  }
+
+  // moving = true: camera đang đổi → ẩn tạm, đợi dừng hẳn mới sắp lại
+  function queueLabels(moving) {
+    if (!st.labels) return;
+    if (moving) labelLayer.classList.add("moving");
+    clearTimeout(lblTimer);
+    lblTimer = setTimeout(layoutLabels, moving ? 220 : 30);
+  }
+
+  function layoutLabels() {
+    clearTimeout(lblTimer);
+    labelLayer.classList.remove("moving");
+    labelLayer.hidden = !st.labels;
+    if (!st.labels || disposed) return;
+    if (!MESHES.size) { LBL_EL.forEach((e) => e.remove()); return; }
+    scene.updateMatrixWorld();
+    const W = ui.stage.clientWidth, H = ui.stage.clientHeight;
+    const font = getComputedStyle(labelLayer).font;
+    if (font) measure.font = font;
+
+    // đọc bộ đệm mã màu ở nửa độ phân giải
+    MESHES.forEach((list, k) => idMat(k));
+    const w = Math.max(1, Math.round(W / 2)), h = Math.max(1, Math.round(H / 2));
+    const buf = idPass(w, h);
+    const n = KEY_OF.length;
+    const cnt = new Uint32Array(n), sx = new Float64Array(n), sy = new Float64Array(n);
+    for (let i = 0, p = 0; i < buf.length; i += 4, p++) {
+      const id = buf[i] | (buf[i + 1] << 8) | (buf[i + 2] << 16);
+      if (!id || id >= n) continue;
+      cnt[id]++; sx[id] += p % w; sy[id] += (p / w) | 0;
+    }
+    const MIN = 40; // ≈ 160 px² trên màn hình
+    for (let id = 1; id < n; id++) if (cnt[id] >= MIN) { sx[id] /= cnt[id]; sy[id] /= cnt[id]; }
+    // điểm neo = điểm ảnh thấy được của cấu trúc gần trọng tâm phần thấy được nhất
+    const bd = new Float64Array(n).fill(Infinity), bp = new Int32Array(n);
+    for (let i = 0, p = 0; i < buf.length; i += 4, p++) {
+      const id = buf[i] | (buf[i + 1] << 8) | (buf[i + 2] << 16);
+      if (!id || id >= n || cnt[id] < MIN) continue;
+      const dx = (p % w) - sx[id], dy = ((p / w) | 0) - sy[id], d = dx * dx + dy * dy;
+      if (d < bd[id]) { bd[id] = d; bp[id] = p; }
+    }
+    const cand = [];
+    for (let id = 1; id < n; id++) {
+      if (cnt[id] < MIN) continue;
+      const k = KEY_OF[id];
+      if (st.faded.has(k) && k !== st.sel) continue;
+      const p = bp[id];
+      cand.push({ k, x: ((p % w) + 0.5) * (W / w), y: (h - ((p / w) | 0) - 0.5) * (H / h), a: cnt[id], sel: k === st.sel });
+    }
+    // cấu trúc đang chọn bị che hết vẫn có nhãn (đã hiện xuyên): đặt ở tâm khối bao
+    if (st.sel && MESHES.has(st.sel) && !cand.some((c) => c.sel) && MESHES.get(st.sel).some((m) => m.visible)) {
+      const v = visibleBox(st.sel).getCenter(new THREE.Vector3()).project(camera);
+      if (Math.abs(v.x) <= 1 && Math.abs(v.y) <= 1 && v.z <= 1) cand.push({ k: st.sel, x: ((v.x + 1) / 2) * W, y: ((1 - v.y) / 2) * H, a: 0, sel: true });
+    }
+    cand.sort((a, b) => (b.sel - a.sel) || (b.a - a.a));
+
+    const MAX = isNarrow() ? 14 : 36;
+    // chừa chỗ thanh nổi phía trên và nút hướng nhìn, gợi ý phía dưới
+    const sr = ui.stage.getBoundingClientRect();
+    const placed = [ui.float, ...ui.bottom.children].map((e) => e.getBoundingClientRect()).filter((b) => b.width)
+      .map((b) => ({ x0: b.left - sr.left - 4, y0: b.top - sr.top - 4, x1: b.right - sr.left + 4, y1: b.bottom - sr.top + 4 }));
+    const blocked = placed.length;
+    const show = [];
+    const hit = (r) => placed.some((q) => r.x0 < q.x1 && r.x1 > q.x0 && r.y0 < q.y1 && r.y1 > q.y0);
+    for (const c of cand) {
+      if (show.length >= MAX) break;
+      const txt = label(c.k);
+      const tw = measure.measureText(txt).width + 32;
+      const right = { x0: c.x - 6, y0: c.y - 11, x1: c.x + tw, y1: c.y + 11 };
+      const left = { x0: c.x - tw, y0: c.y - 11, x1: c.x + 6, y1: c.y + 11 };
+      if (placed.slice(0, blocked).some((q) => c.x > q.x0 && c.x < q.x1 && c.y > q.y0 && c.y < q.y1)) continue;
+      const fitsR = right.x1 <= W - 4, fitsL = left.x0 >= 4;
+      let r = null, isLeft = false;
+      if (fitsR && !hit(right)) r = right;
+      else if (fitsL && !hit(left)) { r = left; isLeft = true; }
+      else if (c.sel) { isLeft = !fitsR; r = isLeft ? left : right; }
+      if (!r) continue;
+      placed.push(r);
+      show.push({ ...c, txt, left: isLeft });
+    }
+
+    const keep = new Set();
+    show.forEach((c) => {
+      keep.add(c.k);
+      let e = LBL_EL.get(c.k);
+      if (!e) {
+        const sys = MESHES.get(c.k)[0].userData.gp.sys;
+        e = el("div", { class: "gp-l3", role: "button", tabindex: "-1", onclick: () => selectKey(c.k) },
+          el("i", { style: "background:" + SYS_BY[sys].color }), el("span"));
+        LBL_EL.set(c.k, e);
+      }
+      e.lastChild.textContent = c.txt;
+      e.classList.toggle("l", c.left);
+      e.classList.toggle("on", c.sel);
+      e.style.transform = "translate(" + c.x.toFixed(1) + "px," + c.y.toFixed(1) + "px) translate(" + (c.left ? "calc(-100% + 5px)" : "-5px") + ",-50%)";
+      if (!e.parentNode) labelLayer.appendChild(e);
+    });
+    LBL_EL.forEach((e, k) => { if (!keep.has(k)) e.remove(); });
+  }
+
+  function setLabels(on) {
+    st.labels = on;
+    try { localStorage.setItem(LS_LABELS, on ? "1" : "0"); } catch (e) { /* bỏ qua */ }
+    layoutLabels();
+    renderFloat(); renderInfo();
+    announce(t(on ? "labels.on" : "labels.off"));
+  }
 
   // ----- tải hệ -----
   async function ensureSystem(id) {
@@ -368,6 +534,7 @@ export async function mount(body, params, APP) {
   // ----- thanh nổi -----
   const crumb = el("div", { class: "crumb" });
   const overlayBox = el("div", { style: "display:flex;gap:6px" });
+  const labelsBtn = el("button", { type: "button", class: "gp-chip", onclick: () => setLabels(!st.labels) });
   const showAllBtn = el("button", { type: "button", class: "gp-chip", onclick: showAll }, t("action.showAll"));
   const moreBtn = el("button", { type: "button", class: "gp-icon-btn", "aria-label": t("action.more"), "aria-haspopup": "true" }, "⋯");
   const menu = el("div", { class: "gp-menu" }, moreBtn);
@@ -380,7 +547,7 @@ export async function mount(body, params, APP) {
     menu.appendChild(pop);
     setTimeout(() => document.addEventListener("click", function h(e) { if (!menu.contains(e.target)) { pop.remove(); document.removeEventListener("click", h); } }), 0);
   });
-  ui.float.append(crumb, el("span", { class: "sep" }), overlayBox, showAllBtn, menu);
+  ui.float.append(crumb, el("span", { class: "sep" }), overlayBox, labelsBtn, showAllBtn, menu);
 
   function renderFloat() {
     crumb.innerHTML = "";
@@ -390,6 +557,10 @@ export async function mount(body, params, APP) {
     SYS.filter((s) => !st.he.has(s.id)).forEach((s) => overlayBox.appendChild(el("button", {
       type: "button", class: "gp-chip", title: t("system.add", { name: t("system." + s.id) }), onclick: () => toggleSystem(s.id),
     }, el("i", { class: "dot", style: "background:" + s.color }), "+ " + t("system." + s.id))));
+    labelsBtn.className = "gp-chip" + (st.labels ? " on" : "");
+    labelsBtn.setAttribute("aria-pressed", String(st.labels));
+    labelsBtn.title = t(st.labels ? "action.labelsOff" : "action.labelsOn") + " (L)";
+    labelsBtn.textContent = (st.labels ? "✓ " : "") + t("labels.chip");
     showAllBtn.hidden = !st.hidden.size && !st.faded.size;
   }
 
@@ -410,7 +581,7 @@ export async function mount(body, params, APP) {
       key: k, color: SYS_BY[g.sys].color, context: { scene: st.scene },
       onClose: () => selectKey(""),
       actions: [
-        { label: t("action.hide"), onClick: () => { st.hidden.add(k); selectKey(""); applyVisibility(); renderFloat(); } },
+        { label: t(st.labels ? "action.labelsOff" : "action.labelsOn"), pressed: st.labels, onClick: () => setLabels(!st.labels) },
         { label: t("action.isolate"), onClick: () => isolate(k) },
         { label: t("action.fade"), pressed: st.faded.has(k), onClick: () => { st.faded.has(k) ? st.faded.delete(k) : st.faded.add(k); applyVisibility(); renderFloat(); renderInfo(); } },
       ],
@@ -570,6 +741,7 @@ export async function mount(body, params, APP) {
     else if (k === "f" || k === "F") { if (st.sel) { scene.updateMatrixWorld(); fly(visibleBox(st.sel)); } else fitAll(); }
     else if ((k === "h" || k === "H") && st.sel) { st.hidden.add(st.sel); selectKey(""); renderFloat(); }
     else if ((k === "i" || k === "I") && st.sel) isolate(st.sel);
+    else if (k === "l" || k === "L") setLabels(!st.labels);
     else if (k === "r" || k === "R") { showAll(); fitAll(DIRS.front); }
     else return;
     e.preventDefault();
@@ -577,7 +749,7 @@ export async function mount(body, params, APP) {
   document.addEventListener("keydown", onKey);
 
   // ----- đổi ngôn ngữ -----
-  offs.push(on("lang", () => { renderLeft(); renderFloat(); renderInfo(); }));
+  offs.push(on("lang", () => { renderLeft(); renderFloat(); renderInfo(); layoutLabels(); }));
 
   // ----- khởi động -----
   renderLeft();
@@ -598,6 +770,7 @@ export async function mount(body, params, APP) {
     unmount() {
       disposed = true;
       cancelAnimationFrame(raf);
+      clearTimeout(lblTimer);
       ro.disconnect();
       document.removeEventListener("keydown", onKey);
       offs.forEach((f) => f());
@@ -605,6 +778,8 @@ export async function mount(body, params, APP) {
       // giữ hình học trong bộ nhớ đệm GLB; chỉ gỡ khỏi cảnh và giải phóng renderer
       Object.values(ROOTS).forEach((r) => scene.remove(r));
       Object.values(MAT).forEach((m) => { m.base.dispose(); m.fade.dispose(); m.hover.dispose(); });
+      ID_MAT.forEach((m) => m && m.dispose());
+      if (idRT) idRT.dispose();
       selMat.dispose();
       ghosts.forEach((g) => g.removeFromParent());
       ghostMat.dispose();

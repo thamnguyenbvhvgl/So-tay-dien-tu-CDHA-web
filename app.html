@@ -51,6 +51,8 @@
   .pillstat .d { width: 7px; height: 7px; border-radius: 999px; background: var(--ok); }
 
   .modgrid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 14px; }
+  .modgrid.n5 { grid-template-columns: repeat(5, minmax(0,1fr)); }
+  @media (max-width: 1100px) { .modgrid.n5 { grid-template-columns: repeat(3, minmax(0,1fr)); } }
   .modcard { display: flex; flex-direction: column; gap: 12px; padding: 18px; min-height: 196px;
              border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
              box-shadow: var(--shadow-sm); cursor: pointer; text-align: left; color: var(--text); }
@@ -120,9 +122,9 @@
   .lbx button { position: absolute; top: 14px; right: 16px; width: 48px; height: 48px; border-radius: 50%; border: none;
                 background: rgba(255,255,255,.18); color: #fff; font-size: 22px; cursor: pointer; }
 
-  @media (max-width: 900px) { .modgrid { grid-template-columns: 1fr 1fr; } .homerow { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .modgrid, .modgrid.n5 { grid-template-columns: 1fr 1fr; } .homerow { grid-template-columns: 1fr; } }
   @media (max-width: 560px) {
-    .modgrid { grid-template-columns: 1fr; } .appbar .brand b { font-size: 15px; }
+    .modgrid, .modgrid.n5 { grid-template-columns: 1fr; } .appbar .brand b { font-size: 15px; }
     /* điện thoại: thanh app không dính (đỡ chiếm ~30% màn hình), Khẩn cấp lên hàng đầu, ô nhập 16px (iOS không tự zoom) */
     .appbar { position: static; }
     .appbar .inner { gap: 8px; padding: 8px 12px; }
@@ -203,14 +205,9 @@
       { id:5, ten:"Ca lâm sàng tham khảo", en:"Clinical Cases", badge:"", color:"var(--text-soft)",
         subs:["Danh sách ca"] }
     ];
-    // Phân hệ 6 "Giải phẫu hình ảnh": đang thử nghiệm, chỉ hiện khi mở app.html?dev=1
-    // (ghi nhớ trên máy này; tắt bằng app.html?dev=0)
-    var GP_DEV = false;
-    try {
-      if (/[?&]dev=1\b/.test(location.search)) localStorage.setItem("sotay-gp-dev", "1");
-      if (/[?&]dev=0\b/.test(location.search)) localStorage.removeItem("sotay-gp-dev");
-      GP_DEV = localStorage.getItem("sotay-gp-dev") === "1";
-    } catch (e) {}
+    // Phân hệ 6 "Giải phẫu hình ảnh": triển khai chính thức 13/12/2026 (bỏ cờ ?dev=1)
+    var GP_DEV = true;
+    try { localStorage.removeItem("sotay-gp-dev"); } catch (e) {}
     if (GP_DEV) SECTIONS.push({ id:6, ten:"Giải phẫu hình ảnh", en:"Imaging Anatomy", badge:"", color:"var(--brand)",
       subs:["XQ · CT · MRI","Mô hình 3D"] });
     var gpQ = "";   // trạng thái trong khung Giải phẫu (vd "case=ct_nguc_01&i=120") để giữ link chia sẻ
@@ -320,7 +317,8 @@
         list.map(function(x){ return '<button data-item="'+esc(x.id)+'">'+esc(x.ten)+'</button>'; }).join("") + '</div></div>';
     }
     function buildHome(){
-      var cards = [2,3,4,1].map(function(id){
+      var cardIds = GP_DEV ? [2,3,4,6,1] : [2,3,4,1];   // 5 thẻ khi có phân hệ Giải phẫu
+      var cards = cardIds.map(function(id){
         var s = sec(id);
         var subhtml = s.subs.slice(0,2).map(function(x){ return '<span>'+esc(x)+'</span>'; }).join("");
         return '<button class="modcard'+(id===1?' emg':'')+'" data-go="'+id+'">' +
@@ -341,7 +339,7 @@
             '<span class="pillstat"><span class="d"></span>' + QT.length + ' quy trình · cập nhật 03/12/2026</span>' +
             '<span class="pillstat"><span class="d"></span>Bản 1.1 · dùng nội bộ Khoa CĐHA</span>' +
           '</div></div>' +
-        '<div class="modgrid">'+cards+'</div>' +
+        '<div class="modgrid'+(cardIds.length===5?' n5':'')+'">'+cards+'</div>' +
         '<div class="homerow">' +
           '<div class="panelbox"><h3>Tra cứu nhanh</h3><div class="quicklinks">' +
             '<button data-item="xq-long-nguc-thang">Phổi thẳng</button>' +
