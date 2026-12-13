@@ -196,12 +196,13 @@ window.SOTAY_CONGCU = {
   },
 
   /* --------------------------- 2c) THOÁT MẠCH THUỐC CẢN QUANG (extrav.) --- */
-  /* KHUNG theo tài liệu chuẩn chung (ACR Manual on Contrast Media; quy trình
-     xử trí thoát mạch thuốc cản quang). CHỜ TRƯỞNG KHOA DUYỆT trước khi dùng. */
+  /* Theo tài liệu chuẩn chung (ACR Manual on Contrast Media; quy trình xử trí
+     thoát mạch thuốc cản quang). Trưởng khoa duyệt 13/12/2026 (bổ sung bước
+     chụp X-quang vị trí thoát mạch, lưu hồ sơ). */
   thoatMach: {
-    chuaDuyet: true,
-    nguon: "Khung tham khảo theo tài liệu chuẩn (ACR Manual on Contrast Media). Chờ Trưởng khoa duyệt.",
-    luuYDau: "Khung tham khảo — CHƯA được duyệt. Khi xảy ra thoát mạch thực tế: báo bác sĩ ngay và theo quy trình của khoa.",
+    chuaDuyet: false,
+    nguon: "Theo tài liệu chuẩn (ACR Manual on Contrast Media) và quy trình của khoa.",
+    luuYDau: "Khi xảy ra thoát mạch thực tế: báo bác sĩ ngay và làm theo chỉ đạo của bác sĩ. Đã được Trưởng khoa duyệt (13/12/2026).",
     flow: [
       { loai: "buoc", mau: "brand", tieuDe: "① NHẬN BIẾT sớm", items: [
         "Trong/ngay sau khi tiêm: người bệnh đau, rát, căng tức, sưng tại vị trí tiêm.",
@@ -215,7 +216,8 @@ window.SOTAY_CONGCU = {
       { loai: "buoc", mau: "", tieuDe: "③ Xử trí ban đầu", items: [
         "Nâng cao chi tổn thương trên mức tim để giảm phù.",
         "Chườm theo quy trình khoa (thường chườm ấm hỗ trợ hấp thu; một số nơi chườm lạnh giảm đau) — 15–60 phút, nhắc lại.",
-        "Đánh dấu ranh giới vùng sưng, theo dõi tiến triển."
+        "Đánh dấu ranh giới vùng sưng, theo dõi tiến triển.",
+        "Chụp X-quang vị trí thoát mạch thuốc, lưu lại trong hồ sơ."
       ]},
       { loai: "row", tieuDe: "④ ĐÁNH GIÁ MỨC ĐỘ", cot: [
         { muc: "Nhẹ (đa số)", mau: "nhe", items: [
