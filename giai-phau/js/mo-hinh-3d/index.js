@@ -4,7 +4,8 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { DRACOLoader } from "three/addons/loaders/DRACOLoader.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { t, term, label, onModeChange } from "../chung/i18n.js";
+import { t, term, label, onModeChange, getMode } from "../chung/i18n.js";
+import { VERSION } from "../cau-hinh.js";
 import { on, writeHash } from "../chung/state.js";
 import { logView } from "../chung/bridge.js";
 import { whereOf } from "../chung/search.js";
@@ -16,6 +17,20 @@ import { normalize } from "../chung/normalize.js";
 const GLB = new Map(); // sysId → Promise<THREE.Group>
 let dracoLoader = null;
 const LS_LABELS = "sotay-gp-nhan3d"; // nhớ lựa chọn bật/tắt nhãn giải phẫu
+// Mốc giải phẫu trên từng xương (Z-Anatomy, xem Giai_phau/tools/model3d/export_landmarks.py):
+// { n: { tên EN: tên VI }, h: { tên object: [[tên EN, x, y, z], ...] } }, tải khi cần.
+let LM = null, lmP = null;
+function loadLandmarks() {
+  if (!lmP) {
+    lmP = fetch("data/landmarks.json?v=" + VERSION).then((r) => (r.ok ? r.json() : null)).catch(() => null)
+      .then((d) => { LM = d && d.h ? d : { n: {}, h: {} }; return LM; });
+  }
+  return lmP;
+}
+const lmName = (en) => {
+  const vi = (LM && LM.n[en]) || en, m = getMode();
+  return m === "en" ? en : m === "envi" && vi !== en ? vi + " · " + en : vi;
+};
 
 function loader() {
   if (!dracoLoader) {
@@ -59,6 +74,7 @@ export async function mount(body, params, APP) {
     hidden: new Set(),   // khóa bị ẩn
     faded: new Set(),    // khóa bị làm mờ
     layers: false,
+    lm: "",              // mốc giải phẫu đang tô sáng (tên EN)
     labels: (() => { try { return localStorage.getItem(LS_LABELS) === "1"; } catch (e) { return false; } })(),
   };
   if (!st.he.size) SYS.filter((s) => s.defaultOn).forEach((s) => st.he.add(s.id));
@@ -160,10 +176,12 @@ export async function mount(body, params, APP) {
   // ----- hiển thị -----
   const inScene = (g) => st.scene === "toan_than" || g.r === st.scene;
   function applyVisibility() {
+    // đang xem mốc giải phẫu của xương đã chọn: giữ màu xương tự nhiên để thấy rõ gờ, củ, hố
+    const lmView = st.labels && !!landmarksOf(st.sel);
     MESHES.forEach((list, k) => list.forEach((m) => {
       const g = m.userData.gp;
       m.visible = st.he.has(g.sys) && inScene(g) && !st.hidden.has(k);
-      m.material = k === st.sel ? selMat : st.faded.has(k) ? MAT[g.sys].fade : m === hoverMesh ? MAT[g.sys].hover : MAT[g.sys].base;
+      m.material = k === st.sel && !lmView ? selMat : st.faded.has(k) ? MAT[g.sys].fade : m === hoverMesh ? MAT[g.sys].hover : MAT[g.sys].base;
       m.renderOrder = st.faded.has(k) ? 1 : 0;
     }));
     SYS.forEach((s) => { if (ROOTS[s.id]) ROOTS[s.id].visible = st.he.has(s.id); });
@@ -179,7 +197,7 @@ export async function mount(body, params, APP) {
     });
     requestRender();
     // chỉ sắp lại nhãn khi tập cấu trúc đang thấy đổi (không phải khi rê chuột)
-    const sig = [...st.he].join() + "|" + st.scene + "|" + [...st.hidden].length + "|" + [...st.faded].join() + "|" + st.sel + "|" + MESHES.size;
+    const sig = [...st.he].join() + "|" + st.scene + "|" + [...st.hidden].length + "|" + [...st.faded].join() + "|" + st.sel + "|" + MESHES.size + "|" + lmView;
     if (sig !== visSig) { visSig = sig; queueLabels(false); }
   }
   let visSig = "";
@@ -235,6 +253,12 @@ export async function mount(body, params, APP) {
   let idRT = null;
   const measure = document.createElement("canvas").getContext("2d");
   let lblTimer = 0;
+  const lmRay = new THREE.Raycaster(); // kiểm tra mốc giải phẫu có bị che không
+  // tấm thông tin (điện thoại) đổi nấc → sắp lại nhãn khi trượt xong
+  ui.right.addEventListener("transitionend", (e) => { if (e.target === ui.right) queueLabels(false); });
+  const snapObs = new MutationObserver(() => queueLabels(true));
+  snapObs.observe(ui.right, { attributes: true, attributeFilter: ["data-snap"] });
+  loadLandmarks().then(() => { if (!disposed && MESHES.size) { applyVisibility(); renderInfo(); queueLabels(false); } });
 
   function idMat(k) {
     let i = ID_OF.get(k);
@@ -301,7 +325,8 @@ export async function mount(body, params, APP) {
       if (!id || id >= n) continue;
       cnt[id]++; sx[id] += p % w; sy[id] += (p / w) | 0;
     }
-    const MIN = 40; // ≈ 160 px² trên màn hình
+    const MIN = 3;       // ≈ 12 px² trên màn hình: gần như mọi cấu trúc thấy được đều có nhãn
+    const MIN_INLINE = 40; // ≈ 160 px²: đủ rộng để đặt nhãn ngay cạnh; nhỏ hơn → nhãn ra mép, có đường kẻ
     for (let id = 1; id < n; id++) if (cnt[id] >= MIN) { sx[id] /= cnt[id]; sy[id] /= cnt[id]; }
     // điểm neo = điểm ảnh thấy được của cấu trúc gần trọng tâm phần thấy được nhất
     const bd = new Float64Array(n).fill(Infinity), bp = new Int32Array(n);
@@ -324,55 +349,176 @@ export async function mount(body, params, APP) {
       const v = visibleBox(st.sel).getCenter(new THREE.Vector3()).project(camera);
       if (Math.abs(v.x) <= 1 && Math.abs(v.y) <= 1 && v.z <= 1) cand.push({ k: st.sel, x: ((v.x + 1) / 2) * W, y: ((1 - v.y) / 2) * H, a: 0, sel: true });
     }
+    // Đang chọn một xương có mốc giải phẫu → chỉ hiện các mốc của xương đó (mốc ở mặt khuất bị ẩn).
+    const lms = selLandmarks();
+    if (lms) {
+      cand.length = 0;
+      const selColor = SYS_BY[MESHES.get(st.sel)[0].userData.gp.sys].color;
+      const occ = [];
+      MESHES.forEach((list, k) => { if (!st.faded.has(k)) list.forEach((m) => { if (m.visible) occ.push(m); }); });
+      const cp = camera.getWorldPosition(new THREE.Vector3());
+      const pt = new THREE.Vector3(), dir = new THREE.Vector3();
+      lms.forEach(([en, x, y, z]) => {
+        pt.set(x, y, z);
+        const v = pt.clone().project(camera);
+        if (Math.abs(v.x) > 1 || Math.abs(v.y) > 1 || v.z > 1) return;
+        const dist = dir.subVectors(pt, cp).length();
+        lmRay.set(cp, dir.normalize());
+        lmRay.far = dist + 1;
+        const hit = lmRay.intersectObjects(occ, false)[0];
+        if (hit && hit.distance < dist - 0.006) return; // bị che (mặt sau xương / cấu trúc khác)
+        cand.push({ k: "lm:" + en, en, x: ((v.x + 1) / 2) * W, y: ((1 - v.y) / 2) * H, a: MIN_INLINE, sel: st.lm === en, color: selColor, txt: lmName(en) });
+      });
+    }
     cand.sort((a, b) => (b.sel - a.sel) || (b.a - a.a));
 
-    const MAX = isNarrow() ? 14 : 36;
+    // Hai cách đặt nhãn:
+    //  1) ngay cạnh cấu trúc (cấu trúc đủ rộng, còn chỗ trống);
+    //  2) cột nhãn ở mép trái/phải kiểu atlas, có đường kẻ chỉ vào cấu trúc (mọi nhãn còn lại).
+    const narrow = isNarrow();
+    const ROW = narrow ? 17 : 19;                                  // khoảng cách dòng trong cột nhãn
+    const COLW = Math.round(narrow ? Math.min(118, W * 0.3) : Math.min(230, W * 0.2)); // bề rộng tối đa cột nhãn
+    const PAD = 14;                                                // đệm trong ô chữ (2 × 6px + viền)
     // chừa chỗ thanh nổi phía trên và nút hướng nhìn, gợi ý phía dưới
     const sr = ui.stage.getBoundingClientRect();
-    const placed = [ui.float, ...ui.bottom.children].map((e) => e.getBoundingClientRect()).filter((b) => b.width)
-      .map((b) => ({ x0: b.left - sr.left - 4, y0: b.top - sr.top - 4, x1: b.right - sr.left + 4, y1: b.bottom - sr.top + 4 }));
-    const blocked = placed.length;
-    const show = [];
+    // (trên điện thoại tấm thông tin trượt lên che phần dưới khung xem: cũng phải tránh)
+    const ui0 = [ui.float, ...ui.bottom.children, ui.right].map((e) => e.getBoundingClientRect()).filter((b) => b.width)
+      .map((b) => ({ x0: b.left - sr.left - 4, y0: b.top - sr.top - 4, x1: b.right - sr.left + 4, y1: b.bottom - sr.top + 4 }))
+      .filter((q) => q.x0 < W && q.x1 > 0 && q.y0 < H && q.y1 > 0);
+    const inUi = (x, y) => ui0.some((q) => x > q.x0 && x < q.x1 && y > q.y0 && y < q.y1);
+    const cols = { l: { x0: 0, x1: COLW + 8 }, r: { x0: W - COLW - 8, x1: W } };
+    const placed = ui0.concat([
+      { x0: cols.l.x0, y0: 0, x1: cols.l.x1, y1: H },
+      { x0: cols.r.x0, y0: 0, x1: cols.r.x1, y1: H },
+    ]);
     const hit = (r) => placed.some((q) => r.x0 < q.x1 && r.x1 > q.x0 && r.y0 < q.y1 && r.y1 > q.y0);
+    const show = [], rest = [];
     for (const c of cand) {
-      if (show.length >= MAX) break;
-      const txt = label(c.k);
-      const tw = measure.measureText(txt).width + 32;
-      const right = { x0: c.x - 6, y0: c.y - 11, x1: c.x + tw, y1: c.y + 11 };
-      const left = { x0: c.x - tw, y0: c.y - 11, x1: c.x + 6, y1: c.y + 11 };
-      if (placed.slice(0, blocked).some((q) => c.x > q.x0 && c.x < q.x1 && c.y > q.y0 && c.y < q.y1)) continue;
-      const fitsR = right.x1 <= W - 4, fitsL = left.x0 >= 4;
+      if (inUi(c.x, c.y)) continue; // điểm neo nằm dưới thanh công cụ
+      const txt = c.txt || label(c.k);
+      const tw = measure.measureText(txt).width;
+      const w = tw + 32;
+      const right = { x0: c.x - 6, y0: c.y - 11, x1: c.x + w, y1: c.y + 11 };
+      const left = { x0: c.x - w, y0: c.y - 11, x1: c.x + 6, y1: c.y + 11 };
       let r = null, isLeft = false;
-      if (fitsR && !hit(right)) r = right;
-      else if (fitsL && !hit(left)) { r = left; isLeft = true; }
-      else if (c.sel) { isLeft = !fitsR; r = isLeft ? left : right; }
-      if (!r) continue;
+      if (c.a >= MIN_INLINE || c.sel) {
+        if (!hit(right)) r = right;
+        else if (!hit(left)) { r = left; isLeft = true; }
+      }
+      if (!r) { rest.push({ ...c, txt, tw }); continue; }
       placed.push(r);
-      show.push({ ...c, txt, left: isLeft });
+      show.push({ ...c, txt, mode: isLeft ? "l" : "r" });
     }
 
+    // ô trống trong mỗi cột (tránh thanh công cụ)
+    const slotsOf = (col) => {
+      const out = [];
+      for (let y = 8 + ROW / 2; y <= H - 8 - ROW / 2; y += ROW) {
+        const box = { x0: col.x0, y0: y - ROW / 2, x1: col.x1, y1: y + ROW / 2 };
+        if (!ui0.some((q) => box.x0 < q.x1 && box.x1 > q.x0 && box.y0 < q.y1 && box.y1 > q.y0)) out.push(y);
+      }
+      return out;
+    };
+    const slots = { l: slotsOf(cols.l), r: slotsOf(cols.r) };
+    const side = { l: [], r: [] };
+    // cấu trúc đã chọn và cấu trúc lớn được ưu tiên giữ chỗ khi cột đầy;
+    // chỉ cấu trúc gần giữa mới được chuyển sang cột bên kia (tránh đường kẻ cắt chéo qua mô hình)
+    rest.forEach((c) => {
+      const pref = c.x < W / 2 ? "l" : "r", other = pref === "l" ? "r" : "l";
+      if (side[pref].length < slots[pref].length) side[pref].push(c);
+      else if ((c.sel || Math.abs(c.x - W / 2) < W * 0.04) && side[other].length < slots[other].length) side[other].push(c);
+      else if (c.sel) { side[pref].pop(); side[pref].push(c); }
+    });
+    const dropped = rest.length - side.l.length - side.r.length;
+    ["l", "r"].forEach((s) => {
+      const list = side[s].sort((a, b) => a.y - b.y), sl = slots[s], n = list.length, m = sl.length;
+      let prev = -1;
+      list.forEach((c, i) => {
+        // ô gần điểm neo nhất, giữ thứ tự trên–dưới và chừa đủ ô cho các nhãn sau
+        let j = 0, best = Infinity;
+        for (let q = prev + 1; q <= m - (n - i); q++) { const d = Math.abs(sl[q] - c.y); if (d < best) { best = d; j = q; } else if (sl[q] > c.y) break; }
+        prev = j;
+        show.push({ ...c, mode: "m" + s, ly: sl[j] });
+      });
+    });
+
+    // đường kẻ
+    let svg = labelLayer.querySelector("svg.gp-lead");
+    if (!svg) { svg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); svg.setAttribute("class", "gp-lead"); labelLayer.prepend(svg); }
+    svg.setAttribute("width", W); svg.setAttribute("height", H);
+    let lines = "", dots = "";
     const keep = new Set();
     show.forEach((c) => {
       keep.add(c.k);
       let e = LBL_EL.get(c.k);
+      const color = c.color || SYS_BY[MESHES.get(c.k)[0].userData.gp.sys].color;
       if (!e) {
-        const sys = MESHES.get(c.k)[0].userData.gp.sys;
-        e = el("div", { class: "gp-l3", role: "button", tabindex: "-1", onclick: () => selectKey(c.k) },
-          el("i", { style: "background:" + SYS_BY[sys].color }), el("span"));
+        e = el("div", { class: "gp-l3" + (c.en ? " lm" : ""), role: "button", tabindex: "-1", onclick: () => (c.en ? pickLandmark(c.en) : selectKey(c.k)) },
+          el("i", { style: "background:" + color }), el("span"));
         LBL_EL.set(c.k, e);
       }
       e.lastChild.textContent = c.txt;
-      e.classList.toggle("l", c.left);
+      e.title = c.txt;
       e.classList.toggle("on", c.sel);
-      e.style.transform = "translate(" + c.x.toFixed(1) + "px," + c.y.toFixed(1) + "px) translate(" + (c.left ? "calc(-100% + 5px)" : "-5px") + ",-50%)";
+      const m = c.mode[0] === "m";
+      e.classList.toggle("m", m);
+      e.classList.toggle("l", c.mode === "l" || c.mode === "mr");
+      e.lastChild.style.maxWidth = m ? COLW + "px" : "";
+      if (!m) {
+        e.style.transform = "translate(" + c.x.toFixed(1) + "px," + c.y.toFixed(1) + "px) translate(" + (c.mode === "l" ? "calc(-100% + 5px)" : "-5px") + ",-50%)";
+      } else {
+        const bw = Math.min(c.tw + PAD, COLW);
+        const left = c.mode === "ml";
+        const lx = left ? 6 : W - 6;
+        e.style.transform = "translate(" + lx + "px," + c.ly.toFixed(1) + "px) translate(" + (left ? "0" : "-100%") + ",-50%)";
+        // đường kẻ: từ mép ô chữ → khuỷu ngang → điểm neo
+        const ex = left ? lx + bw + 2 : lx - bw - 2;
+        const kx = left ? ex + 10 : ex - 10;
+        const cls = c.sel ? " class=\"on\"" : "";
+        lines += "<polyline" + cls + " points=\"" + ex.toFixed(1) + "," + c.ly.toFixed(1) + " " + kx.toFixed(1) + "," + c.ly.toFixed(1) + " " + c.x.toFixed(1) + "," + c.y.toFixed(1) + "\"/>";
+        dots += "<circle" + cls + " cx=\"" + c.x.toFixed(1) + "\" cy=\"" + c.y.toFixed(1) + "\" r=\"3\" fill=\"" + color + "\"/>";
+      }
       if (!e.parentNode) labelLayer.appendChild(e);
     });
+    svg.innerHTML = "<g class=\"halo\">" + lines + "</g><g class=\"ln\">" + lines + "</g><g class=\"dt\">" + dots + "</g>";
     LBL_EL.forEach((e, k) => { if (!keep.has(k)) e.remove(); });
+    labelLayer.dataset.count = String(show.length);
+    labelLayer.dataset.dropped = String(dropped);
+    // báo còn nhãn chưa hiện (cảnh quá nhiều cấu trúc cho một màn hình)
+    let more = labelLayer.querySelector(".gp-l3more");
+    if (!more) { more = el("div", { class: "gp-l3more" }); labelLayer.appendChild(more); }
+    more.hidden = !dropped;
+    if (dropped) {
+      more.textContent = t("labels.more", { n: dropped });
+      const fb = ui0[0];
+      more.style.top = ((fb ? fb.y1 : 0) + 6) + "px";
+    }
+  }
+
+  // mốc giải phẫu của cấu trúc đang chọn (null nếu không có / chưa tải / không thấy)
+  function selLandmarks() {
+    if (!st.sel || !MESHES.has(st.sel) || !LM) return null;
+    const list = MESHES.get(st.sel);
+    if (!list.some((m) => m.visible)) return null;
+    return LM.h[list[0].userData.gp.name] || null;
+  }
+  function landmarksOf(k) {
+    if (!k || !MESHES.has(k) || !LM) return null;
+    return LM.h[MESHES.get(k)[0].userData.gp.name] || null;
+  }
+  // chọn một mốc trong danh sách / trên mô hình: bật nhãn, tô sáng mốc đó
+  function pickLandmark(en) {
+    st.lm = st.lm === en ? "" : en;
+    if (!st.labels) setLabels(true); else layoutLabels();
+    renderInfo();
+    if (st.lm) announce(lmName(en));
   }
 
   function setLabels(on) {
     st.labels = on;
+    if (on) loadLandmarks().then(() => { if (!disposed) { applyVisibility(); layoutLabels(); renderInfo(); } });
     try { localStorage.setItem(LS_LABELS, on ? "1" : "0"); } catch (e) { /* bỏ qua */ }
+    applyVisibility();
     layoutLabels();
     renderFloat(); renderInfo();
     announce(t(on ? "labels.on" : "labels.off"));
@@ -587,6 +733,18 @@ export async function mount(body, params, APP) {
       ],
       links: cases.length ? [{ label: t("action.viewOnSlices"), onClick: () => { location.hash = "#/anh?case=" + encodeURIComponent(cases[0]) + "&sel=" + encodeURIComponent(k); } }] : [],
     });
+    const lms = landmarksOf(k);
+    if (lms) {
+      const items = lms.map((r) => r[0]).sort((a, b) => lmName(a).localeCompare(lmName(b), "vi"));
+      const sec = el("div", { class: "gp-lm" },
+        el("div", { class: "gp-sec-title" }, t("landmarks.title", { n: items.length })),
+        st.labels ? null : el("p", { class: "gp-lm-hint" }, t("landmarks.hint")),
+        el("ul", { class: "gp-lm-list" }, items.map((en) => el("li", null,
+          el("button", { type: "button", class: "gp-lm-item" + (st.lm === en ? " on" : ""), "aria-pressed": String(st.lm === en), onclick: () => pickLandmark(en) },
+            el("span", { class: "nm" }, lmName(en)),
+            getMode() === "vi" && LM.n[en] !== en ? el("span", { class: "sb", lang: "en" }, en) : null)))));
+      card.appendChild(sec);
+    }
     ui.setInfo(card);
   }
 
@@ -627,6 +785,7 @@ export async function mount(body, params, APP) {
       if (sys && !st.he.has(sys)) { toggleSystem(sys).then(() => selectKey(k, { focus })); return; }
       if (!MESHES.has(k)) return;
     }
+    if (k !== st.sel) st.lm = "";
     st.sel = k;
     if (k) {
       const g = MESHES.get(k)[0].userData.gp;
@@ -772,6 +931,7 @@ export async function mount(body, params, APP) {
       cancelAnimationFrame(raf);
       clearTimeout(lblTimer);
       ro.disconnect();
+      snapObs.disconnect();
       document.removeEventListener("keydown", onKey);
       offs.forEach((f) => f());
       controls.dispose();
