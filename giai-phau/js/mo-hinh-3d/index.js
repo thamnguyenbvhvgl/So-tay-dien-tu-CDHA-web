@@ -681,7 +681,7 @@ export async function mount(body, params, APP) {
   const crumb = el("div", { class: "crumb" });
   const overlayBox = el("div", { style: "display:flex;gap:6px" });
   const labelsBtn = el("button", { type: "button", class: "gp-chip", onclick: () => setLabels(!st.labels) });
-  const showAllBtn = el("button", { type: "button", class: "gp-chip", onclick: showAll }, t("action.showAll"));
+  const showAllBtn = el("button", { type: "button", class: "gp-chip gp-chip-alert", onclick: () => { showAll(); fitAll(); } }, "⟲ " + t("action.showAll"));
   const moreBtn = el("button", { type: "button", class: "gp-icon-btn", "aria-label": t("action.more"), "aria-haspopup": "true" }, "⋯");
   const menu = el("div", { class: "gp-menu" }, moreBtn);
   moreBtn.addEventListener("click", () => {
@@ -693,7 +693,7 @@ export async function mount(body, params, APP) {
     menu.appendChild(pop);
     setTimeout(() => document.addEventListener("click", function h(e) { if (!menu.contains(e.target)) { pop.remove(); document.removeEventListener("click", h); } }), 0);
   });
-  ui.float.append(crumb, el("span", { class: "sep" }), overlayBox, labelsBtn, showAllBtn, menu);
+  ui.float.append(crumb, el("span", { class: "sep" }), showAllBtn, overlayBox, labelsBtn, menu);
 
   function renderFloat() {
     crumb.innerHTML = "";
@@ -713,7 +713,7 @@ export async function mount(body, params, APP) {
   // ----- đáy: hướng nhìn + gợi ý -----
   const views = el("div", { class: "gp-views", role: "group", "aria-label": t("scene.label") },
     ["front", "back", "left", "right"].map((v) => el("button", { type: "button", onclick: () => fitAll(DIRS[v]) }, t("view." + v))),
-    el("button", { type: "button", onclick: () => fitAll(DIRS.front) }, "⟲ " + t("view.reset")));
+    el("button", { type: "button", onclick: () => { showAll(); fitAll(DIRS.front); } }, "⟲ " + t("view.reset")));
   const hint = el("div", { class: "gp-hint" }, t(isCoarse() ? "hint.3d.mobile" : "hint.3d"));
   ui.bottom.append(views, hint);
 
@@ -728,7 +728,9 @@ export async function mount(body, params, APP) {
       onClose: () => selectKey(""),
       actions: [
         { label: t(st.labels ? "action.labelsOff" : "action.labelsOn"), pressed: st.labels, onClick: () => setLabels(!st.labels) },
-        { label: t("action.isolate"), onClick: () => isolate(k) },
+        isIsolated(k)
+          ? { label: t("action.unisolate"), pressed: true, onClick: () => { showAll(); fitAll(); } }
+          : { label: t("action.isolate"), onClick: () => isolate(k) },
         { label: t("action.fade"), pressed: st.faded.has(k), onClick: () => { st.faded.has(k) ? st.faded.delete(k) : st.faded.add(k); applyVisibility(); renderFloat(); renderInfo(); } },
       ],
       links: cases.length ? [{ label: t("action.viewOnSlices"), onClick: () => { location.hash = "#/anh?case=" + encodeURIComponent(cases[0]) + "&sel=" + encodeURIComponent(k); } }] : [],
@@ -801,10 +803,18 @@ export async function mount(body, params, APP) {
     sync();
   }
 
+  // đang cô lập k: mọi cấu trúc khác đều bị ẩn
+  function isIsolated(k) {
+    if (!k || st.hidden.has(k) || MESHES.size < 2) return false;
+    for (const kk of MESHES.keys()) if (kk !== k && !st.hidden.has(kk)) return false;
+    return true;
+  }
+
   function isolate(k) {
     MESHES.forEach((list, kk) => { if (kk !== k) st.hidden.add(kk); });
     st.hidden.delete(k);
-    applyVisibility(); renderFloat();
+    applyVisibility(); renderFloat(); renderInfo();
+    toast(t("isolate.toast"), 5000);
     scene.updateMatrixWorld();
     fly(visibleBox(k));
     if (st.layers) renderLayers();
@@ -899,7 +909,7 @@ export async function mount(body, params, APP) {
     else if (k === "Escape") selectKey("");
     else if (k === "f" || k === "F") { if (st.sel) { scene.updateMatrixWorld(); fly(visibleBox(st.sel)); } else fitAll(); }
     else if ((k === "h" || k === "H") && st.sel) { st.hidden.add(st.sel); selectKey(""); renderFloat(); }
-    else if ((k === "i" || k === "I") && st.sel) isolate(st.sel);
+    else if ((k === "i" || k === "I") && st.sel) { if (isIsolated(st.sel)) { showAll(); fitAll(); } else isolate(st.sel); }
     else if (k === "l" || k === "L") setLabels(!st.labels);
     else if (k === "r" || k === "R") { showAll(); fitAll(DIRS.front); }
     else return;

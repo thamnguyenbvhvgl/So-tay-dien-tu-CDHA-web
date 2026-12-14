@@ -630,7 +630,7 @@
       // trạng thái của tab kia không áp dụng (vd case= khi mở 3D)
       if (q && tab === "3d" && /(^|&)case=/.test(q)) q = "";
       if (q && tab === "anh" && /(^|&)(he|scene)=/.test(q)) q = "";
-      viewerPane("giai-phau/index.html?embed=1&v=20261212#/" + tab + (q ? "?" + q : ""), "Giải phẫu hình ảnh — " + curSec.subs[sub]);
+      viewerPane("giai-phau/index.html?embed=1&v=20261214#/" + tab + (q ? "?" + q : ""), "Giải phẫu hình ảnh — " + curSec.subs[sub]);
     }
     try { if (localStorage.getItem("sotay-theme") === "dark") { root.setAttribute("data-theme","dark"); tb.textContent="☀️"; } } catch (e) {}
     // báo theme cho khung nhúng (chon-protocol) để đổi nền cùng lúc
