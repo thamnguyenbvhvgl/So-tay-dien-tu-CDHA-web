@@ -122,10 +122,13 @@ export async function mount(body, params, APP) {
     MAT[s.id] = {
       base: new THREE.MeshStandardMaterial({ color: c, roughness: 0.65, metalness: 0.0 }),
       fade: new THREE.MeshStandardMaterial({ color: c, roughness: 0.65, transparent: true, opacity: 0.18, depthWrite: false }),
-      hover: new THREE.MeshStandardMaterial({ color: c.clone().lerp(new THREE.Color("#ffffff"), 0.45), roughness: 0.5, emissive: 0x222222 }),
+      // di chuột: ngả xanh lam để tách khỏi màu ngà của xương và màu các hệ khác
+      hover: new THREE.MeshStandardMaterial({ color: c.clone().lerp(new THREE.Color("#6fb3ff"), 0.55), roughness: 0.5, emissive: "#0d2a4d" }),
     };
   });
   const selMat = new THREE.MeshStandardMaterial({ color: "#00c2a8", emissive: "#00594d", roughness: 0.45 });
+  // đang chọn + xem mốc: vẫn nổi màu xanh ngọc nhưng phát sáng ít để còn thấy đổ bóng gờ, củ, hố
+  const selLmMat = new THREE.MeshStandardMaterial({ color: "#5fe3d0", emissive: "#00332c", roughness: 0.6 });
   // lớp "nhìn xuyên": cấu trúc đang chọn luôn thấy mờ qua các cấu trúc che phía trước
   const ghostMat = new THREE.MeshBasicMaterial({ color: "#00c2a8", transparent: true, opacity: 0.35, depthTest: false, depthWrite: false });
   let ghosts = [];
@@ -176,12 +179,12 @@ export async function mount(body, params, APP) {
   // ----- hiển thị -----
   const inScene = (g) => st.scene === "toan_than" || g.r === st.scene;
   function applyVisibility() {
-    // đang xem mốc giải phẫu của xương đã chọn: giữ màu xương tự nhiên để thấy rõ gờ, củ, hố
+    // đang xem mốc giải phẫu của xương đã chọn: dùng màu chọn dịu hơn để vẫn thấy rõ gờ, củ, hố
     const lmView = st.labels && !!landmarksOf(st.sel);
     MESHES.forEach((list, k) => list.forEach((m) => {
       const g = m.userData.gp;
       m.visible = st.he.has(g.sys) && inScene(g) && !st.hidden.has(k);
-      m.material = k === st.sel && !lmView ? selMat : st.faded.has(k) ? MAT[g.sys].fade : m === hoverMesh ? MAT[g.sys].hover : MAT[g.sys].base;
+      m.material = k === st.sel ? (lmView ? selLmMat : selMat) : st.faded.has(k) ? MAT[g.sys].fade : m === hoverMesh ? MAT[g.sys].hover : MAT[g.sys].base;
       m.renderOrder = st.faded.has(k) ? 1 : 0;
     }));
     SYS.forEach((s) => { if (ROOTS[s.id]) ROOTS[s.id].visible = st.he.has(s.id); });
@@ -950,7 +953,7 @@ export async function mount(body, params, APP) {
       Object.values(MAT).forEach((m) => { m.base.dispose(); m.fade.dispose(); m.hover.dispose(); });
       ID_MAT.forEach((m) => m && m.dispose());
       if (idRT) idRT.dispose();
-      selMat.dispose();
+      selMat.dispose(); selLmMat.dispose();
       ghosts.forEach((g) => g.removeFromParent());
       ghostMat.dispose();
       renderer.dispose();
